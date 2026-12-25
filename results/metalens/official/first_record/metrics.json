@@ -1,0 +1,37 @@
+{
+  "challenge": "metalens",
+  "official": {
+    "eval_metric": 27.9214235307655,
+    "loss": -28.601422362273873,
+    "enhancement_ex": [
+      29.194721123235333,
+      28.773068239024738,
+      27.9214235307655
+    ],
+    "enhancement_ey": [
+      2.4853426883770275,
+      1.6478072719240096,
+      0.9960974564217364
+    ],
+    "binarization_degree": 1.0,
+    "enhancement_ex_min": 27.9214235307655,
+    "enhancement_ex_mean": 28.629737631008524,
+    "enhancement_ey_min": 0.9960974564217364,
+    "enhancement_ey_mean": 1.7097491389075912
+  },
+  "official_eval_seconds": 72.7,
+  "reduced_solver_enhancement_ex": [
+    29.194724897193122,
+    28.773075611774637,
+    27.921421399619916
+  ],
+  "geometry": {
+    "is_binary": true,
+    "is_symmetric": true,
+    "min_width_px": 5,
+    "min_spacing_px": 5,
+    "min_width_nm": 100,
+    "min_spacing_nm": 100,
+    "floating_solid_islands": 5
+  }
+}

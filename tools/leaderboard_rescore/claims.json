@@ -1,0 +1,232 @@
+{
+ "leaderboard_commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+ "entries": [
+  {
+   "task": "bend",
+   "challenge": "ceviche_waveguide_bend",
+   "role": "ours",
+   "branch": "main",
+   "commit": "HEAD",
+   "path": "results/ceviche/ceviche_waveguide_bend/params_binary.npz",
+   "recorded_score": 0.9385179554007291,
+   "recorded_with": "gym default",
+   "claim_status": "claimed"
+  },
+  {
+   "task": "mode",
+   "challenge": "ceviche_mode_converter",
+   "role": "ours",
+   "branch": "main",
+   "commit": "HEAD",
+   "path": "results/ceviche/ceviche_mode_converter/params_binary.npz",
+   "recorded_score": 0.9310848528339066,
+   "recorded_with": "gym default",
+   "claim_status": "claimed"
+  },
+  {
+   "task": "beam",
+   "challenge": "ceviche_beam_splitter",
+   "role": "ours",
+   "branch": "main",
+   "commit": "HEAD",
+   "path": "results/ceviche/ceviche_beam_splitter/params_binary.npz",
+   "recorded_score": 0.4607440398493264,
+   "recorded_with": "gym default",
+   "claim_status": "claimed"
+  },
+  {
+   "task": "power",
+   "challenge": "ceviche_power_splitter",
+   "role": "ours",
+   "branch": "main",
+   "commit": "HEAD",
+   "path": "results/ceviche/ceviche_power_splitter/params_binary.npz",
+   "recorded_score": 0.09424661638873623,
+   "recorded_with": "gym default",
+   "claim_status": "claimed"
+  },
+  {
+   "task": "wdm",
+   "challenge": "ceviche_wdm",
+   "role": "ours",
+   "branch": "main",
+   "commit": "HEAD",
+   "path": "results/ceviche/ceviche_wdm/params_binary.npz",
+   "recorded_score": 0.5767743683025294,
+   "recorded_with": "gym default",
+   "claim_status": "claimed"
+  },
+  {
+   "task": "metalens",
+   "challenge": "metalens",
+   "role": "ours",
+   "branch": "main",
+   "commit": "HEAD",
+   "path": "results/metalens/design.csv",
+   "recorded_score": 28.636294847079128,
+   "recorded_with": "gym default (280 terms, 25 layers)",
+   "claim_status": "claimed"
+  },
+  {
+   "task": "photon",
+   "challenge": "photon_extractor",
+   "role": "ours",
+   "branch": "main",
+   "commit": "HEAD",
+   "path": "results/photon_extractor/best_design.npz",
+   "recorded_score": 15.041916458169123,
+   "recorded_with": "gym default",
+   "claim_status": "claimed"
+  },
+  {
+   "task": "splitter",
+   "challenge": "diffractive_splitter",
+   "role": "ours",
+   "branch": "main",
+   "commit": "HEAD",
+   "path": "results/diffractive_splitter/designs/polish_seed2_rank01.json",
+   "recorded_score": 0.7414825965241423,
+   "recorded_with": "leaderboard (1000 terms)",
+   "claim_status": "claimed"
+  },
+  {
+   "task": "atoms-best",
+   "challenge": "meta_atom_library",
+   "role": "ours",
+   "branch": "main",
+   "commit": "HEAD",
+   "path": "results/meta_atom_library/design.json",
+   "recorded_score": 0.9795316277377665,
+   "recorded_with": "leaderboard (300 terms)",
+   "claim_status": "claimed"
+  },
+  {
+   "task": "pub-bend",
+   "challenge": "ceviche_waveguide_bend",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/ceviche_waveguide_bend/solutions/240630_rahulkpadhy_waveguide_bend_Aadi_Rahul.csv"
+  },
+  {
+   "task": "pub-bend-old",
+   "challenge": "ceviche_waveguide_bend",
+   "role": "published",
+   "commit": "b90d0d6",
+   "archived": true,
+   "path": "challenges/ceviche_waveguide_bend/solutions/220608_mfschubert_waveguide_bend_schubert_00.csv"
+  },
+  {
+   "task": "pub-mode",
+   "challenge": "ceviche_mode_converter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/ceviche_mode_converter/solutions/230115_ianwilliamson_converter_generator_circle_6_x47530832_w65_s909.csv"
+  },
+  {
+   "task": "pub-mode-legal",
+   "challenge": "ceviche_mode_converter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/ceviche_mode_converter/solutions/230115_ianwilliamson_converter_generator_circle_8_x47530832_w50_s956.csv"
+  },
+  {
+   "task": "pub-beam-old",
+   "challenge": "ceviche_beam_splitter",
+   "role": "published",
+   "commit": "43ede06",
+   "archived": true,
+   "path": "challenges/ceviche_beam_splitter/solutions/220608_mfschubert_beam_splitter_schubert_00.csv"
+  },
+  {
+   "task": "pub-power",
+   "challenge": "ceviche_power_splitter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/ceviche_power_splitter/solutions/240812_mfschubert_gym_levelset_example.csv"
+  },
+  {
+   "task": "pub-wdm-old",
+   "challenge": "ceviche_wdm",
+   "role": "published",
+   "commit": "43ede06",
+   "archived": true,
+   "path": "challenges/ceviche_wdm/solutions/220608_mfschubert_wdm_schubert_00.csv"
+  },
+  {
+   "task": "pub-metalens",
+   "challenge": "metalens",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/metalens/solutions/230307_raelch_070nm.csv"
+  },
+  {
+   "task": "pub-metalens-legal",
+   "challenge": "metalens",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/metalens/solutions/240709_mfschubert_2b839ac48f77ac3fa9730c66ffed1f325833df4544a1b5f11beda392a0ad7438.csv"
+  },
+  {
+   "task": "pub-photon",
+   "challenge": "photon_extractor",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/photon_extractor/solutions/240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json"
+  },
+  {
+   "task": "pub-splitter",
+   "challenge": "diffractive_splitter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/diffractive_splitter/solutions/240413_mfschubert_40b6a186a2ad09fe4a4a9e8fbce60f5d38e39bf11f17102c0005612d8eb6df7b.json"
+  },
+  {
+   "task": "pub-atoms",
+   "challenge": "meta_atom_library",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/meta_atom_library/solutions/241024_mfschubert_a522d59bd3da6f788398482bf559d58ef86530bf8ed491b602087d2d64ac6c86.json"
+  },
+  {
+   "task": "pub-atoms-legal",
+   "challenge": "meta_atom_library",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/meta_atom_library/solutions/241024_mfschubert_5bf2b099f06a1e800f27a4f9c913d7de23d5028d5bce38ad82309c3e190da1f6.json"
+  },
+  {
+   "task": "pub-bayer",
+   "challenge": "bayer_sorter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/bayer_sorter/solutions/240325_mfschubert_49ca0bd2450f982c7980208fb1fd88222c3a28694e49d205e51acf107febb17d.json"
+  },
+  {
+   "task": "pub-bayer-legal",
+   "challenge": "bayer_sorter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/bayer_sorter/solutions/240325_mfschubert_02d89d3df06fee343a4fb01652e5f5d0cd72d2312d6eb4d422fa0ba469cf1277.json"
+  },
+  {
+   "task": "pub-grating",
+   "challenge": "metagrating",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/metagrating/solutions/240710_mfschubert_f86277871e4c38c9e6209938acee7f3c8de2cd476fd52e59a6d35e204ed81f49.json"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "design": "finished_adam_lr0.03_b2-4-8-16_noise_s1_x0.98",
+ "sha256": "1d6f4d554f782ce3508305d27f4d0ab2230d60f7cf5a2aab812a4a93c3e31799",
+ "eval_metric": 15.041916458169123,
+ "published_record_eval_metric": 13.93144957387209,
+ "published_record_rescored": 13.947950273503421,
+ "beats_record_on_official_metric": true,
+ "ranking_confirmed_by_meep": true,
+ "record_claimed": true,
+ "solved": null,
+ "solved_note": "The challenge defines no pass/fail criterion.",
+ "minimum_width_nm": 60,
+ "minimum_spacing_nm": 60,
+ "metrics": {
+  "num_terms": 1201,
+  "grid_um": 0.005,
+  "eval_metric": 15.041916458169123,
+  "loss": -13.404494088725873,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   8.634241633893154,
+   8.630025640806778,
+   261.9968598498873
+  ],
+  "enhancement_flux_total": 15.041916458169123,
+  "enhancement_dos_per_dipole": [
+   0.9404447151273747,
+   0.9404044772840319,
+   1.430006540725117
+  ],
+  "enhancement_dos_total": 1.1182261362770791,
+  "collected_power": [
+   11.24950791895212,
+   11.24405424134579,
+   17.71992010587971
+  ],
+  "bare_collected_power": [
+   1.30289472960693,
+   1.3028992855106558,
+   0.06763409346215998
+  ],
+  "minimum_width_px": 12,
+  "minimum_spacing_px": 12,
+  "legal": true,
+  "beats_record": true
+ },
+ "scoring": {
+  "precision": "float64",
+  "device": "Quadro RTX 6000",
+  "versions": {
+   "jax": "0.12.2",
+   "jaxlib": "0.12.2",
+   "fmmax": "1.7.1",
+   "invrs_gym": "1.6.2",
+   "totypes": "0.9.1",
+   "imageruler": "0.3.0",
+   "numpy": "2.5.5"
+  }
+ },
+ "simulator_steps": 200,
+ "optimisation_seconds": 1305.7,
+ "stages": [
+  {
+   "settings": {
+    "family": "adam",
+    "config": "lr0.03_b2-4-8-16",
+    "seed": 1,
+    "steps": 120,
+    "init": "noise",
+    "filter_px": null
+   },
+   "steps": 120,
+   "seconds": 793.4,
+   "stop_reason": "completed",
+   "devices": [
+    "cuda:0"
+   ]
+  },
+  {
+   "settings": {
+    "finished_from": "adam_lr0.03_b2-4-8-16_noise_s1",
+    "start": "design",
+    "steps": 80
+   },
+   "steps": 80,
+   "seconds": 512.3,
+   "stop_reason": "completed",
+   "devices": [
+    "cuda:0"
+   ]
+  },
+  {
+   "settings": {
+    "finished_from": "finished_adam_lr0.03_b2-4-8-16_noise_s1",
+    "scaled_by": 0.98
+   },
+   "steps": 0,
+   "seconds": 0.0,
+   "stop_reason": "completed",
+   "devices": []
+  }
+ ],
+ "fidelity": "full: challenge defaults, 1200 terms, 5 nm grid",
+ "optimised_on": "NVIDIA RTX A4000 (rented); nothing was optimised locally",
+ "meep_eval_metric": {
+  "80_per_um": {
+   "ours": 13.23,
+   "published": 12.52
+  },
+  "100_per_um": {
+   "ours": 13.342,
+   "published": 12.532
+  }
+ },
+ "notebook_rerun": {
+  "eval_metric": 14.68667387889736,
+  "meep_80_per_um": 13.258,
+  "minutes": 20,
+  "device": "NVIDIA GeForce RTX 3090"
+ }
+}

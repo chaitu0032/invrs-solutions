@@ -1,0 +1,98 @@
+{
+  "platform": "NVIDIA GeForce RTX 3090",
+  "published_eval_metric": 0.5963981419901039,
+  "reference": {
+    "default": {
+      "eval_metric": 0.6082498287336634,
+      "binarization_degree": 1.0,
+      "total_efficiency": 0.6472376282546404,
+      "average_efficiency": 0.013208931188870211,
+      "min_efficiency": 0.01244653786958197,
+      "zeroth_order_efficiency": 0.013182020448546232,
+      "zeroth_order_error": -0.002037313991510067,
+      "uniformity_error": 0.06023722635859817,
+      "uniformity_error_without_zeroth_order": 0.06023722635859817
+    },
+    "leaderboard": {
+      "eval_metric": 0.5963983020744063,
+      "binarization_degree": 1.0,
+      "total_efficiency": 0.6405414432340963,
+      "average_efficiency": 0.013072274351716252,
+      "min_efficiency": 0.012194716825539891,
+      "zeroth_order_efficiency": 0.0129479716397427,
+      "zeroth_order_error": -0.009508881823401405,
+      "uniformity_error": 0.06891535532316413,
+      "uniformity_error_without_zeroth_order": 0.06891535532316413
+    }
+  },
+  "designs": [
+    {
+      "design": "invrs-diffractive-splitter-sweep-s1/results/diffractive_splitter/sweep/seed1/final/rank05/best_feasible.json",
+      "sha256": "89e327db732884386e7a79a88dd56f77f340f089b155fbf2cb650c56581218ae",
+      "length_scale_px": [
+        10,
+        10
+      ],
+      "violations": [],
+      "scores": {
+        "default": {
+          "eval_metric": 0.7273201198800125,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7730260798235384,
+          "average_efficiency": 0.015776042445378335,
+          "min_efficiency": 0.01490489783417607,
+          "zeroth_order_efficiency": 0.01640282690030908,
+          "zeroth_order_error": 0.039730145066538124,
+          "uniformity_error": 0.05912602580492426,
+          "uniformity_error_without_zeroth_order": 0.05912602580492426
+        },
+        "leaderboard": {
+          "eval_metric": 0.7378160648464073,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7726892168415886,
+          "average_efficiency": 0.015769167690644664,
+          "min_efficiency": 0.01510944010750063,
+          "zeroth_order_efficiency": 0.01646468666636794,
+          "zeroth_order_error": 0.044106257817012405,
+          "uniformity_error": 0.045132184111132484,
+          "uniformity_error_without_zeroth_order": 0.045132184111132484
+        }
+      },
+      "is_record": true
+    },
+    {
+      "design": "invrs-diffractive-splitter-sweep-s1/results/diffractive_splitter/sweep/seed1/final/rank07/best_feasible.json",
+      "sha256": "6e52444abecea0bbad2fc7106ca680e6d350288bdf7e162f9a4f44940b5e22fa",
+      "length_scale_px": [
+        10,
+        13
+      ],
+      "violations": [],
+      "scores": {
+        "default": {
+          "eval_metric": 0.7292964736054784,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7746617196174885,
+          "average_efficiency": 0.0158094228493365,
+          "min_efficiency": 0.014926648673583632,
+          "zeroth_order_efficiency": 0.016463631150115017,
+          "zeroth_order_error": 0.04138090979114856,
+          "uniformity_error": 0.05856136280286378,
+          "uniformity_error_without_zeroth_order": 0.05856136280286378
+        },
+        "leaderboard": {
+          "eval_metric": 0.7364038075473344,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7740731958504123,
+          "average_efficiency": 0.015797412160212496,
+          "min_efficiency": 0.015122514242433702,
+          "zeroth_order_efficiency": 0.016644473911524415,
+          "zeroth_order_error": 0.05362028557090736,
+          "uniformity_error": 0.048663858282411675,
+          "uniformity_error_without_zeroth_order": 0.048663858282411675
+        }
+      },
+      "is_record": true
+    }
+  ]
+}

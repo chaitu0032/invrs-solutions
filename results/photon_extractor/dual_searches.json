@@ -1,0 +1,530 @@
+{
+ "dual-a": {
+  "scores_64bit": {
+   "record": 13.93144957387209,
+   "margin": 0.001,
+   "precision": "float64",
+   "device": "NVIDIA GeForce RTX 3090",
+   "versions": {
+    "jax": "0.12.2",
+    "jaxlib": "0.12.2",
+    "fmmax": "1.7.1",
+    "invrs_gym": "1.6.2",
+    "totypes": "0.9.1",
+    "imageruler": "0.3.0",
+    "numpy": "2.5.5"
+   },
+   "reference": {
+    "path": "240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+    "sha256": "fe038afc82832462caa7f7d12138cb1310e57b9dad548a7eadc4840fc3d084d2",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 13.947950273504219,
+    "loss": -12.429614106096128,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     9.962745244464227,
+     9.964870268433348,
+     167.44826631302655
+    ],
+    "enhancement_flux_total": 13.947950273504219,
+    "enhancement_dos_per_dipole": [
+     1.343200946613723,
+     1.3430321500953326,
+     1.0720362678644741
+    ],
+    "enhancement_dos_total": 1.2446682866314724,
+    "collected_power": [
+     12.980408271439266,
+     12.983222352959169,
+     11.325211693889957
+    ],
+    "bare_collected_power": [
+     1.3028947296079658,
+     1.302899285511758,
+     0.06763409346214842
+    ],
+    "minimum_width_px": 10,
+    "minimum_spacing_px": 10,
+    "legal": true
+   },
+   "designs": [
+    {
+     "path": "legal.npz",
+     "sha256": "77a5952a2bbafff275a3320d94c8a87625b8c5d9e36f21d00da75e8f8bfe68d2",
+     "num_terms": 1201,
+     "grid_um": 0.005,
+     "eval_metric": 12.347872145972223,
+     "loss": -11.003716158739099,
+     "binarization_degree": 1.0,
+     "enhancement_flux_per_dipole": [
+      7.278904330800287,
+      7.282354986481927,
+      207.57766621687418
+     ],
+     "enhancement_flux_total": 12.347872145972223,
+     "enhancement_dos_per_dipole": [
+      1.2451522390784628,
+      1.2451462485076534,
+      1.3044591226050934
+     ],
+     "enhancement_dos_total": 1.2666888203888778,
+     "collected_power": [
+      9.483646089920292,
+      9.48817510873029,
+      14.039327277566718
+     ],
+     "bare_collected_power": [
+      1.3028947296079658,
+      1.302899285511758,
+      0.06763409346214842
+     ],
+     "minimum_width_px": 10,
+     "minimum_spacing_px": 10,
+     "legal": true,
+     "beats_record": false
+    },
+    {
+     "path": "legal.npz",
+     "sha256": "2aa5975c1482e01b79315f271acbf728758f7c53025d7312ae4a0490bae1cb70",
+     "num_terms": 1201,
+     "grid_um": 0.005,
+     "eval_metric": 11.636007282424517,
+     "loss": -10.369342980165687,
+     "binarization_degree": 1.0,
+     "enhancement_flux_per_dipole": [
+      7.873276869273709,
+      7.874586163945469,
+      156.58057606697332
+     ],
+     "enhancement_flux_total": 11.636007282424517,
+     "enhancement_dos_per_dipole": [
+      1.208588935821642,
+      1.2085857415750003,
+      1.0640391095742006
+     ],
+     "enhancement_dos_total": 1.1560917390445964,
+     "collected_power": [
+      10.25805093772102,
+      10.259792686705326,
+      10.590185316070714
+     ],
+     "bare_collected_power": [
+      1.3028947296079658,
+      1.302899285511758,
+      0.06763409346214842
+     ],
+     "minimum_width_px": 13,
+     "minimum_spacing_px": 12,
+     "legal": true,
+     "beats_record": false
+    },
+    {
+     "path": "legal.npz",
+     "sha256": "893a75736cd97c6b3a908763a42b36c3c589f91ace52431c37cfe7f823f4eba0",
+     "num_terms": 1201,
+     "grid_um": 0.005,
+     "eval_metric": 12.201348718603501,
+     "loss": -10.873142875641335,
+     "binarization_degree": 1.0,
+     "enhancement_flux_per_dipole": [
+      5.553586201921623,
+      5.55549683504528,
+      268.28832395201107
+     ],
+     "enhancement_flux_total": 12.201348718603501,
+     "enhancement_dos_per_dipole": [
+      0.8509231370689143,
+      0.8511590191316338,
+      1.4427091024430219
+     ],
+     "enhancement_dos_total": 1.0659172335598417,
+     "collected_power": [
+      7.235738192907203,
+      7.238252857043328,
+      18.14543757697347
+     ],
+     "bare_collected_power": [
+      1.3028947296079658,
+      1.302899285511758,
+      0.06763409346214842
+     ],
+     "minimum_width_px": 11,
+     "minimum_spacing_px": 12,
+     "legal": true,
+     "beats_record": false
+    }
+   ]
+  },
+  "ranking_32bit": [
+   {
+    "design": "adam_lr0.03_b2-4-8-16_noise_s2_f13",
+    "mean_eval_metric_32bit": 14.474765300750732
+   },
+   {
+    "design": "finished_adam_lr0.03_b2-4-8-16_noise_s1_f13",
+    "mean_eval_metric_32bit": 12.841988563537598
+   },
+   {
+    "design": "finished_adam_lr0.03_b2-4-8-16_noise_s2_f13",
+    "mean_eval_metric_32bit": 12.312850952148438
+   },
+   {
+    "design": "adam_lr0.03_b2-4-8-16_noise_s1_f13",
+    "mean_eval_metric_32bit": 9.883709907531738
+   }
+  ]
+ },
+ "dual-b": {
+  "scores_64bit": {
+   "record": 13.93144957387209,
+   "margin": 0.001,
+   "precision": "float64",
+   "device": "NVIDIA RTX A4000",
+   "versions": {
+    "jax": "0.12.2",
+    "jaxlib": "0.12.2",
+    "fmmax": "1.7.1",
+    "invrs_gym": "1.6.2",
+    "totypes": "0.9.1",
+    "imageruler": "0.3.0",
+    "numpy": "2.5.5"
+   },
+   "reference": {
+    "path": "240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+    "sha256": "fe038afc82832462caa7f7d12138cb1310e57b9dad548a7eadc4840fc3d084d2",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 13.947950273502968,
+    "loss": -12.429614106086149,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     9.962745244462925,
+     9.964870268432913,
+     167.4482663128653
+    ],
+    "enhancement_flux_total": 13.947950273502968,
+    "enhancement_dos_per_dipole": [
+     1.3432009466135546,
+     1.3430321500956932,
+     1.0720362678644775
+    ],
+    "enhancement_dos_total": 1.244668286631534,
+    "collected_power": [
+     12.980408271427564,
+     12.983222352949467,
+     11.325211693881416
+    ],
+    "bare_collected_power": [
+     1.3028947296069615,
+     1.3028992855108412,
+     0.06763409346216255
+    ],
+    "minimum_width_px": 10,
+    "minimum_spacing_px": 10,
+    "legal": true
+   },
+   "designs": [
+    {
+     "path": "legal.npz",
+     "sha256": "75f0e93b65eeaa67b4d324e9e94d64c3bbb9608886aa63967a14976371c8f5e2",
+     "num_terms": 1201,
+     "grid_um": 0.005,
+     "eval_metric": 11.544077018482987,
+     "loss": -10.287419996274803,
+     "binarization_degree": 1.0,
+     "enhancement_flux_per_dipole": [
+      7.671095949270871,
+      7.678711807393727,
+      160.6148736922214
+     ],
+     "enhancement_flux_total": 11.544077018482987,
+     "enhancement_dos_per_dipole": [
+      1.2360491218360878,
+      1.2360846703581982,
+      1.0017346080558893
+     ],
+     "enhancement_dos_total": 1.150964407813164,
+     "collected_power": [
+      9.99463048261433,
+      10.004588127496946,
+      10.863041378713136
+     ],
+     "bare_collected_power": [
+      1.3028947296069615,
+      1.3028992855108412,
+      0.06763409346216255
+     ],
+     "minimum_width_px": 12,
+     "minimum_spacing_px": 12,
+     "legal": true,
+     "beats_record": false
+    },
+    {
+     "path": "legal.npz",
+     "sha256": "787fded1ab681d323e6aa09c3e4e3db2aa6a9bc4e545121ce84af85e12d89350",
+     "num_terms": 1201,
+     "grid_um": 0.005,
+     "eval_metric": 11.323972231980864,
+     "loss": -10.091275221918881,
+     "binarization_degree": 1.0,
+     "enhancement_flux_per_dipole": [
+      7.409956291354285,
+      7.412998036467071,
+      162.06386839588632
+     ],
+     "enhancement_flux_total": 11.323972231980864,
+     "enhancement_dos_per_dipole": [
+      1.263247599106177,
+      1.263231515772459,
+      0.9823685186190207
+     ],
+     "enhancement_dos_total": 1.1612355847969962,
+     "collected_power": [
+      9.654392998623445,
+      9.658389845206216,
+      10.961042821926986
+     ],
+     "bare_collected_power": [
+      1.3028947296069615,
+      1.3028992855108412,
+      0.06763409346216255
+     ],
+     "minimum_width_px": 11,
+     "minimum_spacing_px": 10,
+     "legal": true,
+     "beats_record": false
+    },
+    {
+     "path": "legal.npz",
+     "sha256": "ad5defe84f6f9fcdfcd4c7e020555a63b6f22e9bdf5e2e47d652071b917d5b9e",
+     "num_terms": 1201,
+     "grid_um": 0.005,
+     "eval_metric": 12.976112622443921,
+     "loss": -11.563568074980285,
+     "binarization_degree": 1.0,
+     "enhancement_flux_per_dipole": [
+      6.286307644294868,
+      6.28676742106381,
+      270.71084135499297
+     ],
+     "enhancement_flux_total": 12.976112622443921,
+     "enhancement_dos_per_dipole": [
+      0.7904017229349553,
+      0.7902954202818651,
+      1.4617579895597785
+     ],
+     "enhancement_dos_total": 1.0341844194207674,
+     "collected_power": [
+      8.190397098439737,
+      8.191024781076871,
+      18.309282345424254
+     ],
+     "bare_collected_power": [
+      1.3028947296069615,
+      1.3028992855108412,
+      0.06763409346216255
+     ],
+     "minimum_width_px": 12,
+     "minimum_spacing_px": 15,
+     "legal": true,
+     "beats_record": false
+    }
+   ]
+  },
+  "ranking_32bit": [
+   {
+    "design": "finished_adam_lr0.03_b2-4-8-16_noise_s0_f13",
+    "mean_eval_metric_32bit": 12.931079864501953
+   },
+   {
+    "design": "adam_lr0.03_b2-4-8-16_noise_s0_f13",
+    "mean_eval_metric_32bit": 12.883933544158936
+   },
+   {
+    "design": "finished_adam_lr0.03_b2-4-8-16_noisy_rings_s1_f13",
+    "mean_eval_metric_32bit": 12.8232102394104
+   },
+   {
+    "design": "adam_lr0.03_b2-4-8-16_noisy_rings_s1_f13",
+    "mean_eval_metric_32bit": 9.68648624420166
+   }
+  ]
+ },
+ "dual-c": {
+  "scores_64bit": {
+   "record": 13.93144957387209,
+   "margin": 0.001,
+   "precision": "float64",
+   "device": "NVIDIA TITAN RTX",
+   "versions": {
+    "jax": "0.12.2",
+    "jaxlib": "0.12.2",
+    "fmmax": "1.7.1",
+    "invrs_gym": "1.6.2",
+    "totypes": "0.9.1",
+    "imageruler": "0.3.0",
+    "numpy": "2.5.5"
+   },
+   "reference": {
+    "path": "240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+    "sha256": "fe038afc82832462caa7f7d12138cb1310e57b9dad548a7eadc4840fc3d084d2",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 13.947950273503421,
+    "loss": -12.429614106085532,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     9.962745244465813,
+     9.96487026844325,
+     167.44826631262148
+    ],
+    "enhancement_flux_total": 13.947950273503421,
+    "enhancement_dos_per_dipole": [
+     1.3432009466137962,
+     1.3430321500950182,
+     1.0720362678656485
+    ],
+    "enhancement_dos_total": 1.244668286631821,
+    "collected_power": [
+     12.980408271431013,
+     12.983222352961086,
+     11.325211693864496
+    ],
+    "bare_collected_power": [
+     1.30289472960693,
+     1.3028992855106558,
+     0.06763409346215998
+    ],
+    "minimum_width_px": 10,
+    "minimum_spacing_px": 10,
+    "legal": true
+   },
+   "designs": [
+    {
+     "path": "legal.npz",
+     "sha256": "ae4d1efa72bc31229755c6ea2699a7c42b6b6d3097b19b9689b59eea8e454889",
+     "num_terms": 1201,
+     "grid_um": 0.005,
+     "eval_metric": 12.144864453303265,
+     "loss": -10.822807334783977,
+     "binarization_degree": 1.0,
+     "enhancement_flux_per_dipole": [
+      8.033143175858166,
+      8.028294499453873,
+      170.65391639496764
+     ],
+     "enhancement_flux_total": 12.144864453303265,
+     "enhancement_dos_per_dipole": [
+      1.2246744004326626,
+      1.2245409569373575,
+      1.0109971516819831
+     ],
+     "enhancement_dos_total": 1.1470307150222687,
+     "collected_power": [
+      10.46633990600348,
+      10.460059167207579,
+      11.542022931140878
+     ],
+     "bare_collected_power": [
+      1.30289472960693,
+      1.3028992855106558,
+      0.06763409346215998
+     ],
+     "minimum_width_px": 12,
+     "minimum_spacing_px": 12,
+     "legal": true,
+     "beats_record": false
+    },
+    {
+     "path": "legal.npz",
+     "sha256": "b47215e8152b0ade47af9f86081c2ad9e275360bddbb5e67ad477f50c02678fb",
+     "num_terms": 1201,
+     "grid_um": 0.005,
+     "eval_metric": 10.800526583353195,
+     "loss": -9.62481045179973,
+     "binarization_degree": 1.0,
+     "enhancement_flux_per_dipole": [
+      5.4159761445564705,
+      5.417022852483231,
+      218.23533991983552
+     ],
+     "enhancement_flux_total": 10.800526583353195,
+     "enhancement_dos_per_dipole": [
+      0.8573308707522477,
+      0.8572623233293863,
+      1.4374194122242339
+     ],
+     "enhancement_dos_total": 1.06797987717162,
+     "collected_power": [
+      7.056446774419485,
+      7.057835204095296,
+      14.76014937688441
+     ],
+     "bare_collected_power": [
+      1.30289472960693,
+      1.3028992855106558,
+      0.06763409346215998
+     ],
+     "minimum_width_px": 14,
+     "minimum_spacing_px": 14,
+     "legal": true,
+     "beats_record": false
+    },
+    {
+     "path": "legal.npz",
+     "sha256": "163b53dcbddacb4d4f8b6794106ab1e945531e49af4a0f772335ed2604f05b40",
+     "num_terms": 1201,
+     "grid_um": 0.005,
+     "eval_metric": 10.449466464253785,
+     "loss": -9.311965788399158,
+     "binarization_degree": 1.0,
+     "enhancement_flux_per_dipole": [
+      5.670577249247197,
+      5.675574555497241,
+      194.4733705562773
+     ],
+     "enhancement_flux_total": 10.449466464253785,
+     "enhancement_dos_per_dipole": [
+      0.9373708953028496,
+      0.9375181992206875,
+      0.9300770297258684
+     ],
+     "enhancement_dos_total": 0.9347688850218437,
+     "collected_power": [
+      7.388165211873135,
+      7.394702033219813,
+      13.15303012010453
+     ],
+     "bare_collected_power": [
+      1.30289472960693,
+      1.3028992855106558,
+      0.06763409346215998
+     ],
+     "minimum_width_px": 11,
+     "minimum_spacing_px": 11,
+     "legal": true,
+     "beats_record": false
+    }
+   ]
+  },
+  "ranking_32bit": [
+   {
+    "design": "finished_adam_lr0.03_b2-4-8-16_rings_s0_f16",
+    "mean_eval_metric_32bit": 13.570277214050293
+   },
+   {
+    "design": "finished_adam_lr0.03_b2-4-8-16_noise_s3_f13",
+    "mean_eval_metric_32bit": 11.05512523651123
+   },
+   {
+    "design": "adam_lr0.03_b2-4-8-16_noise_s3_f13",
+    "mean_eval_metric_32bit": 9.754621982574463
+   },
+   {
+    "design": "adam_lr0.03_b2-4-8-16_rings_s0_f16",
+    "mean_eval_metric_32bit": 8.725423812866211
+   }
+  ]
+ }
+}

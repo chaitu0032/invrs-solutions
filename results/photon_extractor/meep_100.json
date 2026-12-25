@@ -1,0 +1,56 @@
+{
+ "eval_metric": {
+  "ours_ecf89adf@100": 11.767331055332546,
+  "record_94f96099@100": 12.532689531930268
+ },
+ "rows": [
+  {
+   "structure": "bare",
+   "dipole": "x",
+   "resolution": 100,
+   "flux": 7.001503461743069e-06,
+   "meep_time": 33.925,
+   "seconds": 283.7
+  },
+  {
+   "structure": "bare",
+   "dipole": "z",
+   "resolution": 100,
+   "flux": 3.486208434983704e-07,
+   "meep_time": 33.925,
+   "seconds": 298.4
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "x",
+   "resolution": 100,
+   "flux": 4.889018300456223e-05,
+   "meep_time": 97.285,
+   "seconds": 931.5
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "z",
+   "resolution": 100,
+   "flux": 7.109998910788523e-05,
+   "meep_time": 133.125,
+   "seconds": 1357.4
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "x",
+   "resolution": 100,
+   "flux": 6.473504645071289e-05,
+   "meep_time": 67.845,
+   "seconds": 674.1
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "z",
+   "resolution": 100,
+   "flux": 5.039440218002076e-05,
+   "meep_time": 76.165,
+   "seconds": 801.8
+  }
+ ]
+}

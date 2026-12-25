@@ -1,0 +1,19 @@
+{
+  "hours": 2.2,
+  "cases": [
+    {
+      "formulation": "JONES_DIRECT_FOURIER"
+    },
+    {
+      "formulation": "FFT"
+    }
+  ],
+  "finish_from": "design",
+  "finish_steps": 60,
+  "finish_top": 2,
+  "finish_share": 0.35,
+  "searches": [
+    {"family": "adam", "config": "lr0.03_b2-4-8-16", "seed": 0, "steps": 120, "init": "rings", "filter_px": 16},
+    {"family": "adam", "config": "lr0.03_b2-4-8-16", "seed": 3, "steps": 120, "init": "noise", "filter_px": 13}
+  ]
+}

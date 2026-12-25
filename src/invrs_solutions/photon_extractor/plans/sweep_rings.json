@@ -1,0 +1,12 @@
+{
+  "hours": 2.0,
+  "finish_top": 3,
+  "finish_steps": 80,
+  "finish_from": "design",
+  "finish_share": 0.42,
+  "searches": [
+    {"family": "adam", "config": "lr0.03_b2-4-8-16", "seed": 0, "steps": 120, "init": "rings"},
+    {"family": "adam", "config": "lr0.03_b2-4-8-16", "seed": 1, "steps": 120, "init": "noisy_rings"},
+    {"family": "adam", "config": "lr0.03_b2-4-8-16", "seed": 2, "steps": 120, "init": "noisy_rings"}
+  ]
+}

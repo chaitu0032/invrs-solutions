@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Run state and caches of results
+.simulation.lock
+.simulation.stop
+state.npz
+latent.npz
+checkpoints/
+
+# Scoring as described in the README
+/env/
+/leaderboard/
+/work/
+/out/
+
+# Local tools
+.DS_Store
+.claude/

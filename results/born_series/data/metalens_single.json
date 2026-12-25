@@ -1,0 +1,3 @@
+[
+{"kind": "cross-check", "design": "design", "field": "ex", "oversample": 2, "sampling": "edges", "border": 2.5, "absorption": 4.0, "ramp": 2.0, "below": 0.3, "above": 0.3, "source_width": 0.04, "dtype": "complex64", "method": "cocr", "restart": 10, "tolerance": 0.0001, "grid": [1600, 1000], "wavelengths": [0.45, 0.55, 0.65], "enhancement": [27.33705304498898, 28.563734217972755, 26.82648757165863], "min": 26.82648757165863, "iterations": [2007, 2097, 1312], "residual": 0.00010348967043682933, "seconds": [4.29425917705521, 4.5270903538912535, 2.8118058652617037], "peak_gb_so_far": 0.508278784, "device": "NVIDIA GeForce RTX 2080 Ti"}
+]

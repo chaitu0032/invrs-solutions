@@ -1,0 +1,13 @@
+{
+  "hours": 1.1,
+  "finish_top": 3,
+  "finish_steps": 80,
+  "finish_from": "design",
+  "finish_share": 1.0,
+  "searches": [
+    {"family": "density", "config": "continuation_2_4_8_16", "seed": 0, "steps": 120, "init": "noise"},
+    {"family": "density", "config": "continuation_2_4_8_16", "seed": 0, "steps": 120, "init": "rings"},
+    {"family": "adam", "config": "lr0.03_b2-4-8-16", "seed": 0, "steps": 120, "init": "noise"},
+    {"family": "neural", "config": "cnn_lbfgsb", "seed": 0, "steps": 120, "init": "noise"}
+  ]
+}

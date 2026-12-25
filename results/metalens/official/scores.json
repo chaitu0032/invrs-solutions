@@ -1,0 +1,95 @@
+[
+ {
+  "design": "refine5_lbfgsb_len_s0",
+  "eval_metric": 28.522051216612173,
+  "enhancement_ex": [
+   30.654580046824726,
+   29.584274183507723,
+   28.522051216612173
+  ],
+  "metrics": {
+   "binarization_degree": 1.0,
+   "enhancement_ex_min": 28.522051216612173,
+   "enhancement_ex_mean": 29.586968482314873,
+   "enhancement_ey_min": 0.7706791159888988,
+   "enhancement_ey_mean": 2.562802863534763
+  },
+  "seconds": 78.1,
+  "reduced_solver": [
+   30.654580886815726,
+   29.584274341235222,
+   28.52204856788245
+  ],
+  "geometry": {
+   "is_binary": true,
+   "is_symmetric": true,
+   "min_width_px": 5,
+   "min_spacing_px": 5,
+   "min_width_nm": 100,
+   "min_spacing_nm": 100,
+   "floating_solid_islands": 5
+  }
+ },
+ {
+  "design": "refine5_lbfgsb_len_s2",
+  "eval_metric": 28.636294847079128,
+  "enhancement_ex": [
+   30.13954413356796,
+   30.004198825796365,
+   28.636294847079128
+  ],
+  "metrics": {
+   "binarization_degree": 1.0,
+   "enhancement_ex_min": 28.636294847079128,
+   "enhancement_ex_mean": 29.593345935481153,
+   "enhancement_ey_min": 0.567601545720668,
+   "enhancement_ey_mean": 1.6186669037500399
+  },
+  "seconds": 61.2,
+  "reduced_solver": [
+   30.139545058363268,
+   30.004199464480788,
+   28.63629243686479
+  ],
+  "geometry": {
+   "is_binary": true,
+   "is_symmetric": true,
+   "min_width_px": 5,
+   "min_spacing_px": 5,
+   "min_width_nm": 100,
+   "min_spacing_nm": 100,
+   "floating_solid_islands": 7
+  }
+ },
+ {
+  "design": "refine5_lbfgsb_len_w5_s6",
+  "eval_metric": 28.6476540599368,
+  "enhancement_ex": [
+   30.106555441986814,
+   29.951147381651754,
+   28.6476540599368
+  ],
+  "metrics": {
+   "binarization_degree": 1.0,
+   "enhancement_ex_min": 28.6476540599368,
+   "enhancement_ex_mean": 29.56845229452512,
+   "enhancement_ey_min": 0.41675682272721215,
+   "enhancement_ey_mean": 1.8428401944569193
+  },
+  "seconds": 60.4,
+  "reduced_solver": [
+   30.106561874052364,
+   29.951153266350648,
+   28.647653844861
+  ],
+  "geometry": {
+   "is_binary": true,
+   "is_symmetric": true,
+   "min_width_px": 5,
+   "min_spacing_px": 5,
+   "min_width_nm": 100,
+   "min_spacing_nm": 100,
+   "floating_solid_islands": 6
+  }
+ }
+]

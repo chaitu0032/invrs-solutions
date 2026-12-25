@@ -1,0 +1,12 @@
+minimum_width=8 minimum_spacing=8 symmetries=()
+defaults: 8 8
+transmission bounds: [[[0.         0.50118723 0.        ]]
+
+ [[0.         0.         0.50118723]]] [[[0.01 1.   0.01]]
+
+ [[0.01 0.01 1.  ]]]
+component: CevicheSimParams(resolution=unyt_quantity(10, 'nm'), wavelengths=unyt_array([1265., 1270., 1275., 1285., 1290., 1295.], 'nm'))
+model spec: WdmSpec(extent_ij=unyt_array([8240, 7600], 'nm'), input_wg_j=unyt_quantity(3800., 'nm'), output_wgs_j=unyt_array([1120., 6480.], 'nm'), wg_width=unyt_quantity(400, 'nm'), wg_mode_padding=unyt_quantity(520, 'nm'), input_mode_i=unyt_quantity(240, 'nm'), output_mode_i=unyt_quantity(8000, 'nm'), variable_region=(unyt_array([920., 600.], 'nm'), unyt_array([7320., 7000.], 'nm')), cladding_permittivity=2.25, slab_permittivity=12.25, input_monitor_offset=unyt_quantity(40, 'nm'), pml_width=20)
+{"design": "220608_mfschubert_wdm_schubert_00", "sha256": "9bd388bf068788ed", "shape": [640, 640], "values": [0.0, 1.0], "solid_fraction": 0.6109, "fixed_solid_pixels": 120, "fixed_solid_broken": 16, "fixed_void_pixels": 2436, "fixed_void_broken": 16, "length_none": [10, 10], "length_edges": [10, 10], "length_large_feature_edges": [10, 10], "length_large_feature_edges_strict": [10, 10]}
+{"design": "261225_ours_robust", "sha256": "144bb1fcb89b277a", "shape": [640, 640], "values": [0.0, 1.0], "solid_fraction": 0.8644, "fixed_solid_pixels": 120, "fixed_solid_broken": 0, "fixed_void_pixels": 2436, "fixed_void_broken": 0, "length_none": [10, 10], "length_edges": [10, 10], "length_large_feature_edges": [10, 10], "length_large_feature_edges_strict": [10, 10]}
+{"design": "261225_ours_start", "sha256": "f62c4f607f4b7497", "shape": [640, 640], "values": [0.0, 1.0], "solid_fraction": 0.8639, "fixed_solid_pixels": 120, "fixed_solid_broken": 0, "fixed_void_pixels": 2436, "fixed_void_broken": 0, "length_none": [2, 8], "length_edges": [8, 8], "length_large_feature_edges": [8, 8], "length_large_feature_edges_strict": [8, 8]}

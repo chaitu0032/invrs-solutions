@@ -1,0 +1,122 @@
+[
+  {
+    "design": "polish_seed2_rank01.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1000,
+    "eval_metric": 0.7414825965241905,
+    "total_efficiency": 0.7668456572716094,
+    "uniformity_error": 0.03307453137005313
+  },
+  {
+    "design": "sweep_seed2_rank01_minimax.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1000,
+    "eval_metric": 0.7381283277423056,
+    "total_efficiency": 0.7672862213983038,
+    "uniformity_error": 0.03800132576714434
+  },
+  {
+    "design": "sweep_seed2_rank03.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1000,
+    "eval_metric": 0.7379249658242191,
+    "total_efficiency": 0.7707959172589414,
+    "uniformity_error": 0.04264546645708242
+  },
+  {
+    "design": "polish_seed2_rank01.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1200,
+    "eval_metric": 0.7338532178390562,
+    "total_efficiency": 0.7664494734854124,
+    "uniformity_error": 0.04252890343589819
+  },
+  {
+    "design": "sweep_seed2_rank01_minimax.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1200,
+    "eval_metric": 0.7325576693714081,
+    "total_efficiency": 0.7668474180568865,
+    "uniformity_error": 0.04471521697545146
+  },
+  {
+    "design": "sweep_seed2_rank03.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1200,
+    "eval_metric": 0.7322073879381615,
+    "total_efficiency": 0.7704969226211049,
+    "uniformity_error": 0.04969459780927952
+  },
+  {
+    "design": "polish_seed2_rank01.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1400,
+    "eval_metric": 0.7346317706544193,
+    "total_efficiency": 0.7664748379851009,
+    "uniformity_error": 0.041544830635784694
+  },
+  {
+    "design": "sweep_seed2_rank01_minimax.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1400,
+    "eval_metric": 0.7333276684291604,
+    "total_efficiency": 0.7668340248169802,
+    "uniformity_error": 0.04369440492134742
+  },
+  {
+    "design": "sweep_seed2_rank03.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1400,
+    "eval_metric": 0.7324260355533192,
+    "total_efficiency": 0.770541383496745,
+    "uniformity_error": 0.04946567278509686
+  },
+  {
+    "design": "polish_seed2_rank01.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1600,
+    "eval_metric": 0.736464795231108,
+    "total_efficiency": 0.766474001784363,
+    "uniformity_error": 0.03915228237799731
+  },
+  {
+    "design": "sweep_seed2_rank01_minimax.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1600,
+    "eval_metric": 0.7348595488481628,
+    "total_efficiency": 0.7668293909858798,
+    "uniformity_error": 0.04169094522657077
+  },
+  {
+    "design": "sweep_seed2_rank03.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1600,
+    "eval_metric": 0.7338960322018433,
+    "total_efficiency": 0.7705654938818465,
+    "uniformity_error": 0.04758772871501799
+  },
+  {
+    "design": "polish_seed2_rank01.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1800,
+    "eval_metric": 0.7359506188915319,
+    "total_efficiency": 0.7664977180050052,
+    "uniformity_error": 0.03985282460198244
+  },
+  {
+    "design": "sweep_seed2_rank01_minimax.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1800,
+    "eval_metric": 0.7344294033984307,
+    "total_efficiency": 0.7668480959820039,
+    "uniformity_error": 0.04227524688844513
+  },
+  {
+    "design": "sweep_seed2_rank03.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1800,
+    "eval_metric": 0.733356301736304,
+    "total_efficiency": 0.7705296582538494,
+    "uniformity_error": 0.04824390095740969
+  }
+]

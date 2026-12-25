@@ -1,0 +1,92 @@
+{
+ "ceviche_waveguide_bend": {
+  "design": "results/ceviche/ceviche_waveguide_bend/params_binary.npz",
+  "run": "refine-s0-1225-125128-0bed",
+  "eval_metric": 0.9385179554007291,
+  "width_spacing_px": [
+   10,
+   10
+  ],
+  "sha256": "5856a9d40c184cf033403ddef962ceb8221f000f47430f7b94257460c2d807c3",
+  "rough": {
+   "design": "results/ceviche/ceviche_waveguide_bend/rough/params_binary.npz",
+   "run": "refine-s0-1224-230435-9d14",
+   "eval_metric": 0.9767452928643109,
+   "width_spacing_px": [
+    8,
+    8
+   ],
+   "sha256": "e34633742f9e0ea41c970cf9373938c4cb8807392f2160a3724a72a03e619bf9"
+  }
+ },
+ "ceviche_beam_splitter": {
+  "design": "results/ceviche/ceviche_beam_splitter/params_binary.npz",
+  "run": "refine-s0-1225-120538-9506",
+  "eval_metric": 0.4607440398493264,
+  "width_spacing_px": [
+   10,
+   10
+  ],
+  "sha256": "384f64061909a77c8a765d5e0e0fd019add66af573ab53887ad0f1cb85afcdf4",
+  "rough": {
+   "design": "results/ceviche/ceviche_beam_splitter/rough/params_binary.npz",
+   "run": "refine-s0-1225-021454-559a",
+   "eval_metric": 0.47244792755978793,
+   "width_spacing_px": [
+    8,
+    8
+   ],
+   "sha256": "417ada7ab451ae760d4c7d4d1c105843d2e28362eeab7ffc9a31fc09dc35795e"
+  }
+ },
+ "ceviche_mode_converter": {
+  "design": "results/ceviche/ceviche_mode_converter/params_binary.npz",
+  "run": "refine-s0-1225-115025-d935",
+  "eval_metric": 0.9310848528339066,
+  "width_spacing_px": [
+   8,
+   8
+  ],
+  "sha256": "91b9eaa6030f44166f97c21c9c9fb5eb3711c8e027eabaa75cd23904e2a120ea",
+  "rough": {
+   "design": "results/ceviche/ceviche_mode_converter/rough/params_binary.npz",
+   "run": "refine-s0-1225-020027-7af0",
+   "eval_metric": 0.9377587525048442,
+   "width_spacing_px": [
+    8,
+    8
+   ],
+   "sha256": "d8326a3daa96deba8797987be69dd8e127681659f5e86cc2097d8c85cf27aba5"
+  }
+ },
+ "ceviche_power_splitter": {
+  "design": "results/ceviche/ceviche_power_splitter/params_binary.npz",
+  "run": "refine-s0-1225-123127-5cb4",
+  "eval_metric": 0.09424661638873623,
+  "width_spacing_px": [
+   8,
+   8
+  ],
+  "sha256": "eb612097e5b827e51e98cb2adca44fea0d6d05142e7b620875f9075f8a76f2db",
+  "rough": {
+   "design": "results/ceviche/ceviche_power_splitter/rough/params_binary.npz",
+   "run": "refine-s0-1225-020641-1d9d",
+   "eval_metric": 0.09468082524305728,
+   "width_spacing_px": [
+    8,
+    8
+   ],
+   "sha256": "013231dfed38fce52ceeefe6cc6954addb342a3032de031b84a0d584f53fe3c9"
+  }
+ },
+ "ceviche_wdm": {
+  "design": "results/ceviche/ceviche_wdm/params_binary.npz",
+  "run": "refine-s0-1225-133413-ae88",
+  "eval_metric": 0.5767743683025294,
+  "width_spacing_px": [
+   10,
+   10
+  ],
+  "sha256": "871cdfc35922ca28fe9fc2770550281e244a16d764742140c29dda0085afa8c7"
+ }
+}

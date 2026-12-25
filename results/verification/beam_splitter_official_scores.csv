@@ -1,0 +1,6 @@
+path,eval_metric,minimum_width,minimum_spacing,binarization_degree
+challenges/ceviche_beam_splitter/solutions/bs_f768.csv,0.44984418382470137,9.0,10.0,1.0
+challenges/ceviche_beam_splitter/solutions/bs_dfd4.csv,0.44846941277819613,11.0,9.0,1.0
+challenges/ceviche_beam_splitter/solutions/bs_7464.csv,0.446322789222367,10.0,10.0,1.0
+challenges/ceviche_beam_splitter/solutions/bs_record.csv,0.10311353075507948,10.0,10.0,1.0
+challenges/ceviche_beam_splitter/solutions/bs_559a.csv,0.47244792419692044,8.0,8.0,1.0

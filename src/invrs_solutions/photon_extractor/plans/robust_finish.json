@@ -1,0 +1,18 @@
+{
+  "hours": 0.8,
+  "finish_from": "legal",
+  "finish_steps": 80,
+  "finish_top": 1,
+  "finish_share": 1.0,
+  "cases": [
+    {
+      "wavelength_um": 0.621
+    },
+    {
+      "wavelength_um": 0.637
+    }
+  ],
+  "searches": [
+    {"family": "adam", "config": "lr0.03_b2-4-8-16", "seed": 0, "steps": 120, "init": "rings", "filter_px": 16}
+  ]
+}

@@ -1,0 +1,3 @@
+path=challenges/ceviche_wdm/solutions/220608_mfschubert_wdm_schubert_00.csv, eval_metric=0.15058755001997684, minimum_width=10.0, minimum_spacing=10.0, binarization_degree=1.0
+path=challenges/ceviche_wdm/solutions/261225_ours_robust.csv, eval_metric=0.5767743683026353, minimum_width=10.0, minimum_spacing=10.0, binarization_degree=1.0
+path=challenges/ceviche_wdm/solutions/261225_ours_start.csv, eval_metric=-4.641428082732249, minimum_width=8.0, minimum_spacing=8.0, binarization_degree=1.0

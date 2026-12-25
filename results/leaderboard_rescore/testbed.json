@@ -1,0 +1,241 @@
+{
+ "runs": {
+  "converter_converter_generator_circle_6_x47530832_w65_s909": {
+   "meep_reflection_db": -44.229709,
+   "meep_transmission_db": -0.049849
+  },
+  "converter_converter_generator_circle_8_x47530832_w50_s956": {
+   "meep_reflection_db": -28.221808,
+   "meep_transmission_db": -0.070066
+  },
+  "converter_converter_meep_min_linewidth_50nm": {
+   "meep_reflection_db": -34.436196,
+   "meep_transmission_db": -0.081319
+  },
+  "converter_converter_schubert_circle_x33491673_w307_s134": {
+   "meep_reflection_db": -34.560803,
+   "meep_transmission_db": -0.200832
+  },
+  "converter_converter_schubert_notched_x33491673_w183_s159": {
+   "meep_reflection_db": -30.881086,
+   "meep_transmission_db": -0.261885
+  },
+  "converter_ours_mode_converter": {
+   "meep_reflection_db": -39.123648,
+   "meep_transmission_db": -0.037365
+  },
+  "metalens_Mo117nm": {
+   "fom": 13.327005411940137,
+   "minimum_length_um": 0.1
+  },
+  "metalens_Mo180nm": {
+   "fom": 13.436613804027035,
+   "minimum_length_um": 0.14
+  },
+  "metalens_Mo242nm": {
+   "fom": 12.243247677483927,
+   "minimum_length_um": 0.08
+  },
+  "metalens_Mo86nm": {
+   "fom": 16.93617938227587,
+   "minimum_length_um": 0.08
+  },
+  "metalens_MoursInvrs": {
+   "fom": 19.88987718602327,
+   "minimum_length_um": 0.1
+  },
+  "metalens_Rasmus123nm": {
+   "fom": 14.743247365549161,
+   "minimum_length_um": 0.09
+  },
+  "metalens_Rasmus209nm": {
+   "fom": 10.999057223109867,
+   "minimum_length_um": 0.18
+  },
+  "metalens_Rasmus256nm": {
+   "fom": 7.7960648448593135,
+   "minimum_length_um": 0.25
+  },
+  "metalens_Rasmus70nm": {
+   "fom": 18.86017148800373,
+   "minimum_length_um": 0.07
+  },
+  "metalens_Mo86nm_100": {
+   "fom": 16.590400989385685,
+   "minimum_length_um": 0.08
+  },
+  "metalens_Mo86nm_150": {
+   "fom": 16.478278222659537,
+   "minimum_length_um": 0.08
+  },
+  "metalens_MoursInvrs_100": {
+   "fom": 23.117080525557057,
+   "minimum_length_um": 0.1
+  },
+  "metalens_MoursInvrs_150": {
+   "fom": 23.635808967628424,
+   "minimum_length_um": 0.1
+  },
+  "metalens_Rasmus123nm_100": {
+   "fom": 15.17489066201731,
+   "minimum_length_um": 0.09
+  },
+  "metalens_Rasmus123nm_150": {
+   "fom": 15.126050123691895,
+   "minimum_length_um": 0.09
+  },
+  "metalens_Rasmus70nm_100": {
+   "fom": 21.012912595904087,
+   "minimum_length_um": 0.07
+  },
+  "metalens_Rasmus70nm_150": {
+   "fom": 21.05834842870592,
+   "minimum_length_um": 0.07
+  },
+  "metalens_MoursInvrs_100_centre": {
+   "fom": 24.11428893673109,
+   "minimum_length_um": 0.1
+  },
+  "metalens_MoursInvrs_5nm_100": {
+   "fom": 24.82377125721409,
+   "minimum_length_um": 0.02
+  },
+  "metalens_MoursInvrs_5nm_100_centre": {
+   "fom": 25.903776948144507,
+   "minimum_length_um": 0.02
+  },
+  "metalens_MoursInvrs_5nm_150_centre": {
+   "fom": 26.505667702517542,
+   "minimum_length_um": 0.02
+  },
+  "metalens_Rasmus70nm_100_centre": {
+   "fom": 21.944050513009074,
+   "minimum_length_um": 0.07
+  },
+  "metalens_Rasmus70nm_5nm_100": {
+   "fom": 21.012912595904094,
+   "minimum_length_um": 0.01
+  },
+  "metalens_Rasmus70nm_5nm_100_centre": {
+   "fom": 21.944050513009145,
+   "minimum_length_um": 0.01
+  },
+  "metalens_Rasmus70nm_5nm_150_centre": {
+   "fom": 22.191050823743556,
+   "minimum_length_um": 0.01
+  }
+ },
+ "unfinished": [],
+ "tables": {
+  "converter_run_py": {
+   "converter_generator_circle_6_x47530832_w65_s909": [
+    "60",
+    "60",
+    "-41.95",
+    "-0.04"
+   ],
+   "converter_generator_circle_8_x47530832_w50_s956": [
+    "80",
+    "80",
+    "-28.26",
+    "-0.06"
+   ],
+   "converter_meep_min_linewidth_50nm": [
+    "50",
+    "50",
+    "-33.33",
+    "-0.07"
+   ],
+   "converter_schubert_circle_x33491673_w307_s134": [
+    "100",
+    "100",
+    "-34.11",
+    "-0.19"
+   ],
+   "converter_schubert_notched_x33491673_w183_s159": [
+    "90",
+    "90",
+    "-30.67",
+    "-0.26"
+   ],
+   "ours_mode_converter": [
+    "80",
+    "80",
+    "-38.55",
+    "-0.03"
+   ]
+  },
+  "lengths_RGB_metalens": {
+   "Ex/Mo117nm": [
+    "100",
+    "140",
+    "100"
+   ],
+   "Ex/Mo180nm": [
+    "140",
+    "160",
+    "140"
+   ],
+   "Ex/Mo242nm": [
+    "180",
+    "260",
+    "180"
+   ],
+   "Ex/Mo86nm": [
+    "80",
+    "80",
+    "80"
+   ],
+   "Ex/MoursInvrs": [
+    "100",
+    "100",
+    "100"
+   ],
+   "Ex/Rasmus123nm": [
+    "90",
+    "100",
+    "90"
+   ],
+   "Ex/Rasmus209nm": [
+    "200",
+    "180",
+    "180"
+   ],
+   "Ex/Rasmus256nm": [
+    "250",
+    "250",
+    "250"
+   ],
+   "Ex/Rasmus70nm": [
+    "70",
+    "80",
+    "70"
+   ],
+   "Ez/Mo101nm": [
+    "80",
+    "80",
+    "80"
+   ],
+   "Ez/Mo195nm": [
+    "240",
+    "180",
+    "180"
+   ],
+   "Ez/Mo242nm": [
+    "200",
+    "360",
+    "200"
+   ],
+   "Ez/Mo70nm": [
+    "20",
+    "20",
+    "20"
+   ],
+   "Ez/wenjin": [
+    "10",
+    "10",
+    "10"
+   ]
+  }
+ }
+}

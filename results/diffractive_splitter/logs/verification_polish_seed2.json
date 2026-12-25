@@ -1,0 +1,98 @@
+{
+  "platform": "NVIDIA GeForce RTX 3090",
+  "published_eval_metric": 0.5963981419901039,
+  "reference": {
+    "default": {
+      "eval_metric": 0.6082498287336634,
+      "binarization_degree": 1.0,
+      "total_efficiency": 0.6472376282546404,
+      "average_efficiency": 0.013208931188870211,
+      "min_efficiency": 0.01244653786958197,
+      "zeroth_order_efficiency": 0.013182020448546232,
+      "zeroth_order_error": -0.002037313991510067,
+      "uniformity_error": 0.06023722635859817,
+      "uniformity_error_without_zeroth_order": 0.06023722635859817
+    },
+    "leaderboard": {
+      "eval_metric": 0.5963983020744063,
+      "binarization_degree": 1.0,
+      "total_efficiency": 0.6405414432340963,
+      "average_efficiency": 0.013072274351716252,
+      "min_efficiency": 0.012194716825539891,
+      "zeroth_order_efficiency": 0.0129479716397427,
+      "zeroth_order_error": -0.009508881823401405,
+      "uniformity_error": 0.06891535532316413,
+      "uniformity_error_without_zeroth_order": 0.06891535532316413
+    }
+  },
+  "designs": [
+    {
+      "design": "invrs-diffractive-splitter-polish-B/results/diffractive_splitter/polish/best/s2_rank01.json",
+      "sha256": "613ee8b2ea0e151a4cf8001ccaa1fdddf83da893657190f8eb9dabd18befcd3b",
+      "length_scale_px": [
+        10,
+        10
+      ],
+      "violations": [],
+      "scores": {
+        "default": {
+          "eval_metric": 0.733344344267526,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7681657061847684,
+          "average_efficiency": 0.015676851146627927,
+          "min_efficiency": 0.015024466703210965,
+          "zeroth_order_efficiency": 0.016130456647274933,
+          "zeroth_order_error": 0.028934732900399822,
+          "uniformity_error": 0.04533053433247997,
+          "uniformity_error_without_zeroth_order": 0.04533053433247997
+        },
+        "leaderboard": {
+          "eval_metric": 0.7414825965241423,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7668456572716091,
+          "average_efficiency": 0.015649911372889982,
+          "min_efficiency": 0.015145086357720999,
+          "zeroth_order_efficiency": 0.01618118820857274,
+          "zeroth_order_error": 0.033947593888811384,
+          "uniformity_error": 0.03307453137011578,
+          "uniformity_error_without_zeroth_order": 0.03251165992636774
+        }
+      },
+      "is_record": true
+    },
+    {
+      "design": "invrs-diffractive-splitter-polish-B/results/diffractive_splitter/polish/best/s2_rank03.json",
+      "sha256": "0660bfbd813eb837b989b5c76221441f9c1b3c9e3681aac6d786cdd77fd58729",
+      "length_scale_px": [
+        10,
+        10
+      ],
+      "violations": [],
+      "scores": {
+        "default": {
+          "eval_metric": 0.7312211225463775,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7720321608069838,
+          "average_efficiency": 0.015755758383815995,
+          "min_efficiency": 0.014984181981103729,
+          "zeroth_order_efficiency": 0.01620907600912098,
+          "zeroth_order_error": 0.02877155223265073,
+          "uniformity_error": 0.05286183702236908,
+          "uniformity_error_without_zeroth_order": 0.05286183702236908
+        },
+        "leaderboard": {
+          "eval_metric": 0.7388966779773238,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.770875245578075,
+          "average_efficiency": 0.015732147868940304,
+          "min_efficiency": 0.015158500468375623,
+          "zeroth_order_efficiency": 0.016470584136909435,
+          "zeroth_order_error": 0.04693804521294979,
+          "uniformity_error": 0.04148345375492054,
+          "uniformity_error_without_zeroth_order": 0.04095442989990491
+        }
+      },
+      "is_record": true
+    }
+  ]
+}

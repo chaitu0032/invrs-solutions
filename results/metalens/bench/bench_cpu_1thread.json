@@ -1,0 +1,12 @@
+[
+ {
+  "device": "cpu",
+  "solver": "symmetric",
+  "vectorized": false,
+  "batch": 1,
+  "forward_s_per_design": 0.816431955997056,
+  "loss_and_gradient_s_per_design": 2.852892784324164,
+  "gradient_to_forward_ratio": 3.494342380119246,
+  "peak_gb": 1.618870272
+ }
+]

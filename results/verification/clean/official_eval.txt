@@ -1,0 +1,13 @@
+path=challenges/ceviche_beam_splitter/solutions/220608_mfschubert_beam_splitter_schubert_00.csv, eval_metric=0.10311357919452571, minimum_width=10.0, minimum_spacing=10.0, binarization_degree=1.0
+path=challenges/ceviche_beam_splitter/solutions/261225_ours_as_is.csv, eval_metric=0.4724479275596135, minimum_width=8.0, minimum_spacing=8.0, binarization_degree=1.0
+path=challenges/ceviche_beam_splitter/solutions/261225_ours_clean.csv, eval_metric=0.4607440398494977, minimum_width=10.0, minimum_spacing=10.0, binarization_degree=1.0
+path=challenges/ceviche_mode_converter/solutions/261225_published_circle_6_w65_s909.csv, eval_metric=0.9095122735719897, minimum_width=6.0, minimum_spacing=6.0, binarization_degree=1.0
+path=challenges/ceviche_mode_converter/solutions/261225_published_circle_8_w50_s956.csv, eval_metric=0.8535863456309383, minimum_width=8.0, minimum_spacing=8.0, binarization_degree=1.0
+path=challenges/ceviche_mode_converter/solutions/261225_ours_as_is.csv, eval_metric=0.9377587525046104, minimum_width=8.0, minimum_spacing=8.0, binarization_degree=1.0
+path=challenges/ceviche_mode_converter/solutions/261225_ours_clean.csv, eval_metric=0.9310848528338903, minimum_width=8.0, minimum_spacing=8.0, binarization_degree=1.0
+path=challenges/ceviche_power_splitter/solutions/261225_published_240812_levelset.csv, eval_metric=0.009036790840624247, minimum_width=9.0, minimum_spacing=8.0, binarization_degree=1.0
+path=challenges/ceviche_power_splitter/solutions/261225_ours_as_is.csv, eval_metric=0.09468082524301956, minimum_width=8.0, minimum_spacing=8.0, binarization_degree=1.0
+path=challenges/ceviche_power_splitter/solutions/261225_ours_clean.csv, eval_metric=0.09424661638867333, minimum_width=8.0, minimum_spacing=8.0, binarization_degree=1.0
+path=challenges/ceviche_waveguide_bend/solutions/220608_mfschubert_waveguide_bend_schubert_00.csv, eval_metric=0.6547941354417329, minimum_width=10.0, minimum_spacing=10.0, binarization_degree=1.0
+path=challenges/ceviche_waveguide_bend/solutions/261225_ours_as_is.csv, eval_metric=0.9767452928635596, minimum_width=8.0, minimum_spacing=8.0, binarization_degree=1.0
+path=challenges/ceviche_waveguide_bend/solutions/261225_ours_clean.csv, eval_metric=0.9385179553966537, minimum_width=10.0, minimum_spacing=10.0, binarization_degree=1.0

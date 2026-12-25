@@ -1,0 +1,34 @@
+[
+  {
+    "design": "pilot_seed0_rank01.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1600,
+    "eval_metric": 0.7038601873863414,
+    "total_efficiency": 0.7657698623814914,
+    "uniformity_error": 0.08084631954908116
+  },
+  {
+    "design": "ref_40b6.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1600,
+    "eval_metric": 0.5892089163037022,
+    "total_efficiency": 0.6380513737779667,
+    "uniformity_error": 0.07654941197769621
+  },
+  {
+    "design": "pilot_seed0_rank01.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1800,
+    "eval_metric": 0.7029028262526466,
+    "total_efficiency": 0.7657545599644212,
+    "uniformity_error": 0.08207817099345117
+  },
+  {
+    "design": "ref_40b6.json",
+    "formulation": "JONES_DIRECT_FOURIER",
+    "num_terms": 1800,
+    "eval_metric": 0.5883579387839311,
+    "total_efficiency": 0.6382478539207721,
+    "uniformity_error": 0.07816699238448847
+  }
+]

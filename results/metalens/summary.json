@@ -1,0 +1,66 @@
+{
+  "challenge": "metalens",
+  "status": "beats the leaderboard; not submitted",
+  "eval_metric": 28.636294847079128,
+  "enhancement_ex": {
+    "0.45": 30.13954413356796,
+    "0.55": 30.004198825796365,
+    "0.65": 28.636294847079128
+  },
+  "geometry": {
+    "is_binary": true,
+    "is_symmetric": true,
+    "min_width_px": 5,
+    "min_spacing_px": 5,
+    "min_width_nm": 100,
+    "min_spacing_nm": 100,
+    "floating_solid_islands": 7
+  },
+  "leaderboard": {
+    "best_overall": 19.954546929533066,
+    "best_at_100nm": 18.800529420963034,
+    "entries": 21,
+    "read_on": "2026-12-25"
+  },
+  "solution_criterion": "The challenge defines no solved threshold. Our record rule: beat the best leaderboard eval metric with width and spacing of at least 5 px.",
+  "beats_leaderboard": true,
+  "run": {
+    "optimizer": "density_lbfgsb",
+    "seed": 2,
+    "steps": 170,
+    "optimize_seconds": 209,
+    "refine_seconds": 150,
+    "where": "RTX A4000, full default resolution, three runs sharing the GPU"
+  },
+  "design": "design.csv",
+  "eval_metric_settings": "unmodified invrs-gym 1.6.2 challenge, default settings, 64 bit",
+  "eval_metric_highest_resolution": {
+    "value": 26.808,
+    "settings": "700 terms, 48 layers, reduced symmetric solver"
+  },
+  "official_metrics": {
+    "binarization_degree": 1.0,
+    "enhancement_ex_min": 28.636294847079128,
+    "enhancement_ex_mean": 29.593345935481153,
+    "enhancement_ey_min": 0.567601545720668,
+    "enhancement_ey_mean": 1.6186669037500399
+  },
+  "leaderboard_rescored": {
+    "leaderboard_mfschubert_2b839ac4": 19.13895053408786,
+    "leaderboard_raelch_070nm": 20.145943849452294
+  },
+  "finite_element_check": {
+    "value": 27.037915759881937,
+    "enhancement_ex": {
+      "0.45": 27.37841653719586,
+      "0.55": 28.81557814463756,
+      "0.65": 27.037915759881937
+    },
+    "settings": "scikit-fem 12.0.2, quadratic elements, 10 nm"
+  },
+  "highest_official_score_of_any_design": {
+    "value": 28.6476540599368,
+    "design": "candidates/sweep/refine5_lbfgsb_len_w5_s6.npz",
+    "why_not_chosen": "falls to 24.50 at the highest resolution and 25.07 with finite elements"
+  }
+}

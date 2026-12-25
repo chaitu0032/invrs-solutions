@@ -1,0 +1,98 @@
+{
+  "platform": "NVIDIA TITAN RTX",
+  "published_eval_metric": 0.5963981419901039,
+  "reference": {
+    "default": {
+      "eval_metric": 0.6082498287336211,
+      "binarization_degree": 1.0,
+      "total_efficiency": 0.6472376282546561,
+      "average_efficiency": 0.013208931188870532,
+      "min_efficiency": 0.012446537869583215,
+      "zeroth_order_efficiency": 0.013182020448544845,
+      "zeroth_order_error": -0.002037313991639377,
+      "uniformity_error": 0.060237226358686356,
+      "uniformity_error_without_zeroth_order": 0.060237226358686356
+    },
+    "leaderboard": {
+      "eval_metric": 0.5963983020748308,
+      "binarization_degree": 1.0,
+      "total_efficiency": 0.6405414432340595,
+      "average_efficiency": 0.013072274351715499,
+      "min_efficiency": 0.012194716825541364,
+      "zeroth_order_efficiency": 0.012947971639729208,
+      "zeroth_order_error": -0.009508881824376519,
+      "uniformity_error": 0.06891535532244779,
+      "uniformity_error_without_zeroth_order": 0.06891535532244779
+    }
+  },
+  "designs": [
+    {
+      "design": "invrs-diffractive-splitter-pilots/results/diffractive_splitter/pilots/rank01/boundary_search/best_feasible.json",
+      "sha256": "41aeafea20fc1fc71717024ab33ae4d5bd09d378e50b8acda1b9dd4b9404404a",
+      "length_scale_px": [
+        10,
+        10
+      ],
+      "violations": [],
+      "scores": {
+        "default": {
+          "eval_metric": 0.717870791385969,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7669307387808459,
+          "average_efficiency": 0.015651647730221343,
+          "min_efficiency": 0.014691017231917023,
+          "zeroth_order_efficiency": 0.01663265818304533,
+          "zeroth_order_error": 0.06267777487285131,
+          "uniformity_error": 0.06396920205971313,
+          "uniformity_error_without_zeroth_order": 0.06396920205971313
+        },
+        "leaderboard": {
+          "eval_metric": 0.7069009104894178,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7660199623071294,
+          "average_efficiency": 0.01563306045524754,
+          "min_efficiency": 0.014481906519580033,
+          "zeroth_order_efficiency": 0.016830135578237607,
+          "zeroth_order_error": 0.07657330606613544,
+          "uniformity_error": 0.07717690755689259,
+          "uniformity_error_without_zeroth_order": 0.07717690755689259
+        }
+      },
+      "is_record": true
+    },
+    {
+      "design": "invrs-diffractive-splitter-pilots/results/diffractive_splitter/pilots/rank02/boundary_search/best_feasible.json",
+      "sha256": "3dd1f5b9f5cc2cb5c409ff4ff2f81dd18799e8110e8610af71f7dd866389678e",
+      "length_scale_px": [
+        11,
+        10
+      ],
+      "violations": [],
+      "scores": {
+        "default": {
+          "eval_metric": 0.7178076662827135,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7740789091272469,
+          "average_efficiency": 0.015797528757698916,
+          "min_efficiency": 0.014763591112843234,
+          "zeroth_order_efficiency": 0.017078321533794162,
+          "zeroth_order_error": 0.08107551476815973,
+          "uniformity_error": 0.07269445295696993,
+          "uniformity_error_without_zeroth_order": 0.07229269158866083
+        },
+        "leaderboard": {
+          "eval_metric": 0.7028051239121151,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7734345346848608,
+          "average_efficiency": 0.015784378258874708,
+          "min_efficiency": 0.014599545167856571,
+          "zeroth_order_efficiency": 0.017533949706673626,
+          "zeroth_order_error": 0.11084196153340584,
+          "uniformity_error": 0.09131918424294821,
+          "uniformity_error_without_zeroth_order": 0.08249555803667279
+        }
+      },
+      "is_record": true
+    }
+  ]
+}

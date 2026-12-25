@@ -1,0 +1,4 @@
+challenge,run_id,optimizer,seed,steps,grid_nm,init_from,eval_metric_continuous,eval_metric,loss,minimum_width,minimum_spacing,solved,runtime_s
+ceviche_waveguide_bend,generator_circle8-s0-1224-220711-d5b3,generator_circle8,0,4,,starts/waveguide_bend.npz,0.8829766165847059,0.8829766165847059,0.10063054509481119,9,8,True,78.7
+ceviche_power_splitter,generator_circle8-s0-1224-220814-8dfa,generator_circle8,0,9,,starts/power_splitter.npz,0.04221138744998836,0.04221138744998836,0.10698199146251741,8,8,True,142.0
+ceviche_mode_converter,generator_circle8-s0-1224-220851-ad61,generator_circle8,0,12,,starts/mode_converter.npz,0.5209096673446508,0.5209096673446508,0.10935065123328416,9,8,True,177.6

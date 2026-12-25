@@ -1,0 +1,22 @@
+{
+  "sha256": {
+    "challenges/diffractive_splitter/solutions/240413_mfschubert_40b6a186a2ad09fe4a4a9e8fbce60f5d38e39bf11f17102c0005612d8eb6df7b.json": "8a9be2c2bc0e226836f7e548896f83eb6743d2d2c14a814f3eed05138c5a3d37",
+    "challenges/diffractive_splitter/solutions/candidate_pilot_seed0_rank01.json": "41aeafea20fc1fc71717024ab33ae4d5bd09d378e50b8acda1b9dd4b9404404a"
+  },
+  "scores": [
+    {
+      "path": "challenges/diffractive_splitter/solutions/240413_mfschubert_40b6a186a2ad09fe4a4a9e8fbce60f5d38e39bf11f17102c0005612d8eb6df7b.json",
+      "num_terms": 1500,
+      "eval_metric": 0.5889871120326952,
+      "total_efficiency": 0.6380055126537248,
+      "uniformity_error": 0.07683068507847557
+    },
+    {
+      "path": "challenges/diffractive_splitter/solutions/candidate_pilot_seed0_rank01.json",
+      "num_terms": 1500,
+      "eval_metric": 0.704040792032391,
+      "total_efficiency": 0.7657748536201401,
+      "uniformity_error": 0.08061646487333213
+    }
+  ]
+}

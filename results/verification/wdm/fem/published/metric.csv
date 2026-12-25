@@ -1,0 +1,3 @@
+challenge,run_id,geometry,distance_from_official_powers,distance_from_fem_powers,distance_from_fem_powers_is,record,largest_power_change_between_last_levels,verdict,reason
+ceviche_wdm,schubert_00,staircase,0.15058748424053192,0.06105543300509453,"cross-check, not an official score",,0.00018040140627995083,undermines,largest main power change 0.0447
+ceviche_wdm,schubert_00,smooth,0.15058748424053192,0.07928983122110367,"cross-check, not an official score",,0.0002061238892416828,undermines,largest main power change 0.0356

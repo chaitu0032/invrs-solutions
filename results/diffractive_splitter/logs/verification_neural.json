@@ -1,0 +1,98 @@
+{
+  "platform": "NVIDIA GeForce RTX 3090",
+  "published_eval_metric": 0.5963981419901039,
+  "reference": {
+    "default": {
+      "eval_metric": 0.6082498287336635,
+      "binarization_degree": 1.0,
+      "total_efficiency": 0.6472376282546405,
+      "average_efficiency": 0.013208931188870213,
+      "min_efficiency": 0.01244653786958197,
+      "zeroth_order_efficiency": 0.013182020448546232,
+      "zeroth_order_error": -0.002037313991510198,
+      "uniformity_error": 0.06023722635859817,
+      "uniformity_error_without_zeroth_order": 0.06023722635859817
+    },
+    "leaderboard": {
+      "eval_metric": 0.5963983020744061,
+      "binarization_degree": 1.0,
+      "total_efficiency": 0.6405414432340962,
+      "average_efficiency": 0.013072274351716248,
+      "min_efficiency": 0.012194716825539891,
+      "zeroth_order_efficiency": 0.0129479716397427,
+      "zeroth_order_error": -0.009508881823401141,
+      "uniformity_error": 0.06891535532316413,
+      "uniformity_error_without_zeroth_order": 0.06891535532316413
+    }
+  },
+  "designs": [
+    {
+      "design": "invrs-diffractive-splitter-neural-chain/results/diffractive_splitter/neural_chain/seed0/boundary_search/best_feasible.json",
+      "sha256": "69bc39854e59978e7cf11f944205b3eb0b8dd9d9d2a85127deff8813fa52aaca",
+      "length_scale_px": [
+        10,
+        10
+      ],
+      "violations": [],
+      "scores": {
+        "default": {
+          "eval_metric": 0.6796351803351043,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7332871471909763,
+          "average_efficiency": 0.014965043820224006,
+          "min_efficiency": 0.013949863339194212,
+          "zeroth_order_efficiency": 0.016152332037619635,
+          "zeroth_order_error": 0.07933743673981819,
+          "uniformity_error": 0.07316638108467893,
+          "uniformity_error_without_zeroth_order": 0.07282439813819526
+        },
+        "leaderboard": {
+          "eval_metric": 0.6692092256177246,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7329782040622872,
+          "average_efficiency": 0.014958738858414023,
+          "min_efficiency": 0.013776929869606344,
+          "zeroth_order_efficiency": 0.015764216682053626,
+          "zeroth_order_error": 0.05384663983130747,
+          "uniformity_error": 0.08699982904149732,
+          "uniformity_error_without_zeroth_order": 0.08699982904149732
+        }
+      },
+      "is_record": true
+    },
+    {
+      "design": "invrs-diffractive-splitter-neural-chain/results/diffractive_splitter/neural_chain/seed1/boundary_search/best_feasible.json",
+      "sha256": "61d99553011e90674ae1a09fbb195bc12e76dadbdca1cc09f26aabff715217bd",
+      "length_scale_px": [
+        10,
+        10
+      ],
+      "violations": [],
+      "scores": {
+        "default": {
+          "eval_metric": 0.6745314887130807,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7351383654267226,
+          "average_efficiency": 0.015002823784218827,
+          "min_efficiency": 0.01399129936300289,
+          "zeroth_order_efficiency": 0.016505545086875583,
+          "zeroth_order_error": 0.10016256434588258,
+          "uniformity_error": 0.08244281561670594,
+          "uniformity_error_without_zeroth_order": 0.08233243042794272
+        },
+        "leaderboard": {
+          "eval_metric": 0.661691077002592,
+          "binarization_degree": 1.0,
+          "total_efficiency": 0.7347970489732816,
+          "average_efficiency": 0.014995858142311868,
+          "min_efficiency": 0.013860562773915555,
+          "zeroth_order_efficiency": 0.016362227493116704,
+          "zeroth_order_error": 0.09111644947810814,
+          "uniformity_error": 0.0994913793854224,
+          "uniformity_error_without_zeroth_order": 0.0994913793854224
+        }
+      },
+      "is_record": true
+    }
+  ]
+}

@@ -1,0 +1,681 @@
+{
+ "scores_64bit": {
+  "record": 13.93144957387209,
+  "margin": 0.001,
+  "precision": "float64",
+  "device": "NVIDIA GeForce RTX 2080 Ti",
+  "versions": {
+   "jax": "0.12.2",
+   "jaxlib": "0.12.2",
+   "fmmax": "1.7.1",
+   "invrs_gym": "1.6.2",
+   "totypes": "0.9.1",
+   "imageruler": "0.3.0",
+   "numpy": "2.5.5"
+  },
+  "reference": {
+   "path": "240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+   "sha256": "fe038afc82832462caa7f7d12138cb1310e57b9dad548a7eadc4840fc3d084d2",
+   "num_terms": 1201,
+   "grid_um": 0.005,
+   "eval_metric": 13.947950273519366,
+   "loss": -12.429614106104747,
+   "binarization_degree": 1.0,
+   "enhancement_flux_per_dipole": [
+    9.962745244481782,
+    9.964870268436162,
+    167.44826631313992
+   ],
+   "enhancement_flux_total": 13.947950273519366,
+   "enhancement_dos_per_dipole": [
+    1.3432009466134505,
+    1.3430321500953928,
+    1.0720362678651423
+   ],
+   "enhancement_dos_total": 1.244668286631646,
+   "collected_power": [
+    12.980408271452552,
+    12.98322235296183,
+    11.325211693899865
+   ],
+   "bare_collected_power": [
+    1.3028947296070035,
+    1.3028992855116572,
+    0.0676340934621618
+   ],
+   "minimum_width_px": 10,
+   "minimum_spacing_px": 10,
+   "legal": true
+  },
+  "designs": [
+   {
+    "path": "noise_s1_x0.975.npz",
+    "sha256": "d9371670d8f77dbddde0efb875dd68758f1f6a440faade53cff8514c06c3e294",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 14.386993328658118,
+    "loss": -12.820864120933127,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     8.458368128338076,
+     8.454688410462076,
+     242.87486942198868
+    ],
+    "enhancement_flux_total": 14.386993328658118,
+    "enhancement_dos_per_dipole": [
+     0.9703422550529569,
+     0.9703681230259569,
+     1.4277161189169856
+    ],
+    "enhancement_dos_total": 1.1364550189642153,
+    "collected_power": [
+     11.020363255487535,
+     11.015607489214727,
+     16.426621618097126
+    ],
+    "bare_collected_power": [
+     1.3028947296070035,
+     1.3028992855116572,
+     0.0676340934621618
+    ],
+    "minimum_width_px": 11,
+    "minimum_spacing_px": 12,
+    "legal": true,
+    "beats_record": true
+   },
+   {
+    "path": "noisy_rings_s1_x0.98.npz",
+    "sha256": "5b343d7c1021bbf808cd4ee9fd9a6ec69c41de2ea8db43ec0f4a3fc4a37449f6",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 13.574044278719569,
+    "loss": -12.096410507283197,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     8.205559396082483,
+     8.203273234417388,
+     220.45409100631727
+    ],
+    "enhancement_flux_total": 13.574044278719569,
+    "enhancement_dos_per_dipole": [
+     0.9591919788310461,
+     0.9590792048921389,
+     1.363068760905071
+    ],
+    "enhancement_dos_total": 1.1058320546764402,
+    "collected_power": [
+     10.690980090633094,
+     10.688038835979317,
+     14.910212595237185
+    ],
+    "bare_collected_power": [
+     1.3028947296070035,
+     1.3028992855116572,
+     0.0676340934621618
+    ],
+    "minimum_width_px": 11,
+    "minimum_spacing_px": 14,
+    "legal": true,
+    "beats_record": false
+   },
+   {
+    "path": "noisy_rings_s2_x0.98.npz",
+    "sha256": "52910c4541b98d168908645081e794b0d64e0a31eeefe6254b48b999d45f4231",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 13.386830929580498,
+    "loss": -11.929576697319881,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     7.8117725776895695,
+     7.807335617960732,
+     228.26713544768447
+    ],
+    "enhancement_flux_total": 13.386830929580498,
+    "enhancement_dos_per_dipole": [
+     1.161638171709299,
+     1.161393269390345,
+     1.266070661395461
+    ],
+    "enhancement_dos_total": 1.1994869522194866,
+    "collected_power": [
+     10.177917320360256,
+     10.17217199839075,
+     15.438640773208638
+    ],
+    "bare_collected_power": [
+     1.3028947296070035,
+     1.3028992855116572,
+     0.0676340934621618
+    ],
+    "minimum_width_px": 13,
+    "minimum_spacing_px": 12,
+    "legal": true,
+    "beats_record": false
+   },
+   {
+    "path": "rings_s0_x0.98.npz",
+    "sha256": "43b1c2b9ee709a46b6dd70a67fb9b2f3c64d0d1d25eecd1d0754130d2bb0d275",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 13.138770043666867,
+    "loss": -11.708519048972892,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     7.095813232966023,
+     7.089426453491607,
+     246.08374224430653
+    ],
+    "enhancement_flux_total": 13.138770043666867,
+    "enhancement_dos_per_dipole": [
+     0.836648142098517,
+     0.836779337882285,
+     1.3811289913844351
+    ],
+    "enhancement_dos_total": 1.03442909953394,
+    "collected_power": [
+     9.245097663507064,
+     9.236808660941657,
+     16.64365082246996
+    ],
+    "bare_collected_power": [
+     1.3028947296070035,
+     1.3028992855116572,
+     0.0676340934621618
+    ],
+    "minimum_width_px": 13,
+    "minimum_spacing_px": 12,
+    "legal": true,
+    "beats_record": false
+   }
+  ]
+ },
+ "scan_32bit": {
+  "exact_bare_at_637nm": {
+   "x": 0.17046922421311708,
+   "z": 0.00860757973993935
+  },
+  "rows": [
+   {
+    "design": "noisy_rings_s1_x0.975",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.561819184963062,
+    "collected": [
+     1.323231142394397,
+     1.3213262266042283,
+     1.636787336699817
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 27.1
+   },
+   {
+    "design": "noisy_rings_s1_x0.98",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.563287521487329,
+    "collected": [
+     1.3636405370673357,
+     1.3537254868721478,
+     1.9053011524433996
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "noisy_rings_s1_x0.985",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 14.332769539413205,
+    "collected": [
+     1.3763842534045785,
+     1.378982650990389,
+     2.1295566948092715
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "noisy_rings_s1_x1",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 15.130112158081722,
+    "collected": [
+     1.3880689533389345,
+     1.388637143738416,
+     2.3799694314294935
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "noisy_rings_s2_x0.975",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 11.429485508375253,
+    "collected": [
+     1.2658530352066977,
+     1.2662922849460525,
+     1.363275124102223
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "noisy_rings_s2_x0.98",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.395051765193417,
+    "collected": [
+     1.297954880461401,
+     1.2970611757161667,
+     1.9703126683527112
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "noisy_rings_s2_x0.985",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 14.193103203286164,
+    "collected": [
+     1.3190413007930835,
+     1.3166792538701273,
+     2.201601680444212
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "noisy_rings_s2_x1",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 15.611625042309639,
+    "collected": [
+     1.4578335139216212,
+     1.4581626775313399,
+     2.4047895353667594
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "rings_s0_x0.975",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 11.522432221415059,
+    "collected": [
+     1.1737924449297847,
+     1.173659368437164,
+     1.5796469182384258
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "rings_s0_x0.98",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.13134952489541,
+    "collected": [
+     1.1783900309582147,
+     1.1798112976307773,
+     2.117251863284987
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "rings_s0_x0.985",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.796468411391313,
+    "collected": [
+     1.1934932397336377,
+     1.1946936042941347,
+     2.3139535164346503
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "rings_s0_x1",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 14.235915396838413,
+    "collected": [
+     1.1760366206266444,
+     1.1752557997800868,
+     2.500621153383839
+    ],
+    "bare": [
+     0.16603430314939852,
+     0.1661606437089492,
+     0.008627082392269253
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "noisy_rings_s1_x0.975",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.585543333738746,
+    "collected": [
+     1.244252798508625,
+     1.2440489262950665,
+     2.265130743688467
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 16.8
+   },
+   {
+    "design": "noisy_rings_s1_x0.98",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.319737722542857,
+    "collected": [
+     1.2158920570295686,
+     1.2155514590594234,
+     2.22898648709667
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 6.9
+   },
+   {
+    "design": "noisy_rings_s1_x0.985",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.70266735289882,
+    "collected": [
+     1.2058181422097345,
+     1.2055765609351958,
+     2.03312915198657
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 6.9
+   },
+   {
+    "design": "noisy_rings_s1_x1",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 11.724683291785027,
+    "collected": [
+     1.1502351079668318,
+     1.1502143071622266,
+     1.801888553463683
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 6.9
+   },
+   {
+    "design": "noisy_rings_s2_x0.975",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.060126702706013,
+    "collected": [
+     1.3100036552974157,
+     1.309768156129487,
+     1.949823145963708
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 6.9
+   },
+   {
+    "design": "noisy_rings_s2_x0.98",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.78356903589439,
+    "collected": [
+     1.3084112381448554,
+     1.3084628144089059,
+     1.8559564133079687
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 6.9
+   },
+   {
+    "design": "noisy_rings_s2_x0.985",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.529825460123469,
+    "collected": [
+     1.31102484099719,
+     1.3116424181023425,
+     1.7613811152321954
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 6.9
+   },
+   {
+    "design": "noisy_rings_s2_x1",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 11.59178778702997,
+    "collected": [
+     1.2619022203951467,
+     1.2620407707837165,
+     1.5318962992454064
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 6.9
+   },
+   {
+    "design": "rings_s0_x0.975",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.685364281925015,
+    "collected": [
+     1.1750474268076372,
+     1.1745424903168973,
+     2.4387688052897554
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 6.9
+   },
+   {
+    "design": "rings_s0_x0.98",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.982732900887497,
+    "collected": [
+     1.1614390781947546,
+     1.1612712120523259,
+     2.2198054255271447
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 6.9
+   },
+   {
+    "design": "rings_s0_x0.985",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.623813034843948,
+    "collected": [
+     1.1647807092082745,
+     1.164554211558128,
+     2.0875986741513626
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 6.9
+   },
+   {
+    "design": "rings_s0_x1",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 11.489096912271195,
+    "collected": [
+     1.1307521742217397,
+     1.130959817341396,
+     1.7581968891377353
+    ],
+    "bare": [
+     0.17062928907725278,
+     0.17062626322921443,
+     0.00863346955453863
+    ],
+    "seconds": 6.9
+   }
+  ]
+ }
+}

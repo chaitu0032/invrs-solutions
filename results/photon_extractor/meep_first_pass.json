@@ -1,0 +1,106 @@
+{
+ "eval_metric": {
+  "ours_ecf89adf@25": 11.159624686806865,
+  "record_94f96099@25": 14.873267814409825,
+  "ours_ecf89adf@50": 12.701333749805526,
+  "record_94f96099@50": 13.083986385067744
+ },
+ "rows": [
+  {
+   "structure": "bare",
+   "dipole": "x",
+   "resolution": 25,
+   "flux": 5.620739510440621e-06,
+   "meep_time": 33.94,
+   "seconds": 2.5
+  },
+  {
+   "structure": "bare",
+   "dipole": "z",
+   "resolution": 25,
+   "flux": 3.7415598375484214e-07,
+   "meep_time": 33.94,
+   "seconds": 3.2
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "x",
+   "resolution": 25,
+   "flux": 3.488681527607246e-05,
+   "meep_time": 72.34,
+   "seconds": 5.6
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "z",
+   "resolution": 25,
+   "flux": 5.98524965985299e-05,
+   "meep_time": 163.22,
+   "seconds": 10.3
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "x",
+   "resolution": 25,
+   "flux": 5.218412355143626e-05,
+   "meep_time": 77.46000000000001,
+   "seconds": 3.8
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "z",
+   "resolution": 25,
+   "flux": 6.839420315551346e-05,
+   "meep_time": 80.02,
+   "seconds": 3.9
+  },
+  {
+   "structure": "bare",
+   "dipole": "x",
+   "resolution": 50,
+   "flux": 6.937408234869055e-06,
+   "meep_time": 33.93,
+   "seconds": 22.9
+  },
+  {
+   "structure": "bare",
+   "dipole": "z",
+   "resolution": 50,
+   "flux": 3.314567589608764e-07,
+   "meep_time": 33.93,
+   "seconds": 22.6
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "x",
+   "resolution": 50,
+   "flux": 5.240620262092911e-05,
+   "meep_time": 80.65,
+   "seconds": 49.3
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "z",
+   "resolution": 50,
+   "flux": 7.562621237677495e-05,
+   "meep_time": 115.21000000000001,
+   "seconds": 69.1
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "x",
+   "resolution": 50,
+   "flux": 6.509938213026192e-05,
+   "meep_time": 60.81,
+   "seconds": 38.2
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "z",
+   "resolution": 50,
+   "flux": 5.567592124632609e-05,
+   "meep_time": 67.21000000000001,
+   "seconds": 42.4
+  }
+ ]
+}

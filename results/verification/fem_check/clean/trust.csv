@@ -1,0 +1,61 @@
+challenge,geometry,level,check,value,limit,passed
+ceviche_beam_splitter,reference,3,linear residual,1.2259025011934691e-14,1e-08,True
+ceviche_beam_splitter,reference,3,net power out of a closed box,9.267836627907998e-09,0.001,True
+ceviche_beam_splitter,reference,3,guided power above 1,0.0,0.0005,True
+ceviche_beam_splitter,reference,3,"launched amplitude over exact, minus 1",6.669056751285041e-09,0.005,True
+ceviche_beam_splitter,reference,3,straight transmission minus 1,2.56031537082535e-08,0.0005,True
+ceviche_beam_splitter,reference,3,straight reflection,3.854086092242267e-18,1e-05,True
+ceviche_beam_splitter,reference,3,power change with a thicker absorber,8.219723488089858e-05,0.001,True
+ceviche_beam_splitter,staircase,3,linear residual,1.5575385990429428e-14,1e-08,True
+ceviche_beam_splitter,staircase,3,net power out of a closed box,2.2158526407936286e-08,0.001,True
+ceviche_beam_splitter,staircase,3,guided power above 1,0.0,0.0005,True
+ceviche_beam_splitter,staircase,3,"launched amplitude over exact, minus 1",8.67039988694529e-08,0.005,True
+ceviche_beam_splitter,smooth,3,linear residual,1.5750477580436166e-14,1e-08,True
+ceviche_beam_splitter,smooth,3,net power out of a closed box,8.569215404892447e-09,0.001,True
+ceviche_beam_splitter,smooth,3,guided power above 1,0.0,0.0005,True
+ceviche_beam_splitter,smooth,3,"launched amplitude over exact, minus 1",2.3760527312344237e-07,0.005,True
+ceviche_mode_converter,reference,3,linear residual,1.1077593358642684e-14,1e-08,True
+ceviche_mode_converter,reference,3,net power out of a closed box,7.91000753125115e-09,0.001,True
+ceviche_mode_converter,reference,3,guided power above 1,6.666240892627684e-10,0.0005,True
+ceviche_mode_converter,reference,3,"launched amplitude over exact, minus 1",7.466559037716536e-09,0.005,True
+ceviche_mode_converter,reference,3,straight transmission minus 1,3.1569011849086337e-09,0.0005,True
+ceviche_mode_converter,reference,3,straight reflection,3.0030480636412597e-17,1e-05,True
+ceviche_mode_converter,reference,3,power change with a thicker absorber,8.135306675260967e-05,0.001,True
+ceviche_mode_converter,staircase,3,linear residual,1.6074503872000504e-14,1e-08,True
+ceviche_mode_converter,staircase,3,net power out of a closed box,2.642642025325878e-09,0.001,True
+ceviche_mode_converter,staircase,3,guided power above 1,0.0,0.0005,True
+ceviche_mode_converter,staircase,3,"launched amplitude over exact, minus 1",5.822906024022245e-07,0.005,True
+ceviche_mode_converter,smooth,3,linear residual,1.705577095759281e-14,1e-08,True
+ceviche_mode_converter,smooth,3,net power out of a closed box,4.588121483236989e-09,0.001,True
+ceviche_mode_converter,smooth,3,guided power above 1,0.0,0.0005,True
+ceviche_mode_converter,smooth,3,"launched amplitude over exact, minus 1",5.924799082457355e-07,0.005,True
+ceviche_power_splitter,reference,3,linear residual,1.1077593358642684e-14,1e-08,True
+ceviche_power_splitter,reference,3,net power out of a closed box,3.555795316051792e-08,0.001,True
+ceviche_power_splitter,reference,3,guided power above 1,0.0,0.0005,True
+ceviche_power_splitter,reference,3,"launched amplitude over exact, minus 1",1.0543396378182024e-08,0.005,True
+ceviche_power_splitter,reference,3,straight transmission minus 1,4.1215443169484445e-08,0.0005,True
+ceviche_power_splitter,reference,3,straight reflection,7.762625600786633e-17,1e-05,True
+ceviche_power_splitter,reference,3,power change with a thicker absorber,0.00010842048333453702,0.001,True
+ceviche_power_splitter,staircase,3,linear residual,1.6793708157192042e-14,1e-08,True
+ceviche_power_splitter,staircase,3,net power out of a closed box,5.825826185232744e-08,0.001,True
+ceviche_power_splitter,staircase,3,guided power above 1,0.0,0.0005,True
+ceviche_power_splitter,staircase,3,"launched amplitude over exact, minus 1",3.069513380138389e-07,0.005,True
+ceviche_power_splitter,smooth,3,linear residual,1.7422869548696583e-14,1e-08,True
+ceviche_power_splitter,smooth,3,net power out of a closed box,5.492078613545599e-08,0.001,True
+ceviche_power_splitter,smooth,3,guided power above 1,0.0,0.0005,True
+ceviche_power_splitter,smooth,3,"launched amplitude over exact, minus 1",5.199436449165873e-06,0.005,True
+ceviche_waveguide_bend,reference,3,linear residual,1.0628089489194054e-14,1e-08,True
+ceviche_waveguide_bend,reference,3,net power out of a closed box,1.0108711083671705e-08,0.001,True
+ceviche_waveguide_bend,reference,3,guided power above 1,0.0,0.0005,True
+ceviche_waveguide_bend,reference,3,"launched amplitude over exact, minus 1",7.433054061145583e-09,0.005,True
+ceviche_waveguide_bend,reference,3,straight transmission minus 1,2.884260064117683e-08,0.0005,True
+ceviche_waveguide_bend,reference,3,straight reflection,2.8601847798017567e-17,1e-05,True
+ceviche_waveguide_bend,reference,3,power change with a thicker absorber,6.289984795282422e-05,0.001,True
+ceviche_waveguide_bend,staircase,3,linear residual,1.2692863160900312e-14,1e-08,True
+ceviche_waveguide_bend,staircase,3,net power out of a closed box,6.876969881892973e-09,0.001,True
+ceviche_waveguide_bend,staircase,3,guided power above 1,0.0,0.0005,True
+ceviche_waveguide_bend,staircase,3,"launched amplitude over exact, minus 1",8.479843871533888e-07,0.005,True
+ceviche_waveguide_bend,smooth,3,linear residual,1.35455778035689e-14,1e-08,True
+ceviche_waveguide_bend,smooth,3,net power out of a closed box,1.663392049806959e-08,0.001,True
+ceviche_waveguide_bend,smooth,3,guided power above 1,0.0,0.0005,True
+ceviche_waveguide_bend,smooth,3,"launched amplitude over exact, minus 1",5.915014159696419e-06,0.005,True

@@ -1,0 +1,3 @@
+path,eval_metric,minimum_width,minimum_spacing,binarization_degree
+challenges/ceviche_power_splitter/solutions/240812_mfschubert_gym_levelset_example.csv,0.009036779186549672,9.0,8.0,1.0
+challenges/ceviche_power_splitter/solutions/ours_power_splitter.csv,0.04221137618601964,8.0,8.0,1.0

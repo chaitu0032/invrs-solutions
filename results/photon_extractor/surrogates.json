@@ -1,0 +1,1088 @@
+{
+ "exact_bare_at_637nm": {
+  "x": 0.17046922421311708,
+  "z": 0.00860757973993935
+ },
+ "rows": [
+  {
+   "design": "finished_neural_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.20373985814601,
+   "collected": [
+    1.1405995913914273,
+    1.1404684611729214,
+    1.5382317864165016
+   ],
+   "bare": [
+    0.1661252154379475,
+    0.16614344655251018,
+    0.008626421913504602
+   ],
+   "seconds": 5.3
+  },
+  {
+   "design": "legal_rings_s0_f16",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 15.829942854843843,
+   "collected": [
+    1.8218728960776818,
+    1.8229344669653447,
+    1.7515423346538934
+   ],
+   "bare": [
+    0.1661252154379475,
+    0.16614344655251018,
+    0.008626421913504602
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.496389367575205,
+   "collected": [
+    1.385352927811292,
+    1.3842420918600902,
+    2.172152850092674
+   ],
+   "bare": [
+    0.1661252154379475,
+    0.16614344655251018,
+    0.008626421913504602
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 13.947482124291895,
+   "collected": [
+    1.6554151262555805,
+    1.6554887197455583,
+    1.4437242430083608
+   ],
+   "bare": [
+    0.1661252154379475,
+    0.16614344655251018,
+    0.008626421913504602
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "refined_adam_noise_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.236685914636134,
+   "collected": [
+    1.3520713971585645,
+    1.3511296437711133,
+    2.150015198454565
+   ],
+   "bare": [
+    0.1661252154379475,
+    0.16614344655251018,
+    0.008626421913504602
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "refined_density_rings_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 13.122417566977141,
+   "collected": [
+    1.2860539008160028,
+    1.2855475046196765,
+    1.9017662320818223
+   ],
+   "bare": [
+    0.1661252154379475,
+    0.16614344655251018,
+    0.008626421913504602
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "finished_neural_s0",
+   "terms": 1200,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 10.47797401225606,
+   "collected": [
+    1.1169090562937212,
+    1.1170461469767046,
+    1.432259107122616
+   ],
+   "bare": [
+    0.1706279358085321,
+    0.17063634432092006,
+    0.008632971582059959
+   ],
+   "seconds": 7.8
+  },
+  {
+   "design": "legal_rings_s0_f16",
+   "terms": 1200,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 9.947257284372986,
+   "collected": [
+    1.0619006594833065,
+    1.0617421597850567,
+    1.3568751666010643
+   ],
+   "bare": [
+    0.1706279358085321,
+    0.17063634432092006,
+    0.008632971582059959
+   ],
+   "seconds": 4.2
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.643966637486344,
+   "collected": [
+    1.2182521576784096,
+    1.2181777126935065,
+    1.6377620551050929
+   ],
+   "bare": [
+    0.1706279358085321,
+    0.17063634432092006,
+    0.008632971582059959
+   ],
+   "seconds": 4.2
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 12.15626342437052,
+   "collected": [
+    1.5293649264744351,
+    1.528771191227193,
+    1.1953070455667925
+   ],
+   "bare": [
+    0.1706279358085321,
+    0.17063634432092006,
+    0.008632971582059959
+   ],
+   "seconds": 4.2
+  },
+  {
+   "design": "refined_adam_noise_s0",
+   "terms": 1200,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.95526134587107,
+   "collected": [
+    1.309481932192433,
+    1.3101875782012942,
+    1.5634435780194342
+   ],
+   "bare": [
+    0.1706279358085321,
+    0.17063634432092006,
+    0.008632971582059959
+   ],
+   "seconds": 4.2
+  },
+  {
+   "design": "refined_density_rings_s0",
+   "terms": 1200,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.43370417909131,
+   "collected": [
+    1.1838274342673167,
+    1.183423947314827,
+    1.6333702875643363
+   ],
+   "bare": [
+    0.1706279358085321,
+    0.17063634432092006,
+    0.008632971582059959
+   ],
+   "seconds": 4.2
+  },
+  {
+   "design": "finished_neural_s0",
+   "terms": 1600,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 10.453992201674206,
+   "collected": [
+    1.111494521705472,
+    1.1113062196848345,
+    1.4328373938190695
+   ],
+   "bare": [
+    0.17054167633153958,
+    0.17054689173795742,
+    0.008599672048371667
+   ],
+   "seconds": 21.8
+  },
+  {
+   "design": "legal_rings_s0_f16",
+   "terms": 1600,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 9.831413302671175,
+   "collected": [
+    1.0450926362251751,
+    1.0453505175454276,
+    1.347486461911883
+   ],
+   "bare": [
+    0.17054167633153958,
+    0.17054689173795742,
+    0.008599672048371667
+   ],
+   "seconds": 8.4
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1600,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.622512879207164,
+   "collected": [
+    1.1925739901406427,
+    1.1927858907349258,
+    1.6788961936016473
+   ],
+   "bare": [
+    0.17054167633153958,
+    0.17054689173795742,
+    0.008599672048371667
+   ],
+   "seconds": 8.4
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1600,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 12.315135930813668,
+   "collected": [
+    1.5297343536299104,
+    1.530204013902314,
+    1.2465198429263369
+   ],
+   "bare": [
+    0.17054167633153958,
+    0.17054689173795742,
+    0.008599672048371667
+   ],
+   "seconds": 8.4
+  },
+  {
+   "design": "refined_adam_noise_s0",
+   "terms": 1600,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.935894699401228,
+   "collected": [
+    1.2931592610417582,
+    1.2928815520539578,
+    1.587801198570096
+   ],
+   "bare": [
+    0.17054167633153958,
+    0.17054689173795742,
+    0.008599672048371667
+   ],
+   "seconds": 8.4
+  },
+  {
+   "design": "refined_density_rings_s0",
+   "terms": 1600,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.522562609699346,
+   "collected": [
+    1.1722408995336417,
+    1.1727502151411409,
+    1.6843135259589372
+   ],
+   "bare": [
+    0.17054167633153958,
+    0.17054689173795742,
+    0.008599672048371667
+   ],
+   "seconds": 8.4
+  },
+  {
+   "design": "finished_neural_s0",
+   "terms": 2000,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 10.431815480168936,
+   "collected": [
+    1.1130644350635763,
+    1.1145961527921717,
+    1.4207237837265951
+   ],
+   "bare": [
+    0.17056659776337296,
+    0.1705566991348656,
+    0.008612986159872037
+   ],
+   "seconds": 38.7
+  },
+  {
+   "design": "legal_rings_s0_f16",
+   "terms": 2000,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 9.828661788010299,
+   "collected": [
+    1.041672181109993,
+    1.0417679134680302,
+    1.3539995465959824
+   ],
+   "bare": [
+    0.17056659776337296,
+    0.1705566991348656,
+    0.008612986159872037
+   ],
+   "seconds": 14.4
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 2000,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.621502367241181,
+   "collected": [
+    1.188755765253184,
+    1.1877957655459035,
+    1.6879095106708761
+   ],
+   "bare": [
+    0.17056659776337296,
+    0.1705566991348656,
+    0.008612986159872037
+   ],
+   "seconds": 14.4
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 2000,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 12.284408600828423,
+   "collected": [
+    1.5319374142860882,
+    1.5304381750067888,
+    1.2339278143279409
+   ],
+   "bare": [
+    0.17056659776337296,
+    0.1705566991348656,
+    0.008612986159872037
+   ],
+   "seconds": 14.5
+  },
+  {
+   "design": "refined_adam_noise_s0",
+   "terms": 2000,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.993376341343037,
+   "collected": [
+    1.287276160960295,
+    1.2872658213790584,
+    1.6199768805990415
+   ],
+   "bare": [
+    0.17056659776337296,
+    0.1705566991348656,
+    0.008612986159872037
+   ],
+   "seconds": 14.5
+  },
+  {
+   "design": "refined_density_rings_s0",
+   "terms": 2000,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.522193626691909,
+   "collected": [
+    1.1700255530221124,
+    1.1716036164030739,
+    1.688100002249893
+   ],
+   "bare": [
+    0.17056659776337296,
+    0.1705566991348656,
+    0.008612986159872037
+   ],
+   "seconds": 14.4
+  },
+  {
+   "design": "finished_neural_s0",
+   "terms": 2800,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 10.418788332252603,
+   "collected": [
+    1.1138982918797709,
+    1.1148484385743433,
+    1.4150721686226984
+   ],
+   "bare": [
+    0.17057328808064365,
+    0.17055014566499363,
+    0.008611946499773435
+   ],
+   "seconds": 101.5
+  },
+  {
+   "design": "legal_rings_s0_f16",
+   "terms": 2800,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 9.883717265379364,
+   "collected": [
+    1.041710863308031,
+    1.043234309371637,
+    1.3717404433659146
+   ],
+   "bare": [
+    0.17057328808064365,
+    0.17055014566499363,
+    0.008611946499773435
+   ],
+   "seconds": 35.6
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 2800,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.701039736166186,
+   "collected": [
+    1.1954626258538696,
+    1.198059198807697,
+    1.6987457567331745
+   ],
+   "bare": [
+    0.17057328808064365,
+    0.17055014566499363,
+    0.008611946499773435
+   ],
+   "seconds": 35.6
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 2800,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 12.308982268507837,
+   "collected": [
+    1.525175814725915,
+    1.527455874851772,
+    1.2522549045329192
+   ],
+   "bare": [
+    0.17057328808064365,
+    0.17055014566499363,
+    0.008611946499773435
+   ],
+   "seconds": 35.5
+  },
+  {
+   "design": "refined_adam_noise_s0",
+   "terms": 2800,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 12.072492774377304,
+   "collected": [
+    1.2910033975328719,
+    1.292433665723217,
+    1.6387407877007312
+   ],
+   "bare": [
+    0.17057328808064365,
+    0.17055014566499363,
+    0.008611946499773435
+   ],
+   "seconds": 35.5
+  },
+  {
+   "design": "refined_density_rings_s0",
+   "terms": 2800,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.541471977249188,
+   "collected": [
+    1.1499975408826557,
+    1.1737335701378027,
+    1.7127299795345388
+   ],
+   "bare": [
+    0.17057328808064365,
+    0.17055014566499363,
+    0.008611946499773435
+   ],
+   "seconds": 35.5
+  },
+  {
+   "design": "finished_neural_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.617,
+   "eval_metric": 9.089011073901789,
+   "collected": [
+    1.0220581171463947,
+    1.022618644091548,
+    1.315611235949458
+   ],
+   "bare": [
+    0.18036353344819986,
+    0.18018081176037692,
+    0.009164522991192586
+   ],
+   "seconds": 9.5
+  },
+  {
+   "design": "legal_rings_s0_f16",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.617,
+   "eval_metric": 12.787512420204694,
+   "collected": [
+    1.6333898719476196,
+    1.6334404750746125,
+    1.460826396942139
+   ],
+   "bare": [
+    0.18036353344819986,
+    0.18018081176037692,
+    0.009164522991192586
+   ],
+   "seconds": 4.6
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.617,
+   "eval_metric": 11.100485423018853,
+   "collected": [
+    1.2287019466867255,
+    1.2263195855276927,
+    1.64892636999792
+   ],
+   "bare": [
+    0.18036353344819986,
+    0.18018081176037692,
+    0.009164522991192586
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.617,
+   "eval_metric": 12.465757450451362,
+   "collected": [
+    1.7100543391947847,
+    1.7096467164098001,
+    1.189000022654631
+   ],
+   "bare": [
+    0.18036353344819986,
+    0.18018081176037692,
+    0.009164522991192586
+   ],
+   "seconds": 4.6
+  },
+  {
+   "design": "refined_adam_noise_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.617,
+   "eval_metric": 11.445282090963536,
+   "collected": [
+    1.3146679012142883,
+    1.3141173489239752,
+    1.6026370379389552
+   ],
+   "bare": [
+    0.18036353344819986,
+    0.18018081176037692,
+    0.009164522991192586
+   ],
+   "seconds": 4.6
+  },
+  {
+   "design": "refined_density_rings_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.617,
+   "eval_metric": 10.26233694749726,
+   "collected": [
+    1.0996288182784102,
+    1.0989094267086108,
+    1.595538732956867
+   ],
+   "bare": [
+    0.18036353344819986,
+    0.18018081176037692,
+    0.009164522991192586
+   ],
+   "seconds": 4.6
+  },
+  {
+   "design": "finished_neural_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.622,
+   "eval_metric": 9.649066061107614,
+   "collected": [
+    1.0438340050833568,
+    1.0434116636003767,
+    1.4091231385055856
+   ],
+   "bare": [
+    0.1767928502997574,
+    0.17653402625298015,
+    0.009026203532608188
+   ],
+   "seconds": 9.6
+  },
+  {
+   "design": "legal_rings_s0_f16",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.622,
+   "eval_metric": 13.600600719368536,
+   "collected": [
+    1.6912696312884898,
+    1.693173087373072,
+    1.5437768430125958
+   ],
+   "bare": [
+    0.1767928502997574,
+    0.17653402625298015,
+    0.009026203532608188
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.622,
+   "eval_metric": 12.140013234574985,
+   "collected": [
+    1.2998397252997576,
+    1.2969602127464452,
+    1.8021712497789035
+   ],
+   "bare": [
+    0.1767928502997574,
+    0.17653402625298015,
+    0.009026203532608188
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.622,
+   "eval_metric": 12.923238227196391,
+   "collected": [
+    1.7147741755660701,
+    1.7156035316233735,
+    1.2523974691118513
+   ],
+   "bare": [
+    0.1767928502997574,
+    0.17653402625298015,
+    0.009026203532608188
+   ],
+   "seconds": 4.6
+  },
+  {
+   "design": "refined_adam_noise_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.622,
+   "eval_metric": 12.350866421117093,
+   "collected": [
+    1.3646021181223347,
+    1.364696147490521,
+    1.7460762238015937
+   ],
+   "bare": [
+    0.1767928502997574,
+    0.17653402625298015,
+    0.009026203532608188
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "refined_density_rings_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.622,
+   "eval_metric": 10.999558532781254,
+   "collected": [
+    1.1392885324906332,
+    1.1385791155756737,
+    1.7078562658660268
+   ],
+   "bare": [
+    0.1767928502997574,
+    0.17653402625298015,
+    0.009026203532608188
+   ],
+   "seconds": 4.6
+  },
+  {
+   "design": "finished_neural_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.627,
+   "eval_metric": 10.229129786682664,
+   "collected": [
+    1.074134208718125,
+    1.07356249069681,
+    1.4842905560318307
+   ],
+   "bare": [
+    0.17320535012653898,
+    0.1729677830423628,
+    0.008890037519895302
+   ],
+   "seconds": 9.5
+  },
+  {
+   "design": "legal_rings_s0_f16",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.627,
+   "eval_metric": 14.46545170705265,
+   "collected": [
+    1.755735947161305,
+    1.7559541731464623,
+    1.6244590282440188
+   ],
+   "bare": [
+    0.17320535012653898,
+    0.1729677830423628,
+    0.008890037519895302
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.627,
+   "eval_metric": 13.093916196464338,
+   "collected": [
+    1.3493039170090035,
+    1.348465072865389,
+    1.951398411575629
+   ],
+   "bare": [
+    0.17320535012653898,
+    0.1729677830423628,
+    0.008890037519895302
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.627,
+   "eval_metric": 13.356184445963518,
+   "collected": [
+    1.7089746436294246,
+    1.7101291491060844,
+    1.3231854049526917
+   ],
+   "bare": [
+    0.17320535012653898,
+    0.1729677830423628,
+    0.008890037519895302
+   ],
+   "seconds": 4.6
+  },
+  {
+   "design": "refined_adam_noise_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.627,
+   "eval_metric": 13.158717649287473,
+   "collected": [
+    1.3871669769287112,
+    1.3858998308376391,
+    1.8991092029882939
+   ],
+   "bare": [
+    0.17320535012653898,
+    0.1729677830423628,
+    0.008890037519895302
+   ],
+   "seconds": 4.5
+  },
+  {
+   "design": "refined_density_rings_s0",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.627,
+   "eval_metric": 11.731801648874615,
+   "collected": [
+    1.1866020913026771,
+    1.1859125020552657,
+    1.7930160979835357
+   ],
+   "bare": [
+    0.17320535012653898,
+    0.1729677830423628,
+    0.008890037519895302
+   ],
+   "seconds": 4.6
+  },
+  {
+   "design": "finished_neural_s0",
+   "terms": 2400,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.763827195744064,
+   "collected": [
+    1.0790416172572546,
+    1.0794741766793388,
+    1.527985747979612
+   ],
+   "bare": [
+    0.1523884127334673,
+    0.15237539702532243,
+    0.008612226846874977
+   ],
+   "seconds": 67.2
+  },
+  {
+   "design": "legal_rings_s0_f16",
+   "terms": 2400,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 13.401733330359814,
+   "collected": [
+    1.2841095729750032,
+    1.2823509926698649,
+    1.6333215090693263
+   ],
+   "bare": [
+    0.1523884127334673,
+    0.15237539702532243,
+    0.008612226846874977
+   ],
+   "seconds": 25.1
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 2400,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.082064122841068,
+   "collected": [
+    1.2134819614643955,
+    1.2103827632203397,
+    1.989116717358025
+   ],
+   "bare": [
+    0.1523884127334673,
+    0.15237539702532243,
+    0.008612226846874977
+   ],
+   "seconds": 25.1
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 2400,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.009499081285309,
+   "collected": [
+    1.5357418936126088,
+    1.537225441056855,
+    1.3172739622544272
+   ],
+   "bare": [
+    0.1523884127334673,
+    0.15237539702532243,
+    0.008612226846874977
+   ],
+   "seconds": 25.1
+  },
+  {
+   "design": "refined_adam_noise_s0",
+   "terms": 2400,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.407988266255334,
+   "collected": [
+    1.3293525394128296,
+    1.3255227585228124,
+    1.8602429604043769
+   ],
+   "bare": [
+    0.1523884127334673,
+    0.15237539702532243,
+    0.008612226846874977
+   ],
+   "seconds": 25.1
+  },
+  {
+   "design": "refined_density_rings_s0",
+   "terms": 2400,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 13.506748717256238,
+   "collected": [
+    1.176656873858705,
+    1.173701943183432,
+    1.8823325634002688
+   ],
+   "bare": [
+    0.1523884127334673,
+    0.15237539702532243,
+    0.008612226846874977
+   ],
+   "seconds": 25.1
+  }
+ ]
+}

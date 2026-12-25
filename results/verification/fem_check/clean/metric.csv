@@ -1,0 +1,9 @@
+challenge,run_id,geometry,distance_from_official_powers,distance_from_fem_powers,distance_from_fem_powers_is,record,largest_power_change_between_last_levels,verdict,reason
+ceviche_beam_splitter,refine-s0-1225-120538-9506,staircase,0.4607437551021576,0.4447490870952606,"cross-check, not an official score",0.10311,2.177732975006119e-06,agrees,largest main power change 0.0017
+ceviche_beam_splitter,refine-s0-1225-120538-9506,smooth,0.4607437551021576,0.4423449635505676,"cross-check, not an official score",0.10311,9.73197801351633e-06,agrees,largest main power change 0.0020
+ceviche_mode_converter,refine-s0-1225-115025-d935,staircase,0.931084930896759,0.9275179505348206,"cross-check, not an official score",0.90951,2.652765771049559e-06,agrees,largest main power change 0.0004
+ceviche_mode_converter,refine-s0-1225-115025-d935,smooth,0.931084930896759,0.9229205250740051,"cross-check, not an official score",0.90951,1.8684154409198683e-06,agrees,largest main power change 0.0009
+ceviche_power_splitter,refine-s0-1225-123127-5cb4,staircase,0.09424660354852676,0.09406579285860062,"cross-check, not an official score",0.00904,4.048985477400624e-06,agrees,largest main power change 0.0001
+ceviche_power_splitter,refine-s0-1225-123127-5cb4,smooth,0.09424660354852676,0.09329412132501602,"cross-check, not an official score",0.00904,8.137747799119577e-06,mixed,largest main power change 0.0005; a weak power is 8.9 dB higher
+ceviche_waveguide_bend,refine-s0-1225-125128-0bed,staircase,0.9385181665420532,0.9326634407043457,"cross-check, not an official score",0.65479,1.4643155406890429e-05,agrees,largest main power change 0.0006
+ceviche_waveguide_bend,refine-s0-1225-125128-0bed,smooth,0.9385181665420532,0.9334746599197388,"cross-check, not an official score",0.65479,1.3552619598344862e-05,agrees,largest main power change 0.0005

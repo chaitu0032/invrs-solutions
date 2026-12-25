@@ -1,0 +1,3 @@
+stock: forward 0.945 s, forward+adjoint 1.823 s, ratio 1.93, pixels 1600
+ours: forward 0.570 s, forward+adjoint 0.625 s, ratio 1.10, pixels 1600
+gradient relative difference 1.2493665501236065e-11

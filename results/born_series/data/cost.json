@@ -1,0 +1,104 @@
+{
+ "note": "Hours of each job times the price of its machine. Idle time and machine start-up are shared by the fleet and not included.",
+ "total_usd": 1.43,
+ "jobs": [
+  {
+   "job": "invrs-born-series-smoke-cpu",
+   "machine": "CPU x40",
+   "usd_per_hour": 0.2618,
+   "hours": 0.409,
+   "usd": 0.107
+  },
+  {
+   "job": "invrs-born-series-crosscheck",
+   "machine": "RTX 3090",
+   "usd_per_hour": 0.2244,
+   "hours": 1.3,
+   "usd": 0.292
+  },
+  {
+   "job": "invrs-born-series-large",
+   "machine": "RTX 2080 Ti",
+   "usd_per_hour": 0.122,
+   "hours": 0.235,
+   "usd": 0.029
+  },
+  {
+   "job": "invrs-born-series-benchmark",
+   "machine": "RTX A4000",
+   "usd_per_hour": 0.0938,
+   "hours": 0.314,
+   "usd": 0.029
+  },
+  {
+   "job": "invrs-born-series-followup",
+   "machine": "RTX 2080 Ti",
+   "usd_per_hour": 0.122,
+   "hours": 0.579,
+   "usd": 0.071
+  },
+  {
+   "job": "invrs-born-series-ceviche",
+   "machine": "RTX 2080 Ti",
+   "usd_per_hour": 0.122,
+   "hours": 0.844,
+   "usd": 0.103
+  },
+  {
+   "job": "invrs-born-series-harness",
+   "machine": "RTX A4000",
+   "usd_per_hour": 0.0938,
+   "hours": 0.199,
+   "usd": 0.019
+  },
+  {
+   "job": "invrs-born-series-lens",
+   "machine": "RTX 3090",
+   "usd_per_hour": 0.2111,
+   "hours": 0.358,
+   "usd": 0.076
+  },
+  {
+   "job": "invrs-born-series-probe",
+   "machine": "RTX 3090",
+   "usd_per_hour": 0.2111,
+   "hours": 1.021,
+   "usd": 0.216
+  },
+  {
+   "job": "invrs-born-series-harness2",
+   "machine": "RTX 3090",
+   "usd_per_hour": 0.2244,
+   "hours": 1.018,
+   "usd": 0.228
+  },
+  {
+   "job": "invrs-born-series-lens2",
+   "machine": "RTX 2080 Ti",
+   "usd_per_hour": 0.122,
+   "hours": 0.737,
+   "usd": 0.09
+  },
+  {
+   "job": "invrs-born-series-harness3",
+   "machine": "RTX A4000",
+   "usd_per_hour": 0.0938,
+   "hours": 0.726,
+   "usd": 0.068
+  },
+  {
+   "job": "invrs-born-series-lens3",
+   "machine": "RTX 3060",
+   "usd_per_hour": 0.0833,
+   "hours": 0.675,
+   "usd": 0.056
+  },
+  {
+   "job": "invrs-born-series-lens4",
+   "machine": "RTX 3060",
+   "usd_per_hour": 0.0833,
+   "hours": 0.506,
+   "usd": 0.042
+  }
+ ]
+}

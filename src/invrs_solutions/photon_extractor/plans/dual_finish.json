@@ -1,0 +1,22 @@
+{
+  "hours": 1.5,
+  "cases": [
+    {
+      "formulation": "JONES_DIRECT_FOURIER"
+    },
+    {
+      "formulation": "FFT"
+    }
+  ],
+  "finish_from": "design",
+  "finish_steps": 60,
+  "finish_top": 4,
+  "finish_share": 1.0,
+  "starts": [
+    "finished_adam_lr0.03_b2-4-8-16_noise_s1",
+    "finished_adam_lr0.03_b2-4-8-16_noise_s2",
+    "finished_adam_lr0.03_b2-4-8-16_noise_s0_f13",
+    "finished_adam_lr0.03_b2-4-8-16_noise_s0"
+  ],
+  "searches": []
+}

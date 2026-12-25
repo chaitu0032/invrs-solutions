@@ -1,0 +1,386 @@
+[
+ {
+  "design": "ours_ecf89adf",
+  "seconds": 25.4,
+  "rss_gb": 1.55,
+  "num_terms": 793,
+  "grid_um": 0.005,
+  "eval_metric": 13.583298683166504,
+  "loss": -11.266131401062012,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   8.697867393493652,
+   8.693403244018555,
+   187.43197631835938
+  ],
+  "enhancement_flux_total": 13.583298683166504,
+  "enhancement_dos_per_dipole": [
+   1.026589035987854,
+   1.0264769792556763,
+   1.316633701324463
+  ],
+  "enhancement_dos_total": 1.1319363117218018,
+  "collected_power": [
+   10.525370597839355,
+   10.519712448120117,
+   12.753310203552246
+  ],
+  "bare_collected_power": [
+   1.2101093530654907,
+   1.2100797891616821,
+   0.0680423378944397
+  ]
+ },
+ {
+  "design": "record_94f96099",
+  "seconds": 3.8,
+  "rss_gb": 1.59,
+  "num_terms": 793,
+  "grid_um": 0.005,
+  "eval_metric": 10.926542282104492,
+  "loss": -9.062589645385742,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   7.894267559051514,
+   7.890847682952881,
+   118.84195709228516
+  ],
+  "enhancement_flux_total": 10.926542282104492,
+  "enhancement_dos_per_dipole": [
+   1.3043899536132812,
+   1.3042832612991333,
+   1.1545268297195435
+  ],
+  "enhancement_dos_total": 1.2499057054519653,
+  "collected_power": [
+   9.552927017211914,
+   9.548555374145508,
+   8.086284637451172
+  ],
+  "bare_collected_power": [
+   1.2101093530654907,
+   1.2100797891616821,
+   0.0680423378944397
+  ]
+ },
+ {
+  "design": "ours_ecf89adf",
+  "seconds": 20.5,
+  "rss_gb": 1.75,
+  "num_terms": 997,
+  "grid_um": 0.005,
+  "eval_metric": 15.974059104919434,
+  "loss": -13.001853942871094,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   9.439523696899414,
+   9.440951347351074,
+   244.8915252685547
+  ],
+  "enhancement_flux_total": 15.974059104919434,
+  "enhancement_dos_per_dipole": [
+   0.9881467223167419,
+   0.988073468208313,
+   1.2368160486221313
+  ],
+  "enhancement_dos_total": 1.0785350799560547,
+  "collected_power": [
+   11.205561637878418,
+   11.205995559692383,
+   16.59400749206543
+  ],
+  "bare_collected_power": [
+   1.1870896816253662,
+   1.1869561672210693,
+   0.0677606463432312
+  ]
+ },
+ {
+  "design": "record_94f96099",
+  "seconds": 5.0,
+  "rss_gb": 1.75,
+  "num_terms": 997,
+  "grid_um": 0.005,
+  "eval_metric": 13.30699634552002,
+  "loss": -10.831037521362305,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   9.70395565032959,
+   9.698566436767578,
+   139.63670349121094
+  ],
+  "enhancement_flux_total": 13.30699634552002,
+  "enhancement_dos_per_dipole": [
+   1.3040573596954346,
+   1.3041130304336548,
+   1.1287004947662354
+  ],
+  "enhancement_dos_total": 1.240318775177002,
+  "collected_power": [
+   11.519465446472168,
+   11.511773109436035,
+   9.461873054504395
+  ],
+  "bare_collected_power": [
+   1.1870896816253662,
+   1.1869561672210693,
+   0.0677606463432312
+  ]
+ },
+ {
+  "design": "ours_ecf89adf",
+  "seconds": 23.8,
+  "rss_gb": 1.81,
+  "num_terms": 1201,
+  "grid_um": 0.005,
+  "eval_metric": 14.486372947692871,
+  "loss": -12.910429000854492,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   8.336175918579102,
+   8.33073616027832,
+   251.5723114013672
+  ],
+  "enhancement_flux_total": 14.486372947692871,
+  "enhancement_dos_per_dipole": [
+   0.9619784355163574,
+   0.961834728717804,
+   1.1375445127487183
+  ],
+  "enhancement_dos_total": 1.0256925821304321,
+  "collected_power": [
+   10.8656644821167,
+   10.851360321044922,
+   17.014259338378906
+  ],
+  "bare_collected_power": [
+   1.3034350872039795,
+   1.3025691509246826,
+   0.06763168424367905
+  ]
+ },
+ {
+  "design": "record_94f96099",
+  "seconds": 6.1,
+  "rss_gb": 1.81,
+  "num_terms": 1201,
+  "grid_um": 0.005,
+  "eval_metric": 13.948594093322754,
+  "loss": -12.431154251098633,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   9.959676742553711,
+   9.965987205505371,
+   167.52915954589844
+  ],
+  "enhancement_flux_total": 13.948594093322754,
+  "enhancement_dos_per_dipole": [
+   1.3434169292449951,
+   1.3431737422943115,
+   1.0719308853149414
+  ],
+  "enhancement_dos_total": 1.2447444200515747,
+  "collected_power": [
+   12.981792449951172,
+   12.981388092041016,
+   11.330279350280762
+  ],
+  "bare_collected_power": [
+   1.3034350872039795,
+   1.3025691509246826,
+   0.06763168424367905
+  ]
+ },
+ {
+  "design": "ours_ecf89adf",
+  "seconds": 26.6,
+  "rss_gb": 1.85,
+  "num_terms": 1405,
+  "grid_um": 0.005,
+  "eval_metric": 14.242088317871094,
+  "loss": -13.380782127380371,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   8.544668197631836,
+   8.550619125366211,
+   245.95938110351562
+  ],
+  "enhancement_flux_total": 14.242088317871094,
+  "enhancement_dos_per_dipole": [
+   0.9329395890235901,
+   0.9335678219795227,
+   1.0332056283950806
+  ],
+  "enhancement_dos_total": 0.9695507884025574,
+  "collected_power": [
+   11.753007888793945,
+   11.761273384094238,
+   16.62806510925293
+  ],
+  "bare_collected_power": [
+   1.3754786252975464,
+   1.3754879236221313,
+   0.0676049217581749
+  ]
+ },
+ {
+  "design": "record_94f96099",
+  "seconds": 8.1,
+  "rss_gb": 1.85,
+  "num_terms": 1405,
+  "grid_um": 0.005,
+  "eval_metric": 12.901399612426758,
+  "loss": -12.121172904968262,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   9.505420684814453,
+   9.505800247192383,
+   151.08221435546875
+  ],
+  "enhancement_flux_total": 12.901399612426758,
+  "enhancement_dos_per_dipole": [
+   1.3176398277282715,
+   1.3177241086959839,
+   1.0229493379592896
+  ],
+  "enhancement_dos_total": 1.2106510400772095,
+  "collected_power": [
+   13.074502944946289,
+   13.075112342834473,
+   10.21390151977539
+  ],
+  "bare_collected_power": [
+   1.3754786252975464,
+   1.3754879236221313,
+   0.0676049217581749
+  ]
+ },
+ {
+  "design": "ours_ecf89adf",
+  "seconds": 30.3,
+  "rss_gb": 2.05,
+  "num_terms": 1605,
+  "grid_um": 0.005,
+  "eval_metric": 15.440078735351562,
+  "loss": -13.00266170501709,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   9.085441589355469,
+   9.05205249786377,
+   248.06301879882812
+  ],
+  "enhancement_flux_total": 15.440078735351562,
+  "enhancement_dos_per_dipole": [
+   0.9073500037193298,
+   0.9072763919830322,
+   1.0288238525390625
+  ],
+  "enhancement_dos_total": 0.9515520930290222,
+  "collected_power": [
+   11.172036170959473,
+   11.128559112548828,
+   16.707387924194336
+  ],
+  "bare_collected_power": [
+   1.229663610458374,
+   1.2293962240219116,
+   0.06735138595104218
+  ]
+ },
+ {
+  "design": "record_94f96099",
+  "seconds": 10.0,
+  "rss_gb": 2.05,
+  "num_terms": 1605,
+  "grid_um": 0.005,
+  "eval_metric": 13.373992919921875,
+  "loss": -11.262735366821289,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   10.085082054138184,
+   10.086645126342773,
+   133.4265594482422
+  ],
+  "enhancement_flux_total": 13.373992919921875,
+  "enhancement_dos_per_dipole": [
+   1.2841612100601196,
+   1.2838246822357178,
+   1.0110125541687012
+  ],
+  "enhancement_dos_total": 1.1846076250076294,
+  "collected_power": [
+   12.401257514953613,
+   12.400483131408691,
+   8.98646354675293
+  ],
+  "bare_collected_power": [
+   1.229663610458374,
+   1.2293962240219116,
+   0.06735138595104218
+  ]
+ },
+ {
+  "design": "ours_ecf89adf",
+  "seconds": 41.5,
+  "rss_gb": 2.15,
+  "num_terms": 2001,
+  "grid_um": 0.005,
+  "eval_metric": 14.209343910217285,
+  "loss": -11.880523681640625,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   8.00450611114502,
+   7.98728084564209,
+   238.80667114257812
+  ],
+  "enhancement_flux_total": 14.209343910217285,
+  "enhancement_dos_per_dipole": [
+   0.845371663570404,
+   0.8448725938796997,
+   0.9514417052268982
+  ],
+  "enhancement_dos_total": 0.8838473558425903,
+  "collected_power": [
+   9.771320343017578,
+   9.745022773742676,
+   16.125228881835938
+  ],
+  "bare_collected_power": [
+   1.2207274436950684,
+   1.2200676202774048,
+   0.06752420216798782
+  ]
+ },
+ {
+  "design": "record_94f96099",
+  "seconds": 15.1,
+  "rss_gb": 2.15,
+  "num_terms": 2001,
+  "grid_um": 0.005,
+  "eval_metric": 13.855036735534668,
+  "loss": -11.584285736083984,
+  "binarization_degree": 1.0,
+  "enhancement_flux_per_dipole": [
+   10.125879287719727,
+   10.115778923034668,
+   148.83529663085938
+  ],
+  "enhancement_flux_total": 13.855036735534668,
+  "enhancement_dos_per_dipole": [
+   1.2502399682998657,
+   1.2500308752059937,
+   1.0484116077423096
+  ],
+  "enhancement_dos_total": 1.1766610145568848,
+  "collected_power": [
+   12.36093807220459,
+   12.341934204101562,
+   10.049983978271484
+  ],
+  "bare_collected_power": [
+   1.2207274436950684,
+   1.2200676202774048,
+   0.06752420216798782
+  ]
+ }
+]

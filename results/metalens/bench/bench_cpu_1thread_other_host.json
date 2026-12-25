@@ -1,0 +1,42 @@
+[
+ {
+  "device": "cpu",
+  "solver": "symmetric",
+  "vectorized": false,
+  "batch": 1,
+  "forward_s_per_design": 1.0579565756876643,
+  "loss_and_gradient_s_per_design": 3.6372266923620677,
+  "gradient_to_forward_ratio": 3.4379735198468766,
+  "peak_gb": 1.501396992
+ },
+ {
+  "device": "cpu",
+  "solver": "symmetric",
+  "vectorized": true,
+  "batch": 2,
+  "forward_s_per_design": 1.1374791303339105,
+  "loss_and_gradient_s_per_design": 3.1344786078164666,
+  "gradient_to_forward_ratio": 2.7556361468331563,
+  "peak_gb": 1.784598528
+ },
+ {
+  "device": "cpu",
+  "solver": "general",
+  "vectorized": false,
+  "batch": 1,
+  "forward_s_per_design": 3.5061553256819025,
+  "loss_and_gradient_s_per_design": 7.605628847998257,
+  "gradient_to_forward_ratio": 2.169221880242587,
+  "peak_gb": 1.784598528
+ },
+ {
+  "device": "cpu",
+  "solver": "general",
+  "vectorized": true,
+  "batch": 2,
+  "forward_s_per_design": 7.024119174321338,
+  "loss_and_gradient_s_per_design": 6.516585967833332,
+  "gradient_to_forward_ratio": 0.9277442204649036,
+  "peak_gb": 1.968242688
+ }
+]

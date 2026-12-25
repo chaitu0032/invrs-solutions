@@ -1,0 +1,156 @@
+{
+ "eval_metric": {
+  "ours_ecf89adf@40": 10.918564104003934,
+  "record_94f96099@40": 12.454976745250962,
+  "ours_ecf89adf@60": 11.474902966405722,
+  "record_94f96099@60": 12.74866402533943,
+  "ours_ecf89adf@80": 11.718884976117444,
+  "record_94f96099@80": 12.520805349817405
+ },
+ "rows": [
+  {
+   "structure": "bare",
+   "dipole": "x",
+   "resolution": 40,
+   "flux": 7.334616303098859e-06,
+   "meep_time": 33.800000000000004,
+   "seconds": 12.4
+  },
+  {
+   "structure": "bare",
+   "dipole": "z",
+   "resolution": 40,
+   "flux": 3.3862442282810107e-07,
+   "meep_time": 33.800000000000004,
+   "seconds": 8.6
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "x",
+   "resolution": 40,
+   "flux": 5.1034390796572694e-05,
+   "meep_time": 87.98750000000001,
+   "seconds": 41.9
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "z",
+   "resolution": 40,
+   "flux": 6.179546744199905e-05,
+   "meep_time": 164.4875,
+   "seconds": 52.0
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "x",
+   "resolution": 40,
+   "flux": 6.83878340485293e-05,
+   "meep_time": 67.5875,
+   "seconds": 24.2
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "z",
+   "resolution": 40,
+   "flux": 5.014684219550914e-05,
+   "meep_time": 79.0625,
+   "seconds": 28.7
+  },
+  {
+   "structure": "bare",
+   "dipole": "x",
+   "resolution": 60,
+   "flux": 7.1100914151577715e-06,
+   "meep_time": 34.016666666666666,
+   "seconds": 36.0
+  },
+  {
+   "structure": "bare",
+   "dipole": "z",
+   "resolution": 60,
+   "flux": 3.452886834596295e-07,
+   "meep_time": 34.016666666666666,
+   "seconds": 32.6
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "x",
+   "resolution": 60,
+   "flux": 5.0121261334119184e-05,
+   "meep_time": 75.725,
+   "seconds": 166.8
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "z",
+   "resolution": 60,
+   "flux": 6.689484961227843e-05,
+   "meep_time": 100.75,
+   "seconds": 186.4
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "x",
+   "resolution": 60,
+   "flux": 6.750857285534227e-05,
+   "meep_time": 61.608333333333334,
+   "seconds": 97.9
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "z",
+   "resolution": 60,
+   "flux": 5.067315698908724e-05,
+   "meep_time": 68.66666666666667,
+   "seconds": 108.4
+  },
+  {
+   "structure": "bare",
+   "dipole": "x",
+   "resolution": 80,
+   "flux": 7.035303390697611e-06,
+   "meep_time": 33.79375,
+   "seconds": 115.8
+  },
+  {
+   "structure": "bare",
+   "dipole": "z",
+   "resolution": 80,
+   "flux": 3.4754742373039893e-07,
+   "meep_time": 33.79375,
+   "seconds": 115.6
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "x",
+   "resolution": 80,
+   "flux": 4.957049330400126e-05,
+   "meep_time": 75.86875,
+   "seconds": 379.4
+  },
+  {
+   "structure": "ours_ecf89adf",
+   "dipole": "z",
+   "resolution": 80,
+   "flux": 6.982370408978867e-05,
+   "meep_time": 165.75625000000002,
+   "seconds": 648.8
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "x",
+   "resolution": 80,
+   "flux": 6.49917900359132e-05,
+   "meep_time": 64.39375,
+   "seconds": 288.5
+  },
+  {
+   "structure": "record_94f96099",
+   "dipole": "z",
+   "resolution": 80,
+   "flux": 5.05433222342028e-05,
+   "meep_time": 80.96875,
+   "seconds": 339.6
+  }
+ ]
+}

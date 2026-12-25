@@ -1,0 +1,8 @@
+path,eval_metric,minimum_width,minimum_spacing,binarization_degree
+challenges/ceviche_waveguide_bend/solutions/wb_refined.csv,0.976745286499943,8.0,8.0,1.0
+challenges/ceviche_power_splitter/solutions/ps_refined.csv,0.08888026169753079,8.0,8.0,1.0
+challenges/ceviche_mode_converter/solutions/mc_refined.csv,0.8553740940006925,8.0,8.0,1.0
+challenges/ceviche_mode_converter/solutions/record.csv,0.8535863489036242,8.0,8.0,1.0
+challenges/ceviche_mode_converter/solutions/mc_sweep.csv,0.7524766033964583,10.0,8.0,1.0
+challenges/ceviche_mode_converter/solutions/mc_7af0.csv,0.937758735472528,8.0,8.0,1.0
+challenges/ceviche_power_splitter/solutions/ps_1d9d.csv,0.09468081459615053,8.0,8.0,1.0

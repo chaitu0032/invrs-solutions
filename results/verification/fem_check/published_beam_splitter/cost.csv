@@ -1,0 +1,15 @@
+challenge,geometry,level,thick_absorber,unknowns,seconds,peak_gb
+ceviche_beam_splitter,reference,3,False,816641,837.4,4.66
+ceviche_beam_splitter,staircase,3,False,1254351,1137.1,5.84
+ceviche_beam_splitter,smooth,3,False,1292406,1139.3,5.97
+ceviche_beam_splitter,reference,2,False,333625,387.9,2.33
+ceviche_beam_splitter,staircase,2,False,543725,658.4,3.13
+ceviche_beam_splitter,smooth,2,False,595443,715.3,3.42
+ceviche_beam_splitter,reference,1,False,105937,55.6,1.06
+ceviche_beam_splitter,staircase,1,False,213769,303.9,1.58
+ceviche_beam_splitter,smooth,1,False,254290,454.3,1.6
+ceviche_beam_splitter,reference,1,True,131629,207.5,1.27
+ceviche_beam_splitter,staircase,1,True,251911,420.0,1.77
+ceviche_beam_splitter,reference,0,False,25354,67.3,0.61
+ceviche_beam_splitter,staircase,0,False,77455,200.5,0.9
+ceviche_beam_splitter,smooth,0,False,95170,77.8,0.96

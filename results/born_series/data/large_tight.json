@@ -1,0 +1,3 @@
+[
+{"kind": "cross-check", "width_um": 50.0, "pillars": 227, "oversample": 1, "border": 2.5, "grid": [2880, 350], "points": 1008000, "dtype": "complex128", "tolerance": 1e-07, "method": "gmres", "iterations": 4660, "residual": 9.837063160266459e-08, "seconds": 38.73799081798643, "peak_gb_so_far": 0.351713792, "device": "NVIDIA GeForce RTX 2080 Ti", "efficiency_full_wave": 0.5192169074393067, "efficiency_unit_cells": 0.7026868917713502, "peak_over_ideal_full_wave": 0.6033592205866539, "peak_over_ideal_unit_cells": 0.7620441871015528}
+]

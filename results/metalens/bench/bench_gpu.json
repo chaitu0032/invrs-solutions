@@ -1,0 +1,32 @@
+[
+ {
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "solver": "symmetric",
+  "vectorized": true,
+  "batch": 1,
+  "forward_s_per_design": 0.16016615401410186,
+  "loss_and_gradient_s_per_design": 0.2701059309959722,
+  "gradient_to_forward_ratio": 1.6864107942068125,
+  "peak_gb": 0.812031232
+ },
+ {
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "solver": "symmetric",
+  "vectorized": true,
+  "batch": 4,
+  "forward_s_per_design": 0.0957336725841742,
+  "loss_and_gradient_s_per_design": 0.19284757675389605,
+  "gradient_to_forward_ratio": 2.0144174097607515,
+  "peak_gb": 2.517970688
+ },
+ {
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "solver": "symmetric",
+  "vectorized": true,
+  "batch": 16,
+  "forward_s_per_design": 0.08255879212447326,
+  "loss_and_gradient_s_per_design": 0.17859496118762763,
+  "gradient_to_forward_ratio": 2.1632458105535433,
+  "peak_gb": 9.928523008
+ }
+]

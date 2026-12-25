@@ -1,0 +1,141 @@
+{
+ "summary": {
+  "design": "finished_adam_lr0.03_b2-4-8-16_noise_s1_x0.98",
+  "sha256": "f03aefa200d55ee887811bf1c9f9ac0e9b4f5c7649c81f84b81a9334dcf8b872",
+  "eval_metric": 14.68667387889736,
+  "published_record_eval_metric": 13.93144957387209,
+  "published_record_rescored": 13.947950273502963,
+  "beats_record_on_official_metric": true,
+  "ranking_confirmed_by_meep": false,
+  "record_claimed": false,
+  "solved": null,
+  "solved_note": "The challenge defines no pass/fail criterion.",
+  "minimum_width_nm": 60,
+  "minimum_spacing_nm": 60,
+  "metrics": {
+   "num_terms": 1201,
+   "grid_um": 0.005,
+   "eval_metric": 14.68667387889736,
+   "loss": -13.087922256474792,
+   "binarization_degree": 1.0,
+   "enhancement_flux_per_dipole": [
+    8.354139507467433,
+    8.35165777557999,
+    258.7132109027409
+   ],
+   "enhancement_flux_total": 14.68667387889736,
+   "enhancement_dos_per_dipole": [
+    1.1941278253983367,
+    1.1938041223877733,
+    1.3548183626694157
+   ],
+   "enhancement_dos_total": 1.2523827571908868,
+   "collected_power": [
+    10.884564334693303,
+    10.881368948640379,
+    17.497833486090695
+   ],
+   "bare_collected_power": [
+    1.30289472960848,
+    1.3028992855115773,
+    0.06763409346215693
+   ],
+   "minimum_width_px": 12,
+   "minimum_spacing_px": 12,
+   "legal": true,
+   "beats_record": true
+  },
+  "scoring": {
+   "precision": "float64",
+   "device": "NVIDIA GeForce RTX 3090",
+   "versions": {
+    "jax": "0.12.2",
+    "jaxlib": "0.12.2",
+    "fmmax": "1.7.1",
+    "invrs_gym": "1.6.2",
+    "totypes": "0.9.1",
+    "imageruler": "0.3.0",
+    "numpy": "2.5.5"
+   }
+  },
+  "simulator_steps": 200,
+  "optimisation_seconds": 957.6,
+  "stages": [
+   {
+    "settings": {
+     "family": "adam",
+     "config": "lr0.03_b2-4-8-16",
+     "seed": 1,
+     "steps": 120,
+     "init": "noise",
+     "filter_px": null
+    },
+    "steps": 120,
+    "seconds": 589.3,
+    "stop_reason": "completed",
+    "devices": [
+     "cuda:0"
+    ]
+   },
+   {
+    "settings": {
+     "finished_from": "adam_lr0.03_b2-4-8-16_noise_s1",
+     "start": "design",
+     "steps": 80
+    },
+    "steps": 80,
+    "seconds": 368.3,
+    "stop_reason": "completed",
+    "devices": [
+     "cuda:0"
+    ]
+   },
+   {
+    "settings": {
+     "finished_from": "finished_adam_lr0.03_b2-4-8-16_noise_s1",
+     "scaled_by": 0.98
+    },
+    "steps": 0,
+    "seconds": 0.0,
+    "stop_reason": "completed",
+    "devices": [
+     "cuda:0"
+    ]
+   }
+  ]
+ },
+ "shrink": {
+  "formulations": [
+   "JONES_DIRECT_FOURIER",
+   "FFT"
+  ],
+  "reference": [
+   13.94859504699707,
+   12.157430648803711
+  ],
+  "scores_32bit": {
+   "finished_adam_lr0.03_b2-4-8-16_noise_s1_x1": [
+    15.71918773651123,
+    11.324764251708984
+   ],
+   "finished_adam_lr0.03_b2-4-8-16_noise_s1_x0.99": [
+    15.570507049560547,
+    11.773334503173828
+   ],
+   "finished_adam_lr0.03_b2-4-8-16_noise_s1_x0.985": [
+    14.917440414428711,
+    12.565836906433105
+   ],
+   "finished_adam_lr0.03_b2-4-8-16_noise_s1_x0.98": [
+    14.689208030700684,
+    12.754952430725098
+   ],
+   "finished_adam_lr0.03_b2-4-8-16_noise_s1_x0.975": [
+    14.25028133392334,
+    12.985018730163574
+   ]
+  },
+  "chosen": "finished_adam_lr0.03_b2-4-8-16_noise_s1_x0.98",
+  "worst_case_lead": 1.0491486893227873
+ }
+}

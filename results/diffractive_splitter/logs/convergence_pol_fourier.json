@@ -1,0 +1,10 @@
+[
+  {
+    "design": "pilot_seed0_rank01.json",
+    "formulation": "POL_FOURIER",
+    "num_terms": 1000,
+    "eval_metric": 0.706815604723762,
+    "total_efficiency": 0.7659813100743231,
+    "uniformity_error": 0.07724170886730944
+  }
+]

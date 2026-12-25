@@ -1,0 +1,5 @@
+challenge,run_id,geometry,distance_from_official_powers,distance_from_fem_powers,distance_from_fem_powers_is,record,largest_power_change_between_last_levels,verdict,reason
+ceviche_beam_splitter,refine-s0-1225-021454-559a,staircase,0.4724477529525757,0.4573178291320801,"cross-check, not an official score",0.1031,7.922991387077083e-06,agrees,largest main power change 0.0018
+ceviche_beam_splitter,refine-s0-1225-021454-559a,smooth,0.4724477529525757,0.4592876434326172,"cross-check, not an official score",0.1031,9.078285906238825e-06,agrees,largest main power change 0.0014
+ceviche_beam_splitter,generator_circle8-s1-1225-002901-7464,staircase,0.44632259011268616,0.42689192295074463,"cross-check, not an official score",0.1031,1.6142971683286156e-05,agrees,largest main power change 0.0021
+ceviche_beam_splitter,generator_circle8-s1-1225-002901-7464,smooth,0.44632259011268616,0.4408382475376129,"cross-check, not an official score",0.1031,1.0649898721348805e-05,agrees,largest main power change 0.0017

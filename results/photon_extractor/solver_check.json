@@ -1,0 +1,808 @@
+{
+ "exact_bare_at_637nm": {
+  "x": 0.17046922421311708,
+  "z": 0.00860757973993935
+ },
+ "rows": [
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.617,
+   "eval_metric": 11.099946065582364,
+   "collected": [
+    1.2279748916625979,
+    1.2262553584818938,
+    1.649941108664688
+   ],
+   "bare": [
+    0.18028528714666564,
+    0.18029778587574863,
+    0.009163891022302667
+   ],
+   "seconds": 17.0
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.617,
+   "eval_metric": 12.46464382049245,
+   "collected": [
+    1.7097333256079228,
+    1.709302834102086,
+    1.189728050815816
+   ],
+   "bare": [
+    0.18028528714666564,
+    0.18029778587574863,
+    0.009163891022302667
+   ],
+   "seconds": 5.1
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.622,
+   "eval_metric": 12.137413747374707,
+   "collected": [
+    1.2988354478563582,
+    1.2983571509925689,
+    1.802103495111271
+   ],
+   "bare": [
+    0.1767162461670078,
+    0.1767163069880739,
+    0.009024901581662043
+   ],
+   "seconds": 17.2
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.622,
+   "eval_metric": 12.91305776901325,
+   "collected": [
+    1.7142101209990834,
+    1.7146488841699097,
+    1.2515750466560833
+   ],
+   "bare": [
+    0.1767162461670078,
+    0.1767163069880739,
+    0.009024901581662043
+   ],
+   "seconds": 5.1
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.627,
+   "eval_metric": 13.10080046484103,
+   "collected": [
+    1.350729441156193,
+    1.3496968210959923,
+    1.9515902412181
+   ],
+   "bare": [
+    0.17306029188389682,
+    0.1731432670233201,
+    0.008890506982499241
+   ],
+   "seconds": 17.3
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.627,
+   "eval_metric": 13.355103569504264,
+   "collected": [
+    1.7094301934144938,
+    1.7097443950419526,
+    1.3231434384170846
+   ],
+   "bare": [
+    0.17306029188389682,
+    0.1731432670233201,
+    0.008890506982499241
+   ],
+   "seconds": 5.1
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.632,
+   "eval_metric": 13.920906346912277,
+   "collected": [
+    1.3823588283694521,
+    1.3798313481467113,
+    2.082108478156888
+   ],
+   "bare": [
+    0.16960413480291564,
+    0.16962583271824586,
+    0.008757335456962488
+   ],
+   "seconds": 17.2
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.632,
+   "eval_metric": 13.71959175941815,
+   "collected": [
+    1.6899481111643269,
+    1.6903940512209525,
+    1.393901571935537
+   ],
+   "bare": [
+    0.16960413480291564,
+    0.16962583271824586,
+    0.008757335456962488
+   ],
+   "seconds": 5.1
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.498547678091319,
+   "collected": [
+    1.3855715187228457,
+    1.3847026289725792,
+    2.1716855010207823
+   ],
+   "bare": [
+    0.1661302027653675,
+    0.16610213384336356,
+    0.008626607227690366
+   ],
+   "seconds": 17.1
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 13.952372598078547,
+   "collected": [
+    1.6557585219947661,
+    1.6558024348044884,
+    1.4442300309940261
+   ],
+   "bare": [
+    0.1661302027653675,
+    0.16610213384336356,
+    0.008626607227690366
+   ],
+   "seconds": 5.1
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.642,
+   "eval_metric": 14.731474730509209,
+   "collected": [
+    1.3623410341691,
+    1.362285443714687,
+    2.1943576481877543
+   ],
+   "bare": [
+    0.16271119215050525,
+    0.1626994840952815,
+    0.008499147180391818
+   ],
+   "seconds": 17.2
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.642,
+   "eval_metric": 13.981332065794518,
+   "collected": [
+    1.6145458026808137,
+    1.6153204197786295,
+    1.4386378988927726
+   ],
+   "bare": [
+    0.16271119215050525,
+    0.1626994840952815,
+    0.008499147180391818
+   ],
+   "seconds": 5.1
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.647,
+   "eval_metric": 14.60188225411502,
+   "collected": [
+    1.319177296696877,
+    1.318544271040936,
+    2.1374841125643984
+   ],
+   "bare": [
+    0.1593300426492886,
+    0.15932271371082385,
+    0.008373965072084447
+   ],
+   "seconds": 17.1
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.647,
+   "eval_metric": 13.761011008088317,
+   "collected": [
+    1.5739611216953824,
+    1.573537807075345,
+    1.3527193847967656
+   ],
+   "bare": [
+    0.1593300426492886,
+    0.15932271371082385,
+    0.008373965072084447
+   ],
+   "seconds": 5.1
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.652,
+   "eval_metric": 14.190524832497703,
+   "collected": [
+    1.2687414276356601,
+    1.2680273883196773,
+    2.006639874711329
+   ],
+   "bare": [
+    0.1559601146347669,
+    0.15596046435589694,
+    0.008251419176860732
+   ],
+   "seconds": 17.2
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.652,
+   "eval_metric": 13.35857489021937,
+   "collected": [
+    1.5355919088636127,
+    1.535038315519995,
+    1.2064113908884477
+   ],
+   "bare": [
+    0.1559601146347669,
+    0.15596046435589694,
+    0.008251419176860732
+   ],
+   "seconds": 5.1
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.657,
+   "eval_metric": 13.500045597865173,
+   "collected": [
+    1.2169369629451208,
+    1.2169965675898962,
+    1.7992919805098555
+   ],
+   "bare": [
+    0.1526679919690502,
+    0.1527713421656161,
+    0.008131866818483996
+   ],
+   "seconds": 17.3
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.657,
+   "eval_metric": 12.936291928385648,
+   "collected": [
+    1.5034470022941124,
+    1.5035413965886955,
+    1.0494601969816248
+   ],
+   "bare": [
+    0.1526679919690502,
+    0.1527713421656161,
+    0.008131866818483996
+   ],
+   "seconds": 5.1
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 15.261710036588806,
+   "collected": [
+    1.4267745066662225,
+    1.4258660832229928,
+    2.0981168260379714
+   ],
+   "bare": [
+    0.15788923720924225,
+    0.157875658906236,
+    0.008625844113376677
+   ],
+   "seconds": 18.6
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "JONES_DIRECT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.248218407881533,
+   "collected": [
+    1.6615147493323503,
+    1.6609379223414833,
+    1.2995374446012538
+   ],
+   "bare": [
+    0.15788923720924225,
+    0.157875658906236,
+    0.008625844113376677
+   ],
+   "seconds": 5.3
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "NORMAL",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 10.26320197976028,
+   "collected": [
+    0.609302399109821,
+    0.6089843049341319,
+    0.9264130981601015
+   ],
+   "bare": [
+    0.10041204490223711,
+    0.10040914069633096,
+    0.00814866673733507
+   ],
+   "seconds": 17.8
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "NORMAL",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 8.240252367073689,
+   "collected": [
+    0.5446123225348337,
+    0.5442075583399559,
+    0.6331444394831756
+   ],
+   "bare": [
+    0.10041204490223711,
+    0.10040914069633096,
+    0.00814866673733507
+   ],
+   "seconds": 5.2
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "POL",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 4.371429590493177,
+   "collected": [
+    0.43914007897279705,
+    0.430997020127822,
+    1.1613967467327508
+   ],
+   "bare": [
+    0.22845321467944557,
+    0.2285269602220886,
+    0.007749681494065694
+   ],
+   "seconds": 17.4
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "POL",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 9.996102939666548,
+   "collected": [
+    1.5433060879610025,
+    1.573557756385025,
+    1.5286236393208408
+   ],
+   "bare": [
+    0.22845321467944557,
+    0.2285269602220886,
+    0.007749681494065694
+   ],
+   "seconds": 5.1
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1200,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.645528153271774,
+   "collected": [
+    1.218510403925059,
+    1.2181458424548715,
+    1.6380847716818052
+   ],
+   "bare": [
+    0.1706286200455257,
+    0.1706345348942037,
+    0.008634330552755571
+   ],
+   "seconds": 12.1
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1200,
+   "formulation": "FFT",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 12.157423756525082,
+   "collected": [
+    1.5293903496800638,
+    1.5291376989714955,
+    1.1953239538231677
+   ],
+   "bare": [
+    0.1706286200455257,
+    0.1706345348942037,
+    0.008634330552755571
+   ],
+   "seconds": 4.9
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1984,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.8,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 15.22913933702464,
+   "collected": [
+    1.4766696058673623,
+    1.4758079140274611,
+    2.1703740696848173
+   ],
+   "bare": [
+    0.16393039697482262,
+    0.16383135024412177,
+    0.00862309214785511
+   ],
+   "seconds": 33.5
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1984,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.8,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.172285457204728,
+   "collected": [
+    1.668145038463451,
+    1.6643516811323753,
+    1.4348452473864142
+   ],
+   "bare": [
+    0.16393039697482262,
+    0.16383135024412177,
+    0.00862309214785511
+   ],
+   "seconds": 14.9
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 1984,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.65,
+   "wavelength_um": 0.637,
+   "eval_metric": 16.223186898603185,
+   "collected": [
+    1.4466410801734453,
+    1.4473425017462835,
+    2.17433284830164
+   ],
+   "bare": [
+    0.15189718501067456,
+    0.15190117705015488,
+    0.00861352482051761
+   ],
+   "seconds": 27.8
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 1984,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.65,
+   "wavelength_um": 0.637,
+   "eval_metric": 15.095036131237048,
+   "collected": [
+    1.6395758699487755,
+    1.64042004832515,
+    1.4358728020279494
+   ],
+   "bare": [
+    0.15189718501067456,
+    0.15190117705015488,
+    0.00861352482051761
+   ],
+   "seconds": 15.3
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 2400,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.084312193113842,
+   "collected": [
+    1.2118105985680407,
+    1.2173005512782507,
+    1.9852312243714627
+   ],
+   "bare": [
+    0.15233376500557883,
+    0.152478534348157,
+    0.008610345195142591
+   ],
+   "seconds": 46.2
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 2400,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.00735096536127,
+   "collected": [
+    1.5364026536746902,
+    1.5374138647196247,
+    1.3164044642934996
+   ],
+   "bare": [
+    0.15233376500557883,
+    0.152478534348157,
+    0.008610345195142591
+   ],
+   "seconds": 23.9
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 2800,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.241123090294336,
+   "collected": [
+    1.2080102550740146,
+    1.2061749185834614,
+    2.0262685357307904
+   ],
+   "bare": [
+    0.15157672519586526,
+    0.15161537698337013,
+    0.00861292058716015
+   ],
+   "seconds": 62.1
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 2800,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.319978536439379,
+   "collected": [
+    1.5619623417756998,
+    1.5582625963249987,
+    1.3448162954680776
+   ],
+   "bare": [
+    0.15157672519586526,
+    0.15161537698337013,
+    0.00861292058716015
+   ],
+   "seconds": 35.3
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 3200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.112522196679176,
+   "collected": [
+    1.235003860629335,
+    1.2362909560300868,
+    2.034803799220494
+   ],
+   "bare": [
+    0.1552309308733259,
+    0.1554578542709351,
+    0.008609108816908332
+   ],
+   "seconds": 84.2
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 3200,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 13.82355565317981,
+   "collected": [
+    1.5438091998197596,
+    1.54782594466696,
+    1.32219706262861
+   ],
+   "bare": [
+    0.1552309308733259,
+    0.1554578542709351,
+    0.008609108816908332
+   ],
+   "seconds": 49.7
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 2800,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.8,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 14.968146643298923,
+   "collected": [
+    1.4514795056095828,
+    1.4306440765475048,
+    2.1523543346075362
+   ],
+   "bare": [
+    0.1639017720281342,
+    0.16382733980814615,
+    0.008616999458567596
+   ],
+   "seconds": 47.5
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 2800,
+   "formulation": "JONES_DIRECT_FOURIER",
+   "pml_um": 0.8,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 13.181550688277827,
+   "collected": [
+    1.621265470245738,
+    1.6204638245664995,
+    1.191834020025936
+   ],
+   "bare": [
+    0.1639017720281342,
+    0.16382733980814615,
+    0.008616999458567596
+   ],
+   "seconds": 35.0
+  },
+  {
+   "design": "ours_ecf89adf",
+   "terms": 2400,
+   "formulation": "NORMAL",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 13.612784949312282,
+   "collected": [
+    1.2608054949312795,
+    1.2649369483091395,
+    1.2492515602890328
+   ],
+   "bare": [
+    0.13444440401330288,
+    0.13447061789279083,
+    0.00839737357989866
+   ],
+   "seconds": 38.1
+  },
+  {
+   "design": "record_94f96099",
+   "terms": 2400,
+   "formulation": "NORMAL",
+   "pml_um": 0.4,
+   "padding_um": 0.25,
+   "wavelength_um": 0.637,
+   "eval_metric": 11.131526211571051,
+   "collected": [
+    1.160850086990668,
+    1.159880842481341,
+    0.7661792696738731
+   ],
+   "bare": [
+    0.13444440401330288,
+    0.13447061789279083,
+    0.00839737357989866
+   ],
+   "seconds": 24.7
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "scores_64bit": {
+  "record": 13.93144957387209,
+  "margin": 0.001,
+  "precision": "float64",
+  "device": "NVIDIA GeForce RTX 3090",
+  "versions": {
+   "jax": "0.12.2",
+   "jaxlib": "0.12.2",
+   "fmmax": "1.7.1",
+   "invrs_gym": "1.6.2",
+   "totypes": "0.9.1",
+   "imageruler": "0.3.0",
+   "numpy": "2.5.5"
+  },
+  "reference": {
+   "path": "240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+   "sha256": "fe038afc82832462caa7f7d12138cb1310e57b9dad548a7eadc4840fc3d084d2",
+   "num_terms": 1201,
+   "grid_um": 0.005,
+   "eval_metric": 13.947950273504219,
+   "loss": -12.429614106096128,
+   "binarization_degree": 1.0,
+   "enhancement_flux_per_dipole": [
+    9.962745244464227,
+    9.964870268433348,
+    167.44826631302655
+   ],
+   "enhancement_flux_total": 13.947950273504219,
+   "enhancement_dos_per_dipole": [
+    1.343200946613723,
+    1.3430321500953326,
+    1.0720362678644741
+   ],
+   "enhancement_dos_total": 1.2446682866314724,
+   "collected_power": [
+    12.980408271439266,
+    12.983222352959169,
+    11.325211693889957
+   ],
+   "bare_collected_power": [
+    1.3028947296079658,
+    1.302899285511758,
+    0.06763409346214842
+   ],
+   "minimum_width_px": 10,
+   "minimum_spacing_px": 10,
+   "legal": true
+  },
+  "designs": [
+   {
+    "path": "dual_noise_s0_f13_x1.01.npz",
+    "sha256": "e4997540478a188a30215bb7f097cb1d68e71a823faa38edafef974c4bed0469",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 14.864128971945515,
+    "loss": -13.246060067728433,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     8.58899670865729,
+     8.585132952343846,
+     256.7057112836151
+    ],
+    "enhancement_flux_total": 14.864128971945515,
+    "enhancement_dos_per_dipole": [
+     1.1665789641434434,
+     1.166605981498855,
+     1.1572426644865383
+    ],
+    "enhancement_dos_total": 1.163196901696958,
+    "collected_power": [
+     11.190558544329747,
+     11.185563589632247,
+     17.36205806922331
+    ],
+    "bare_collected_power": [
+     1.3028947296079658,
+     1.302899285511758,
+     0.06763409346214842
+    ],
+    "minimum_width_px": 13,
+    "minimum_spacing_px": 15,
+    "legal": true,
+    "beats_record": true
+   },
+   {
+    "path": "dual_noise_s1_x1.01.npz",
+    "sha256": "8d4b464e9e2a9b6e58f4380673fee1f4ead2c2107269dc7f360a4176e8d607d6",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 15.065979276746381,
+    "loss": -13.425937493921918,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     8.873693191993182,
+     8.870974735544435,
+     253.6936161438869
+    ],
+    "enhancement_flux_total": 15.065979276746381,
+    "enhancement_dos_per_dipole": [
+     1.09967518072241,
+     1.0998317071948387,
+     1.1970222767734076
+    ],
+    "enhancement_dos_total": 1.1350785790380842,
+    "collected_power": [
+     11.561488092006003,
+     11.5579866447337,
+     17.158337745026053
+    ],
+    "bare_collected_power": [
+     1.3028947296079658,
+     1.302899285511758,
+     0.06763409346214842
+    ],
+    "minimum_width_px": 11,
+    "minimum_spacing_px": 12,
+    "legal": true,
+    "beats_record": true
+   },
+   {
+    "path": "dual_noise_s1_x1.015.npz",
+    "sha256": "4db68e76c182aaaf87b096299b080b6192bea3c205e569a5d89cf95f7fe30cbf",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 15.271292387225479,
+    "loss": -13.608900774126983,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     9.164667367628878,
+     9.162003198089268,
+     250.59754958238247
+    ],
+    "enhancement_flux_total": 15.271292387225479,
+    "enhancement_dos_per_dipole": [
+     1.059651753906039,
+     1.0598308778209433,
+     1.1370292209775659
+    ],
+    "enhancement_dos_total": 1.0878099747779317,
+    "collected_power": [
+     11.940596811893775,
+     11.937167420646949,
+     16.94893808984023
+    ],
+    "bare_collected_power": [
+     1.3028947296079658,
+     1.302899285511758,
+     0.06763409346214842
+    ],
+    "minimum_width_px": 11,
+    "minimum_spacing_px": 12,
+    "legal": true,
+    "beats_record": true
+   }
+  ]
+ },
+ "scan_32bit": {
+  "exact_bare_at_637nm": {
+   "x": 0.17046922421311708,
+   "z": 0.00860757973993935
+  },
+  "rows": [
+   {
+    "design": "dual_noise_s0_f13_x1.01",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 14.865507397442329,
+    "collected": [
+     1.4285759050018936,
+     1.4264333004854166,
+     2.21445487470043
+    ],
+    "bare": [
+     0.1662455499172211,
+     0.1661495742749195,
+     0.008626809647800972
+    ],
+    "seconds": 6.2
+   },
+   {
+    "design": "dual_noise_s0_f13_x1.015",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 15.103648824986747,
+    "collected": [
+     1.4872321060725622,
+     1.4861387865883966,
+     2.177304637675383
+    ],
+    "bare": [
+     0.1662455499172211,
+     0.1661495742749195,
+     0.008626809647800972
+    ],
+    "seconds": 4.5
+   },
+   {
+    "design": "dual_noise_s0_f13_x1.02",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 15.101089867424873,
+    "collected": [
+     1.5328528929729852,
+     1.5299762998308457,
+     2.086973676876146
+    ],
+    "bare": [
+     0.1662455499172211,
+     0.1661495742749195,
+     0.008626809647800972
+    ],
+    "seconds": 4.5
+   },
+   {
+    "design": "dual_noise_s1_x1.01",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 15.053577937081405,
+    "collected": [
+     1.4747445680657214,
+     1.4739155769348147,
+     2.1849401143132425
+    ],
+    "bare": [
+     0.1662455499172211,
+     0.1661495742749195,
+     0.008626809647800972
+    ],
+    "seconds": 4.5
+   },
+   {
+    "design": "dual_noise_s1_x1.015",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 15.26366285974894,
+    "collected": [
+     1.5226006507873537,
+     1.5225630633685057,
+     2.160080111756617
+    ],
+    "bare": [
+     0.1662455499172211,
+     0.1661495742749195,
+     0.008626809647800972
+    ],
+    "seconds": 4.5
+   },
+   {
+    "design": "dual_noise_s1_x1.02",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 15.09845386291104,
+    "collected": [
+     1.517866947212998,
+     1.517652127207542,
+     2.1133848599025185
+    ],
+    "bare": [
+     0.1662455499172211,
+     0.1661495742749195,
+     0.008626809647800972
+    ],
+    "seconds": 4.5
+   },
+   {
+    "design": "dual_noise_s0_f13_x1.01",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.673900078159233,
+    "collected": [
+     1.3775568835589351,
+     1.377258738692926,
+     1.6796573084227895
+    ],
+    "bare": [
+     0.17062574625015262,
+     0.17063068796177303,
+     0.008633726143411229
+    ],
+    "seconds": 10.6
+   },
+   {
+    "design": "dual_noise_s0_f13_x1.015",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.14853521951951,
+    "collected": [
+     1.3112576640382108,
+     1.3114964475437088,
+     1.6278988244582198
+    ],
+    "bare": [
+     0.17062574625015262,
+     0.17063068796177303,
+     0.008633726143411229
+    ],
+    "seconds": 4.2
+   },
+   {
+    "design": "dual_noise_s0_f13_x1.02",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 11.56056827044722,
+    "collected": [
+     1.273056560633134,
+     1.2730375844605117,
+     1.4988349408519512
+    ],
+    "bare": [
+     0.17062574625015262,
+     0.17063068796177303,
+     0.008633726143411229
+    ],
+    "seconds": 4.2
+   },
+   {
+    "design": "dual_noise_s1_x1.01",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.016644333031808,
+    "collected": [
+     1.3737272243110503,
+     1.3734861296050405,
+     1.8071824190567953
+    ],
+    "bare": [
+     0.17062574625015262,
+     0.17063068796177303,
+     0.008633726143411229
+    ],
+    "seconds": 4.2
+   },
+   {
+    "design": "dual_noise_s1_x1.015",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.477549067215108,
+    "collected": [
+     1.323804198479166,
+     1.3238714665782696,
+     1.7180959789120422
+    ],
+    "bare": [
+     0.17062574625015262,
+     0.17063068796177303,
+     0.008633726143411229
+    ],
+    "seconds": 4.2
+   },
+   {
+    "design": "dual_noise_s1_x1.02",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.349820888879346,
+    "collected": [
+     1.3305370904961413,
+     1.330540009907314,
+     1.660003710766228
+    ],
+    "bare": [
+     0.17062574625015262,
+     0.17063068796177303,
+     0.008633726143411229
+    ],
+    "seconds": 4.2
+   }
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+challenge,run_id,geometry,distance_from_official_powers,distance_from_fem_powers,distance_from_fem_powers_is,record,largest_power_change_between_last_levels,verdict,reason
+ceviche_waveguide_bend,bend_schubert_00,staircase,0.6547938585281372,0.6182113885879517,"cross-check, not an official score",,1.4186976087016134e-05,agrees,largest main power change 0.0040
+ceviche_waveguide_bend,bend_schubert_00,smooth,0.6547938585281372,0.6198710203170776,"cross-check, not an official score",,1.4274044229378724e-05,agrees,largest main power change 0.0038
+ceviche_mode_converter,converter_circle_6_w65_s909,staircase,0.9095119833946228,0.911554217338562,"cross-check, not an official score",,1.0850755307600934e-06,agrees,largest main power change 0.0004
+ceviche_mode_converter,converter_circle_6_w65_s909,smooth,0.9095119833946228,0.9118846654891968,"cross-check, not an official score",,1.2450389093032754e-06,agrees,largest main power change 0.0005
+ceviche_mode_converter,converter_circle_8_w50_s956,staircase,0.8535863757133484,0.8403211832046509,"cross-check, not an official score",,2.849236042545833e-06,agrees,largest main power change 0.0004
+ceviche_mode_converter,converter_circle_8_w50_s956,smooth,0.8535863757133484,0.8670106530189514,"cross-check, not an official score",,2.167919402995544e-06,agrees,largest main power change 0.0005

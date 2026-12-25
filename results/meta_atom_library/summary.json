@@ -1,0 +1,258 @@
+{
+ "challenge": "meta_atom_library",
+ "status": "above the best published metric by the leaderboard's own scorer; Meep supports the ranking at every setting but is not fully converged",
+ "eval_metric": 0.9795316277377665,
+ "other_metrics": {
+  "eval_metric_challenge_defaults": 0.9794768883386575,
+  "meets_length_scale": true,
+  "binarization_degree": 1.0,
+  "metagrating_average_efficiency": 0.8129472881489632,
+  "metagrating_average_relative_efficiency": 0.9822127729421719,
+  "minimum_width_px": 12,
+  "minimum_spacing_px": 13,
+  "mirror_symmetric": true,
+  "thickness_um": 0.6380000114440918,
+  "optimal_rotation": 78,
+  "num_terms": 300,
+  "minimum_width_spacing_px_without_edge_tolerance": [
+   12,
+   12
+  ]
+ },
+ "solution_criterion": null,
+ "solution_criterion_met": null,
+ "solution_criterion_note": "The gym defines no pass/fail criterion for this challenge.",
+ "leaderboard": {
+  "commit": "ed27c5c",
+  "entries": 42,
+  "rank": 1,
+  "best": 0.9514,
+  "best_measuring_12_px": 0.9237
+ },
+ "method": "Library of 8 among 14398 random atoms simulated singly at 100 terms, 11 wavelengths and 11 thicknesses (pool.py, select_atoms.py --strict), then discrete edits proposed by the adjoint gradient and accepted on the simulated metric, at 100, 200 and 300 terms in turn (polish.py)",
+ "steps": 39,
+ "settings": {
+  "random_atoms": 14398,
+  "search_num_terms": [
+   100
+  ],
+  "search_thicknesses": [
+   11
+  ],
+  "search_starts": 1024,
+  "search_exchanges": 24,
+  "evaluation_num_terms": 300,
+  "evaluation_wavelengths": 11,
+  "refine_num_terms": [
+   100,
+   200,
+   300
+  ],
+  "edits_per_atom": 36,
+  "patience": 5,
+  "beam_width": 64,
+  "edge_tolerance": "none",
+  "seeds": {
+   "pool": [
+    1013,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    3000,
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019,
+    4000,
+    4001,
+    4002,
+    4003,
+    4004,
+    4005,
+    4006,
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4015,
+    4016,
+    4017,
+    4018,
+    4019
+   ],
+   "select": 0
+  }
+ },
+ "runtime_seconds": {
+  "pools": [
+   3421,
+   3521,
+   3125
+  ],
+  "select": 408,
+  "refine_job": 3467
+ },
+ "hardware": "cloud CPU: 20 processes for the pools, 11 for the selection, 9 to 18 for the refinement",
+ "configuration": "full",
+ "official_scorer": {
+  "source": "invrs-io/leaderboard, commit ed27c5c, unmodified",
+  "eval_metric": 0.9795316268485657,
+  "minimum_width_px": 12,
+  "minimum_spacing_px": 13
+ },
+ "steps_note": "Refinement rounds, each with one adjoint gradient: 19 at 100 terms, 13 at 200, 7 at 300. No random numbers are used after the search.",
+ "runtime_note": "refine_job is the wall time of the whole cloud job, including setup, a second design and evaluation",
+ "cross_check": {
+  "note": "Relative efficiency averaged over both circular polarizations, computed from single-atom transmissions. Support for the ranking, not proof.",
+  "our_design": {
+   "settings": {
+    "rcwa 300 terms": {
+     "minimum": 0.9795,
+     "mean": 0.9822,
+     "wavelengths": 11
+    },
+    "rcwa 600 terms": {
+     "minimum": 0.9796,
+     "mean": 0.9822,
+     "wavelengths": 11
+    },
+    "rcwa 1000 terms": {
+     "minimum": 0.9799,
+     "mean": 0.9814,
+     "wavelengths": 3
+    },
+    "fdtd 50 per um": {
+     "minimum": 0.9386,
+     "mean": 0.9757,
+     "wavelengths": 11
+    },
+    "fdtd 80 per um": {
+     "minimum": 0.9734,
+     "mean": 0.9823,
+     "wavelengths": 11
+    },
+    "fdtd 50 and 80 extrapolated": {
+     "minimum": 0.9514,
+     "mean": 0.9802,
+     "wavelengths": 11
+    }
+   },
+   "largest_film_error": {
+    "50": 0.466,
+    "80": 0.184
+   }
+  },
+  "previous_design_0.9734": {
+   "settings": {
+    "rcwa 300 terms": {
+     "minimum": 0.9735,
+     "mean": 0.9781,
+     "wavelengths": 11
+    },
+    "rcwa 600 terms": {
+     "minimum": 0.9727,
+     "mean": 0.978,
+     "wavelengths": 11
+    },
+    "rcwa 1000 terms": {
+     "minimum": 0.9731,
+     "mean": 0.9781,
+     "wavelengths": 3
+    },
+    "fdtd 50 per um": {
+     "minimum": 0.8881,
+     "mean": 0.9664,
+     "wavelengths": 11
+    },
+    "fdtd 80 per um": {
+     "minimum": 0.9586,
+     "mean": 0.9767,
+     "wavelengths": 11
+    },
+    "fdtd 50 and 80 extrapolated": {
+     "minimum": 0.9394,
+     "mean": 0.968,
+     "wavelengths": 11
+    }
+   },
+   "largest_film_error": {
+    "50": 0.523,
+    "80": 0.186
+   }
+  },
+  "published_record": {
+   "settings": {
+    "rcwa 300 terms": {
+     "minimum": 0.9522,
+     "mean": 0.9739,
+     "wavelengths": 11
+    },
+    "rcwa 600 terms": {
+     "minimum": 0.9522,
+     "mean": 0.9738,
+     "wavelengths": 11
+    },
+    "rcwa 1000 terms": {
+     "minimum": 0.952,
+     "mean": 0.9639,
+     "wavelengths": 3
+    },
+    "fdtd 50 per um": {
+     "minimum": 0.9222,
+     "mean": 0.9594,
+     "wavelengths": 11
+    },
+    "fdtd 80 per um": {
+     "minimum": 0.943,
+     "mean": 0.9689,
+     "wavelengths": 11
+    },
+    "fdtd 50 and 80 extrapolated": {
+     "minimum": 0.9041,
+     "mean": 0.964,
+     "wavelengths": 11
+    }
+   },
+   "largest_film_error": {
+    "50": 0.524,
+    "80": 0.202
+   }
+  }
+ }
+}

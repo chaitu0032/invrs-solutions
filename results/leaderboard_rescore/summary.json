@@ -1,0 +1,1241 @@
+{
+ "leaderboard_commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+ "flag_above": 0.0001,
+ "not_scored": [],
+ "designs": [
+  {
+   "challenge": "ceviche_beam_splitter",
+   "task": "beam",
+   "design": "results/ceviche/ceviche_beam_splitter/params_binary.npz",
+   "commit": "HEAD",
+   "branch": "main",
+   "sha256": "0114fc6333ba532fba8f6ad099a9d36f1a047d4b560d2b3b9ca4e6896f9abf3f",
+   "conversion": "npz array written as csv of 0 and 1",
+   "claim_status": "claimed",
+   "x64_from_start": false,
+   "repeated_scores": [],
+   "gym_default_score": null,
+   "recorded_score": 0.4607440398493264,
+   "recorded_with": "gym default",
+   "tool_score": 0.4607440398494977,
+   "difference": 1.7130741269966165e-13,
+   "relative_difference": 3.7180603086191415e-13,
+   "mismatch": false,
+   "same_settings": true,
+   "length_px": [
+    10,
+    10
+   ],
+   "limit_px": [
+    8,
+    8
+   ],
+   "meets_limit": true,
+   "problems": [],
+   "best_current": null,
+   "best_ever": {
+    "task": "pub-beam-old",
+    "file": "220608_mfschubert_beam_splitter_schubert_00.csv",
+    "archived": true,
+    "listed": 0.10311357919443409,
+    "rescored": 0.1031135791945481,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "best_legal": {
+    "task": "pub-beam-old",
+    "file": "220608_mfschubert_beam_splitter_schubert_00.csv",
+    "archived": true,
+    "listed": 0.10311357919443409,
+    "rescored": 0.1031135791945481,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "verdict": "confirmed record"
+  },
+  {
+   "challenge": "ceviche_mode_converter",
+   "task": "mode",
+   "design": "results/ceviche/ceviche_mode_converter/params_binary.npz",
+   "commit": "HEAD",
+   "branch": "main",
+   "sha256": "094ae3adc69301a51b3a52994c2bf3f1689bb4f1f486ee9da72ffd76972d118d",
+   "conversion": "npz array written as csv of 0 and 1",
+   "claim_status": "claimed",
+   "x64_from_start": false,
+   "repeated_scores": [],
+   "gym_default_score": null,
+   "recorded_score": 0.9310848528339066,
+   "recorded_with": "gym default",
+   "tool_score": 0.9310848528338903,
+   "difference": -1.63202784619898e-14,
+   "relative_difference": -1.752823967903291e-14,
+   "mismatch": false,
+   "same_settings": true,
+   "length_px": [
+    8,
+    8
+   ],
+   "limit_px": [
+    8,
+    8
+   ],
+   "meets_limit": true,
+   "problems": [],
+   "best_current": {
+    "task": "pub-mode",
+    "file": "230115_ianwilliamson_converter_generator_circle_6_x47530832_w65_s909.csv",
+    "archived": false,
+    "listed": 0.9095122735720123,
+    "rescored": 0.9095122735719775,
+    "length_px": [
+     6,
+     6
+    ]
+   },
+   "best_ever": {
+    "task": "pub-mode",
+    "file": "230115_ianwilliamson_converter_generator_circle_6_x47530832_w65_s909.csv",
+    "archived": false,
+    "listed": 0.9095122735720123,
+    "rescored": 0.9095122735719775,
+    "length_px": [
+     6,
+     6
+    ]
+   },
+   "best_legal": {
+    "task": "pub-mode-legal",
+    "file": "230115_ianwilliamson_converter_generator_circle_8_x47530832_w50_s956.csv",
+    "archived": false,
+    "listed": 0.8535863456307824,
+    "rescored": 0.8535863456309076,
+    "length_px": [
+     8,
+     8
+    ]
+   },
+   "verdict": "confirmed record"
+  },
+  {
+   "challenge": "ceviche_power_splitter",
+   "task": "power",
+   "design": "results/ceviche/ceviche_power_splitter/params_binary.npz",
+   "commit": "HEAD",
+   "branch": "main",
+   "sha256": "1db42bba3f8910b5a61c363a283c5f683815257e3765e953484ee99339d70266",
+   "conversion": "npz array written as csv of 0 and 1",
+   "claim_status": "claimed",
+   "x64_from_start": false,
+   "repeated_scores": [],
+   "gym_default_score": null,
+   "recorded_score": 0.09424661638873623,
+   "recorded_with": "gym default",
+   "tool_score": 0.09424661638867333,
+   "difference": -6.289413434501512e-14,
+   "relative_difference": -6.673357278482821e-13,
+   "mismatch": false,
+   "same_settings": true,
+   "length_px": [
+    8,
+    8
+   ],
+   "limit_px": [
+    8,
+    8
+   ],
+   "meets_limit": true,
+   "problems": [],
+   "best_current": {
+    "task": "pub-power",
+    "file": "240812_mfschubert_gym_levelset_example.csv",
+    "archived": false,
+    "listed": 0.009036790840639897,
+    "rescored": 0.009036790840653943,
+    "length_px": [
+     9,
+     8
+    ]
+   },
+   "best_ever": {
+    "task": "pub-power",
+    "file": "240812_mfschubert_gym_levelset_example.csv",
+    "archived": false,
+    "listed": 0.009036790840639897,
+    "rescored": 0.009036790840653943,
+    "length_px": [
+     9,
+     8
+    ]
+   },
+   "best_legal": {
+    "task": "pub-power",
+    "file": "240812_mfschubert_gym_levelset_example.csv",
+    "archived": false,
+    "listed": 0.009036790840639897,
+    "rescored": 0.009036790840653943,
+    "length_px": [
+     9,
+     8
+    ]
+   },
+   "verdict": "confirmed record"
+  },
+  {
+   "challenge": "ceviche_waveguide_bend",
+   "task": "bend",
+   "design": "results/ceviche/ceviche_waveguide_bend/params_binary.npz",
+   "commit": "HEAD",
+   "branch": "main",
+   "sha256": "69f43a9e93794a47c95b4cdcb9b3499cf4bc1a4dace9ae38609331e72ba55281",
+   "conversion": "npz array written as csv of 0 and 1",
+   "claim_status": "claimed",
+   "x64_from_start": false,
+   "repeated_scores": [],
+   "gym_default_score": null,
+   "recorded_score": 0.9385179554007291,
+   "recorded_with": "gym default",
+   "tool_score": 0.9385179553966537,
+   "difference": -4.075406678794025e-12,
+   "relative_difference": -4.3423854123855355e-12,
+   "mismatch": false,
+   "same_settings": true,
+   "length_px": [
+    10,
+    10
+   ],
+   "limit_px": [
+    8,
+    8
+   ],
+   "meets_limit": true,
+   "problems": [],
+   "best_current": {
+    "task": "pub-bend",
+    "file": "240630_rahulkpadhy_waveguide_bend_Aadi_Rahul.csv",
+    "archived": false,
+    "listed": -1.2504255057635416,
+    "rescored": -1.2504255057620077,
+    "length_px": [
+     9,
+     7
+    ]
+   },
+   "best_ever": {
+    "task": "pub-bend-old",
+    "file": "220608_mfschubert_waveguide_bend_schubert_00.csv",
+    "archived": true,
+    "listed": 0.6547941354415114,
+    "rescored": 0.654794135441685,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "best_legal": {
+    "task": "pub-bend-old",
+    "file": "220608_mfschubert_waveguide_bend_schubert_00.csv",
+    "archived": true,
+    "listed": 0.6547941354415114,
+    "rescored": 0.654794135441685,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "verdict": "confirmed record"
+  },
+  {
+   "challenge": "ceviche_wdm",
+   "task": "wdm",
+   "design": "results/ceviche/ceviche_wdm/params_binary.npz",
+   "commit": "HEAD",
+   "branch": "main",
+   "sha256": "144bb1fcb89b277add8ead229f61be2352cd73954e53136a5ea29c6fcbff7c48",
+   "conversion": "npz array written as csv of 0 and 1",
+   "claim_status": "claimed",
+   "x64_from_start": false,
+   "repeated_scores": [],
+   "gym_default_score": null,
+   "recorded_score": 0.5767743683025294,
+   "recorded_with": "gym default",
+   "tool_score": 0.5767743683026353,
+   "difference": 1.0591527654923993e-13,
+   "relative_difference": 1.8363381309913776e-13,
+   "mismatch": false,
+   "same_settings": true,
+   "length_px": [
+    10,
+    10
+   ],
+   "limit_px": [
+    8,
+    8
+   ],
+   "meets_limit": true,
+   "problems": [],
+   "best_current": null,
+   "best_ever": {
+    "task": "pub-wdm-old",
+    "file": "220608_mfschubert_wdm_schubert_00.csv",
+    "archived": true,
+    "listed": 0.15058755001967436,
+    "rescored": 0.15058755001998284,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "best_legal": {
+    "task": "pub-wdm-old",
+    "file": "220608_mfschubert_wdm_schubert_00.csv",
+    "archived": true,
+    "listed": 0.15058755001967436,
+    "rescored": 0.15058755001998284,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "verdict": "confirmed record"
+  },
+  {
+   "challenge": "diffractive_splitter",
+   "task": "splitter",
+   "design": "results/diffractive_splitter/designs/polish_seed2_rank01.json",
+   "commit": "HEAD",
+   "branch": "main",
+   "sha256": "613ee8b2ea0e151a4cf8001ccaa1fdddf83da893657190f8eb9dabd18befcd3b",
+   "conversion": "none",
+   "claim_status": "claimed",
+   "x64_from_start": false,
+   "repeated_scores": [
+    0.7414825954513722
+   ],
+   "gym_default_score": null,
+   "recorded_score": 0.7414825965241423,
+   "recorded_with": "leaderboard (1000 terms)",
+   "tool_score": 0.7414825954513722,
+   "difference": -1.0727700949786367e-09,
+   "relative_difference": -1.446790659696499e-09,
+   "mismatch": false,
+   "same_settings": true,
+   "length_px": [
+    10,
+    10
+   ],
+   "limit_px": [
+    10,
+    10
+   ],
+   "meets_limit": true,
+   "problems": [],
+   "best_current": {
+    "task": "pub-splitter",
+    "file": "240413_mfschubert_40b6a186a2ad09fe4a4a9e8fbce60f5d38e39bf11f17102c0005612d8eb6df7b.json",
+    "archived": false,
+    "listed": 0.5963981419901039,
+    "rescored": 0.5963983022997754,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "best_ever": {
+    "task": "pub-splitter",
+    "file": "240413_mfschubert_40b6a186a2ad09fe4a4a9e8fbce60f5d38e39bf11f17102c0005612d8eb6df7b.json",
+    "archived": false,
+    "listed": 0.5963981419901039,
+    "rescored": 0.5963983022997754,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "best_legal": {
+    "task": "pub-splitter",
+    "file": "240413_mfschubert_40b6a186a2ad09fe4a4a9e8fbce60f5d38e39bf11f17102c0005612d8eb6df7b.json",
+    "archived": false,
+    "listed": 0.5963981419901039,
+    "rescored": 0.5963983022997754,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "verdict": "confirmed record"
+  },
+  {
+   "challenge": "meta_atom_library",
+   "task": "atoms-best",
+   "design": "results/meta_atom_library/design.json",
+   "commit": "HEAD",
+   "branch": "main",
+   "sha256": "7f4058eba0499ea3065eb32077c9b15a229de41157419ae4ea8377301cddf779",
+   "conversion": "none",
+   "claim_status": "claimed",
+   "x64_from_start": true,
+   "repeated_scores": [],
+   "gym_default_score": null,
+   "recorded_score": 0.9795316277377665,
+   "recorded_with": "leaderboard (300 terms)",
+   "tool_score": 0.9795316268485657,
+   "difference": -8.892008240835025e-10,
+   "relative_difference": -9.077816365532949e-10,
+   "mismatch": false,
+   "same_settings": true,
+   "length_px": [
+    12,
+    13
+   ],
+   "limit_px": [
+    12,
+    12
+   ],
+   "meets_limit": true,
+   "problems": [],
+   "best_current": {
+    "task": "pub-atoms",
+    "file": "241024_mfschubert_a522d59bd3da6f788398482bf559d58ef86530bf8ed491b602087d2d64ac6c86.json",
+    "archived": false,
+    "listed": 0.9513925529655229,
+    "rescored": 0.9513845835883273,
+    "length_px": [
+     10,
+     11
+    ]
+   },
+   "best_ever": {
+    "task": "pub-atoms",
+    "file": "241024_mfschubert_a522d59bd3da6f788398482bf559d58ef86530bf8ed491b602087d2d64ac6c86.json",
+    "archived": false,
+    "listed": 0.9513925529655229,
+    "rescored": 0.9513845835883273,
+    "length_px": [
+     10,
+     11
+    ]
+   },
+   "best_legal": {
+    "task": "pub-atoms-legal",
+    "file": "241024_mfschubert_5bf2b099f06a1e800f27a4f9c913d7de23d5028d5bce38ad82309c3e190da1f6.json",
+    "archived": false,
+    "listed": 0.9237060450955817,
+    "rescored": 0.9236838495190622,
+    "length_px": [
+     12,
+     12
+    ]
+   },
+   "verdict": "confirmed record"
+  },
+  {
+   "challenge": "metalens",
+   "task": "metalens",
+   "design": "results/metalens/design.csv",
+   "commit": "HEAD",
+   "branch": "main",
+   "sha256": "d87033977700f8d367f5527db2471ce2bfb335d5e8079b213b46f6235c2c1985",
+   "conversion": "none",
+   "claim_status": "claimed",
+   "x64_from_start": false,
+   "repeated_scores": [],
+   "gym_default_score": 28.63629484326196,
+   "recorded_score": 28.636294847079128,
+   "recorded_with": "gym default (280 terms, 25 layers)",
+   "tool_score": 28.406586166452097,
+   "difference": -0.22970868062703076,
+   "relative_difference": -0.008021592243469333,
+   "mismatch": true,
+   "same_settings": false,
+   "length_px": [
+    5,
+    5
+   ],
+   "limit_px": [
+    5,
+    5
+   ],
+   "meets_limit": true,
+   "problems": [],
+   "best_current": {
+    "task": "pub-metalens",
+    "file": "230307_raelch_070nm.csv",
+    "archived": false,
+    "listed": 19.954546929533066,
+    "rescored": 20.017256128854065,
+    "length_px": [
+     3,
+     4
+    ]
+   },
+   "best_ever": {
+    "task": "pub-metalens",
+    "file": "230307_raelch_070nm.csv",
+    "archived": false,
+    "listed": 19.954546929533066,
+    "rescored": 20.017256128854065,
+    "length_px": [
+     3,
+     4
+    ]
+   },
+   "best_legal": {
+    "task": "pub-metalens-legal",
+    "file": "240709_mfschubert_2b839ac48f77ac3fa9730c66ffed1f325833df4544a1b5f11beda392a0ad7438.csv",
+    "archived": false,
+    "listed": 18.800529420963034,
+    "rescored": 18.817579890945833,
+    "length_px": [
+     5,
+     5
+    ]
+   },
+   "verdict": "confirmed record"
+  },
+  {
+   "challenge": "photon_extractor",
+   "task": "photon",
+   "design": "results/photon_extractor/best_design.npz",
+   "commit": "HEAD",
+   "branch": "main",
+   "sha256": "d60d447a0d0782b1cae292174900c891fceeb74975c2947b098dc4c2b8a5ffb8",
+   "conversion": "npz array written as csv of 0 and 1",
+   "claim_status": "claimed",
+   "x64_from_start": false,
+   "repeated_scores": [],
+   "gym_default_score": null,
+   "recorded_score": 15.041916458169123,
+   "recorded_with": "gym default",
+   "tool_score": 15.041916465810711,
+   "difference": 7.641588695150858e-09,
+   "relative_difference": 5.08019620797773e-10,
+   "mismatch": false,
+   "same_settings": true,
+   "length_px": [
+    12,
+    12
+   ],
+   "limit_px": [
+    10,
+    10
+   ],
+   "meets_limit": true,
+   "problems": [],
+   "best_current": {
+    "task": "pub-photon",
+    "file": "240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+    "archived": false,
+    "listed": 13.93144957387209,
+    "rescored": 13.947950301809925,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "best_ever": {
+    "task": "pub-photon",
+    "file": "240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+    "archived": false,
+    "listed": 13.93144957387209,
+    "rescored": 13.947950301809925,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "best_legal": {
+    "task": "pub-photon",
+    "file": "240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+    "archived": false,
+    "listed": 13.93144957387209,
+    "rescored": 13.947950301809925,
+    "length_px": [
+     10,
+     10
+    ]
+   },
+   "verdict": "confirmed record"
+  }
+ ],
+ "published": [
+  {
+   "task": "pub-bayer-legal",
+   "challenge": "bayer_sorter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/bayer_sorter/solutions/240325_mfschubert_02d89d3df06fee343a4fb01652e5f5d0cd72d2312d6eb4d422fa0ba469cf1277.json",
+   "solution": "challenges/bayer_sorter/solutions/240325_mfschubert_02d89d3df06fee343a4fb01652e5f5d0cd72d2312d6eb4d422fa0ba469cf1277.json",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/bayer_sorter/solutions/240325_mfschubert_02d89d3df06fee343a4fb01652e5f5d0cd72d2312d6eb4d422fa0ba469cf1277.json",
+    "eval_metric": "0.5312138552012434",
+    "minimum_width": "8.0",
+    "minimum_spacing": "8.0",
+    "binarization_degree": "1.0",
+    "crosstalk_blue_mean": "0.16521641556074768",
+    "crosstalk_green_mean": "0.29985897391446603",
+    "crosstalk_red_mean": "0.15685280272087754",
+    "efficiency_blue_mean": "0.5558701563741961",
+    "efficiency_green_mean": "0.5312138552012434",
+    "efficiency_red_mean": "0.5874171896724751"
+   },
+   "sha256": "67929710df2ed80a63345c8ba467c49a8642f66a7b80cccb2879ddfbb0431d7f",
+   "result": {
+    "path": "challenges/bayer_sorter/solutions/240325_mfschubert_02d89d3df06fee343a4fb01652e5f5d0cd72d2312d6eb4d422fa0ba469cf1277.json",
+    "eval_metric": "0.5312138086348346",
+    "minimum_width": "8.0",
+    "minimum_spacing": "8.0",
+    "binarization_degree": "1.0",
+    "crosstalk_blue_mean": "0.1652163996257016",
+    "crosstalk_green_mean": "0.2998589416801993",
+    "crosstalk_red_mean": "0.15685283194719302",
+    "efficiency_blue_mean": "0.5558701947132496",
+    "efficiency_green_mean": "0.5312138086348346",
+    "efficiency_red_mean": "0.5874171511674044"
+   },
+   "x64_from_start": true,
+   "seconds": 394.9,
+   "peak_memory_gb": 7.39,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 8,
+     "minimum_spacing": 8
+    },
+    "problems": []
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-bayer",
+   "challenge": "bayer_sorter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/bayer_sorter/solutions/240325_mfschubert_49ca0bd2450f982c7980208fb1fd88222c3a28694e49d205e51acf107febb17d.json",
+   "solution": "challenges/bayer_sorter/solutions/240325_mfschubert_49ca0bd2450f982c7980208fb1fd88222c3a28694e49d205e51acf107febb17d.json",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/bayer_sorter/solutions/240325_mfschubert_49ca0bd2450f982c7980208fb1fd88222c3a28694e49d205e51acf107febb17d.json",
+    "eval_metric": "0.5511046138785891",
+    "minimum_width": "8.0",
+    "minimum_spacing": "8.0",
+    "binarization_degree": "1.0",
+    "crosstalk_blue_mean": "0.14391972479616982",
+    "crosstalk_green_mean": "0.27085830267175204",
+    "crosstalk_red_mean": "0.13541928972042724",
+    "efficiency_blue_mean": "0.6561475737017027",
+    "efficiency_green_mean": "0.5937025148404522",
+    "efficiency_red_mean": "0.5511046138785891"
+   },
+   "sha256": "7c368413d21fc1b01181b49ecf3cb625db35019118e0432eed9cb10b25e99e66",
+   "result": {
+    "path": "challenges/bayer_sorter/solutions/240325_mfschubert_49ca0bd2450f982c7980208fb1fd88222c3a28694e49d205e51acf107febb17d.json",
+    "eval_metric": "0.5511045430701909",
+    "minimum_width": "8.0",
+    "minimum_spacing": "8.0",
+    "binarization_degree": "1.0",
+    "crosstalk_blue_mean": "0.14391973681868292",
+    "crosstalk_green_mean": "0.27085828574128257",
+    "crosstalk_red_mean": "0.1354193264188109",
+    "efficiency_blue_mean": "0.6561475965500301",
+    "efficiency_green_mean": "0.5937024210687932",
+    "efficiency_red_mean": "0.5511045430701909"
+   },
+   "x64_from_start": true,
+   "seconds": 399.0,
+   "peak_memory_gb": 7.36,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 8,
+     "minimum_spacing": 8
+    },
+    "problems": [
+     "['offset_monitor_substrate']: 2.799999952316284 is outside 2.0 to 2.5"
+    ]
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-beam-old",
+   "challenge": "ceviche_beam_splitter",
+   "role": "published",
+   "commit": "43ede06",
+   "archived": true,
+   "path": "challenges/ceviche_beam_splitter/solutions/220608_mfschubert_beam_splitter_schubert_00.csv",
+   "solution": "challenges/ceviche_beam_splitter/solutions/220608_mfschubert_beam_splitter_schubert_00.csv",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/ceviche_beam_splitter/solutions/220608_mfschubert_beam_splitter_schubert_00.csv",
+    "eval_metric": "0.10311357919443409",
+    "minimum_width": "10.0",
+    "minimum_spacing": "10.0",
+    "binarization_degree": "1.0"
+   },
+   "sha256": "54a6fad30e0c9885ccdeb2c374957954b5503d78d483d9464ef3a2999d7d497a",
+   "result": {
+    "path": "challenges/ceviche_beam_splitter/solutions/220608_mfschubert_beam_splitter_schubert_00.csv",
+    "eval_metric": "0.1031135791945481",
+    "minimum_width": "10.0",
+    "minimum_spacing": "10.0",
+    "binarization_degree": "1.0"
+   },
+   "seconds": 89.2,
+   "peak_memory_gb": 1.6,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 8,
+     "minimum_spacing": 8
+    },
+    "problems": [
+     ": 8 fixed_solid pixels differ",
+     ": 8 fixed_void pixels differ",
+     ": 92 pixels break the symmetry"
+    ]
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-mode-legal",
+   "challenge": "ceviche_mode_converter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/ceviche_mode_converter/solutions/230115_ianwilliamson_converter_generator_circle_8_x47530832_w50_s956.csv",
+   "solution": "challenges/ceviche_mode_converter/solutions/230115_ianwilliamson_converter_generator_circle_8_x47530832_w50_s956.csv",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/ceviche_mode_converter/solutions/230115_ianwilliamson_converter_generator_circle_8_x47530832_w50_s956.csv",
+    "eval_metric": "0.8535863456307824",
+    "minimum_width": "8.0",
+    "minimum_spacing": "8.0",
+    "binarization_degree": "1.0"
+   },
+   "sha256": "e45f6014345f795226853221647eb220696c8f299157d15fcaa12773c0ae4151",
+   "result": {
+    "path": "challenges/ceviche_mode_converter/solutions/230115_ianwilliamson_converter_generator_circle_8_x47530832_w50_s956.csv",
+    "eval_metric": "0.8535863456309076",
+    "minimum_width": "8.0",
+    "minimum_spacing": "8.0",
+    "binarization_degree": "1.0"
+   },
+   "seconds": 34.8,
+   "peak_memory_gb": 1.0,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 8,
+     "minimum_spacing": 8
+    },
+    "problems": []
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-mode",
+   "challenge": "ceviche_mode_converter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/ceviche_mode_converter/solutions/230115_ianwilliamson_converter_generator_circle_6_x47530832_w65_s909.csv",
+   "solution": "challenges/ceviche_mode_converter/solutions/230115_ianwilliamson_converter_generator_circle_6_x47530832_w65_s909.csv",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/ceviche_mode_converter/solutions/230115_ianwilliamson_converter_generator_circle_6_x47530832_w65_s909.csv",
+    "eval_metric": "0.9095122735720123",
+    "minimum_width": "6.0",
+    "minimum_spacing": "6.0",
+    "binarization_degree": "1.0"
+   },
+   "sha256": "8fe9bcd1f0c09ba10303a5fc36dba78c11ac6ca5cc65267848405d27d0999f34",
+   "result": {
+    "path": "challenges/ceviche_mode_converter/solutions/230115_ianwilliamson_converter_generator_circle_6_x47530832_w65_s909.csv",
+    "eval_metric": "0.9095122735719775",
+    "minimum_width": "6.0",
+    "minimum_spacing": "6.0",
+    "binarization_degree": "1.0"
+   },
+   "seconds": 37.5,
+   "peak_memory_gb": 0.98,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 8,
+     "minimum_spacing": 8
+    },
+    "problems": []
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-power",
+   "challenge": "ceviche_power_splitter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/ceviche_power_splitter/solutions/240812_mfschubert_gym_levelset_example.csv",
+   "solution": "challenges/ceviche_power_splitter/solutions/240812_mfschubert_gym_levelset_example.csv",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/ceviche_power_splitter/solutions/240812_mfschubert_gym_levelset_example.csv",
+    "eval_metric": "0.009036790840639897",
+    "minimum_width": "9.0",
+    "minimum_spacing": "8.0",
+    "binarization_degree": "1.0"
+   },
+   "sha256": "e9ac6395fd8f95740baf69ddf01e245600bf1b5cefd31436cff3981914814e95",
+   "result": {
+    "path": "challenges/ceviche_power_splitter/solutions/240812_mfschubert_gym_levelset_example.csv",
+    "eval_metric": "0.009036790840653943",
+    "minimum_width": "9.0",
+    "minimum_spacing": "8.0",
+    "binarization_degree": "1.0"
+   },
+   "seconds": 52.4,
+   "peak_memory_gb": 1.02,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 8,
+     "minimum_spacing": 8
+    },
+    "problems": [
+     ": not binary",
+     ": 10 fixed_solid pixels differ"
+    ]
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-bend-old",
+   "challenge": "ceviche_waveguide_bend",
+   "role": "published",
+   "commit": "b90d0d6",
+   "archived": true,
+   "path": "challenges/ceviche_waveguide_bend/solutions/220608_mfschubert_waveguide_bend_schubert_00.csv",
+   "solution": "challenges/ceviche_waveguide_bend/solutions/220608_mfschubert_waveguide_bend_schubert_00.csv",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/ceviche_waveguide_bend/solutions/220608_mfschubert_waveguide_bend_schubert_00.csv",
+    "eval_metric": "0.6547941354415114",
+    "minimum_width": "10.0",
+    "minimum_spacing": "10.0",
+    "binarization_degree": "1.0"
+   },
+   "sha256": "4d0c5d827d7490d0d4732b089eb030ee949409b4cefd20b43a8fba48efc5c781",
+   "result": {
+    "path": "challenges/ceviche_waveguide_bend/solutions/220608_mfschubert_waveguide_bend_schubert_00.csv",
+    "eval_metric": "0.654794135441685",
+    "minimum_width": "10.0",
+    "minimum_spacing": "10.0",
+    "binarization_degree": "1.0"
+   },
+   "seconds": 60.1,
+   "peak_memory_gb": 1.1,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 8,
+     "minimum_spacing": 8
+    },
+    "problems": [
+     ": 12 pixels break the symmetry"
+    ]
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-bend",
+   "challenge": "ceviche_waveguide_bend",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/ceviche_waveguide_bend/solutions/240630_rahulkpadhy_waveguide_bend_Aadi_Rahul.csv",
+   "solution": "challenges/ceviche_waveguide_bend/solutions/240630_rahulkpadhy_waveguide_bend_Aadi_Rahul.csv",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/ceviche_waveguide_bend/solutions/240630_rahulkpadhy_waveguide_bend_Aadi_Rahul.csv",
+    "eval_metric": "-1.2504255057635416",
+    "minimum_width": "9.0",
+    "minimum_spacing": "7.0",
+    "binarization_degree": "1.0"
+   },
+   "sha256": "b5416e11bcd0efb13606eaaa5e7c69aca172fefbc341067b46551d61b2028e87",
+   "result": {
+    "path": "challenges/ceviche_waveguide_bend/solutions/240630_rahulkpadhy_waveguide_bend_Aadi_Rahul.csv",
+    "eval_metric": "-1.2504255057620077",
+    "minimum_width": "9.0",
+    "minimum_spacing": "7.0",
+    "binarization_degree": "1.0"
+   },
+   "seconds": 60.2,
+   "peak_memory_gb": 1.1,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 8,
+     "minimum_spacing": 8
+    },
+    "problems": [
+     ": 80 fixed_solid pixels differ",
+     ": 31 fixed_void pixels differ",
+     ": 8910 pixels break the symmetry"
+    ]
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-wdm-old",
+   "challenge": "ceviche_wdm",
+   "role": "published",
+   "commit": "43ede06",
+   "archived": true,
+   "path": "challenges/ceviche_wdm/solutions/220608_mfschubert_wdm_schubert_00.csv",
+   "solution": "challenges/ceviche_wdm/solutions/220608_mfschubert_wdm_schubert_00.csv",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/ceviche_wdm/solutions/220608_mfschubert_wdm_schubert_00.csv",
+    "eval_metric": "0.15058755001967436",
+    "minimum_width": "10.0",
+    "minimum_spacing": "10.0",
+    "binarization_degree": "1.0"
+   },
+   "sha256": "9bd388bf068788edda6fa023cf93be691d989179e825e2a4afcf8bbafcfc29bd",
+   "result": {
+    "path": "challenges/ceviche_wdm/solutions/220608_mfschubert_wdm_schubert_00.csv",
+    "eval_metric": "0.15058755001998284",
+    "minimum_width": "10.0",
+    "minimum_spacing": "10.0",
+    "binarization_degree": "1.0"
+   },
+   "seconds": 289.8,
+   "peak_memory_gb": 4.7,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 8,
+     "minimum_spacing": 8
+    },
+    "problems": [
+     ": 16 fixed_solid pixels differ",
+     ": 16 fixed_void pixels differ"
+    ]
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-splitter",
+   "challenge": "diffractive_splitter",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/diffractive_splitter/solutions/240413_mfschubert_40b6a186a2ad09fe4a4a9e8fbce60f5d38e39bf11f17102c0005612d8eb6df7b.json",
+   "solution": "challenges/diffractive_splitter/solutions/240413_mfschubert_40b6a186a2ad09fe4a4a9e8fbce60f5d38e39bf11f17102c0005612d8eb6df7b.json",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/diffractive_splitter/solutions/240413_mfschubert_40b6a186a2ad09fe4a4a9e8fbce60f5d38e39bf11f17102c0005612d8eb6df7b.json",
+    "eval_metric": "0.5963981419901039",
+    "minimum_width": "10.0",
+    "minimum_spacing": "10.0",
+    "average_efficiency": "0.013072273904367703",
+    "binarization_degree": "1.0",
+    "min_efficiency": "0.012194717538951195",
+    "total_efficiency": "0.6405414213140175",
+    "uniformity_error": "0.0689155733806525",
+    "uniformity_error_without_zeroth_order": "0.0689155733806525",
+    "zeroth_order_efficiency": "0.012947932013165925",
+    "zeroth_order_error": "-0.00951187927298802"
+   },
+   "sha256": "8a9be2c2bc0e226836f7e548896f83eb6743d2d2c14a814f3eed05138c5a3d37",
+   "result": {
+    "path": "challenges/diffractive_splitter/solutions/240413_mfschubert_40b6a186a2ad09fe4a4a9e8fbce60f5d38e39bf11f17102c0005612d8eb6df7b.json",
+    "eval_metric": "0.5963983022997754",
+    "minimum_width": "10.0",
+    "minimum_spacing": "10.0",
+    "average_efficiency": "0.013072274350273038",
+    "binarization_degree": "1.0",
+    "min_efficiency": "0.012194716830263566",
+    "total_efficiency": "0.6405414431633789",
+    "uniformity_error": "0.0689153548685283",
+    "uniformity_error_without_zeroth_order": "0.0689153548685283",
+    "zeroth_order_efficiency": "0.012947971615112134",
+    "zeroth_order_error": "-0.009508883598232303"
+   },
+   "seconds": 121.5,
+   "peak_memory_gb": 2.6,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 10,
+     "minimum_spacing": 10
+    },
+    "problems": []
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-atoms-legal",
+   "challenge": "meta_atom_library",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/meta_atom_library/solutions/241024_mfschubert_5bf2b099f06a1e800f27a4f9c913d7de23d5028d5bce38ad82309c3e190da1f6.json",
+   "solution": "challenges/meta_atom_library/solutions/241024_mfschubert_5bf2b099f06a1e800f27a4f9c913d7de23d5028d5bce38ad82309c3e190da1f6.json",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/meta_atom_library/solutions/241024_mfschubert_5bf2b099f06a1e800f27a4f9c913d7de23d5028d5bce38ad82309c3e190da1f6.json",
+    "eval_metric": "0.9237060450955817",
+    "minimum_width": "12.0",
+    "minimum_spacing": "12.0",
+    "binarization_degree": "1.0",
+    "metagrating_average_efficiency": "0.7820765249629282",
+    "metagrating_average_relative_efficiency": "0.9611972379303744"
+   },
+   "sha256": "0dc34b17d1e16e627c8feda1a2ae2dfc78584a615c1dec64e9d27c9e95a33cdf",
+   "result": {
+    "path": "challenges/meta_atom_library/solutions/241024_mfschubert_5bf2b099f06a1e800f27a4f9c913d7de23d5028d5bce38ad82309c3e190da1f6.json",
+    "eval_metric": "0.9236838495190622",
+    "minimum_width": "12.0",
+    "minimum_spacing": "12.0",
+    "binarization_degree": "1.0",
+    "metagrating_average_efficiency": "0.7811108572365391",
+    "metagrating_average_relative_efficiency": "0.9611858367139524"
+   },
+   "x64_from_start": true,
+   "seconds": 197.0,
+   "peak_memory_gb": 6.59,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 12,
+     "minimum_spacing": 12
+    },
+    "problems": [
+     "['density']: 1512 pixels break the symmetry"
+    ]
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-atoms",
+   "challenge": "meta_atom_library",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/meta_atom_library/solutions/241024_mfschubert_a522d59bd3da6f788398482bf559d58ef86530bf8ed491b602087d2d64ac6c86.json",
+   "solution": "challenges/meta_atom_library/solutions/241024_mfschubert_a522d59bd3da6f788398482bf559d58ef86530bf8ed491b602087d2d64ac6c86.json",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/meta_atom_library/solutions/241024_mfschubert_a522d59bd3da6f788398482bf559d58ef86530bf8ed491b602087d2d64ac6c86.json",
+    "eval_metric": "0.9513925529655229",
+    "minimum_width": "10.0",
+    "minimum_spacing": "11.0",
+    "binarization_degree": "1.0",
+    "metagrating_average_efficiency": "0.784097606096837",
+    "metagrating_average_relative_efficiency": "0.9738399752079235"
+   },
+   "sha256": "fb19d5f98aa6d044be959889743aade80cfad51a986025d86bc507355127bbb0",
+   "result": {
+    "path": "challenges/meta_atom_library/solutions/241024_mfschubert_a522d59bd3da6f788398482bf559d58ef86530bf8ed491b602087d2d64ac6c86.json",
+    "eval_metric": "0.9513845835883273",
+    "minimum_width": "10.0",
+    "minimum_spacing": "11.0",
+    "binarization_degree": "1.0",
+    "metagrating_average_efficiency": "0.7831014720168245",
+    "metagrating_average_relative_efficiency": "0.9738547651050008"
+   },
+   "x64_from_start": true,
+   "seconds": 195.7,
+   "peak_memory_gb": 6.58,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 12,
+     "minimum_spacing": 12
+    },
+    "problems": [
+     "['density']: 3732 pixels break the symmetry"
+    ]
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-grating",
+   "challenge": "metagrating",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/metagrating/solutions/240710_mfschubert_f86277871e4c38c9e6209938acee7f3c8de2cd476fd52e59a6d35e204ed81f49.json",
+   "solution": "challenges/metagrating/solutions/240710_mfschubert_f86277871e4c38c9e6209938acee7f3c8de2cd476fd52e59a6d35e204ed81f49.json",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/metagrating/solutions/240710_mfschubert_f86277871e4c38c9e6209938acee7f3c8de2cd476fd52e59a6d35e204ed81f49.json",
+    "eval_metric": "0.9960277280286075",
+    "minimum_width": "5.0",
+    "minimum_spacing": "5.0",
+    "average_efficiency": "0.9960277280286075",
+    "binarization_degree": "1.0",
+    "min_efficiency": "0.9960277280286075"
+   },
+   "sha256": "959792d1b45933175349a89917ad87bc72e687255c742ad84622364cc02ea212",
+   "result": {
+    "path": "challenges/metagrating/solutions/240710_mfschubert_f86277871e4c38c9e6209938acee7f3c8de2cd476fd52e59a6d35e204ed81f49.json",
+    "eval_metric": "0.9960277277858085",
+    "minimum_width": "5.0",
+    "minimum_spacing": "5.0",
+    "average_efficiency": "0.9960277277858085",
+    "binarization_degree": "1.0",
+    "min_efficiency": "0.9960277277858085"
+   },
+   "seconds": 14.7,
+   "peak_memory_gb": 0.8,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 5,
+     "minimum_spacing": 5
+    },
+    "problems": []
+   },
+   "gym_default_score": 0.9930904915714245
+  },
+  {
+   "task": "pub-metalens-legal",
+   "challenge": "metalens",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/metalens/solutions/240709_mfschubert_2b839ac48f77ac3fa9730c66ffed1f325833df4544a1b5f11beda392a0ad7438.csv",
+   "solution": "challenges/metalens/solutions/240709_mfschubert_2b839ac48f77ac3fa9730c66ffed1f325833df4544a1b5f11beda392a0ad7438.csv",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/metalens/solutions/240709_mfschubert_2b839ac48f77ac3fa9730c66ffed1f325833df4544a1b5f11beda392a0ad7438.csv",
+    "eval_metric": "18.800529420963034",
+    "minimum_width": "5.0",
+    "minimum_spacing": "5.0",
+    "binarization_degree": "1.0",
+    "enhancement_ex_mean": "19.646416065120665",
+    "enhancement_ex_min": "18.800529420963034",
+    "enhancement_ey_mean": "1.9474345352740967",
+    "enhancement_ey_min": "0.5880258637157252"
+   },
+   "sha256": "5fff4e4caf83b3ea770ac28e466daae366eab5e9990bcc5183db3db8b171e160",
+   "result": {
+    "path": "challenges/metalens/solutions/240709_mfschubert_2b839ac48f77ac3fa9730c66ffed1f325833df4544a1b5f11beda392a0ad7438.csv",
+    "eval_metric": "18.817579890945833",
+    "minimum_width": "5.0",
+    "minimum_spacing": "5.0",
+    "binarization_degree": "1.0",
+    "enhancement_ex_mean": "19.667988586224485",
+    "enhancement_ex_min": "18.817579890945833",
+    "enhancement_ey_mean": "1.9570201724665743",
+    "enhancement_ey_min": "0.5890128845971072"
+   },
+   "seconds": 185.4,
+   "peak_memory_gb": 3.2,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 5,
+     "minimum_spacing": 5
+    },
+    "problems": []
+   },
+   "gym_default_score": null
+  },
+  {
+   "task": "pub-metalens",
+   "challenge": "metalens",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/metalens/solutions/230307_raelch_070nm.csv",
+   "solution": "challenges/metalens/solutions/230307_raelch_070nm.csv",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/metalens/solutions/230307_raelch_070nm.csv",
+    "eval_metric": "19.954546929533066",
+    "minimum_width": "3.0",
+    "minimum_spacing": "4.0",
+    "binarization_degree": "1.0",
+    "enhancement_ex_mean": "21.307153908847642",
+    "enhancement_ex_min": "19.954546929533066",
+    "enhancement_ey_mean": "1.378474421682004",
+    "enhancement_ey_min": "0.06581758011323802"
+   },
+   "sha256": "c9e299ed5a2077e3c704ffc5e8a644989297c799564c0834fad1614249f4eeed",
+   "result": {
+    "path": "challenges/metalens/solutions/230307_raelch_070nm.csv",
+    "eval_metric": "20.017256128854065",
+    "minimum_width": "3.0",
+    "minimum_spacing": "4.0",
+    "binarization_degree": "1.0",
+    "enhancement_ex_mean": "21.35614190660194",
+    "enhancement_ex_min": "20.017256128854065",
+    "enhancement_ey_mean": "1.3904216229126636",
+    "enhancement_ey_min": "0.06791041062912206"
+   },
+   "seconds": 189.2,
+   "peak_memory_gb": 3.27,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 5,
+     "minimum_spacing": 5
+    },
+    "problems": [
+     ": missing or of another shape"
+    ]
+   },
+   "gym_default_score": 20.145943913260535
+  },
+  {
+   "task": "pub-photon",
+   "challenge": "photon_extractor",
+   "role": "published",
+   "commit": "ed27c5c872940658e637ef37b6554e01785bd04c",
+   "archived": false,
+   "path": "challenges/photon_extractor/solutions/240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+   "solution": "challenges/photon_extractor/solutions/240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+   "conversion": "none",
+   "leaderboard_row": {
+    "path": "challenges/photon_extractor/solutions/240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+    "eval_metric": "13.93144957387209",
+    "minimum_width": "10.0",
+    "minimum_spacing": "10.0",
+    "binarization_degree": "1.0",
+    "enhancement_dos_total": "1.2441432406526631",
+    "enhancement_flux_total": "13.93144957387209"
+   },
+   "sha256": "e9379e3a094ae14560a3d730baae5961e772fea469f9de316fd8aa09e46ea023",
+   "result": {
+    "path": "challenges/photon_extractor/solutions/240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+    "eval_metric": "13.947950301809925",
+    "minimum_width": "10.0",
+    "minimum_spacing": "10.0",
+    "binarization_degree": "1.0",
+    "enhancement_dos_total": "1.2446682791268526",
+    "enhancement_flux_total": "13.947950301809925"
+   },
+   "seconds": 401.0,
+   "peak_memory_gb": 5.07,
+   "repeated_scores": [],
+   "check": {
+    "limits": {
+     "minimum_width": 10,
+     "minimum_spacing": 10
+    },
+    "problems": []
+   },
+   "gym_default_score": null
+  }
+ ]
+}

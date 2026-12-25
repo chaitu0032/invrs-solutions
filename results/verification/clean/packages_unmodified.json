@@ -1,0 +1,42 @@
+{
+ "invrs-gym": {
+  "version": "1.6.2",
+  "files_checked": 36,
+  "files_differing": []
+ },
+ "ceviche": {
+  "version": "0.1.3",
+  "files_checked": 19,
+  "files_differing": []
+ },
+ "ceviche-challenges": {
+  "version": "1.0.2",
+  "files_checked": 40,
+  "files_differing": []
+ },
+ "imageruler": {
+  "version": "0.3.0",
+  "files_checked": 10,
+  "files_differing": []
+ },
+ "totypes": {
+  "version": "0.9.1",
+  "files_checked": 12,
+  "files_differing": []
+ },
+ "jax": {
+  "version": "0.12.2",
+  "files_checked": 657,
+  "files_differing": []
+ },
+ "scipy": {
+  "version": "1.18.1",
+  "files_checked": 1433,
+  "files_differing": []
+ },
+ "numpy": {
+  "version": "2.5.5",
+  "files_checked": 927,
+  "files_differing": []
+ }
+}

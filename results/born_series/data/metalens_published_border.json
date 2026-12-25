@@ -1,0 +1,362 @@
+[
+ {
+  "kind": "cross-check",
+  "design": "metalens_published_raelch",
+  "field": "ex",
+  "oversample": 1,
+  "sampling": "centres",
+  "border": 5.0,
+  "absorption": 4.0,
+  "ramp": 2.0,
+  "below": 0.3,
+  "above": 0.3,
+  "source_width": 0.04,
+  "dtype": "complex128",
+  "method": "cocr",
+  "restart": 10,
+  "tolerance": 1e-07,
+  "grid": [
+   800,
+   756
+  ],
+  "wavelengths": [
+   0.45,
+   0.55,
+   0.65
+  ],
+  "enhancement": [
+   20.611075207658235,
+   21.671914391211224,
+   23.38990353365682
+  ],
+  "min": 20.611075207658235,
+  "iterations": [
+   2644,
+   2099,
+   1647
+  ],
+  "residual": 9.940022115093099e-08,
+  "seconds": [
+   13.799236664082855,
+   10.95970329316333,
+   8.60173576301895
+  ],
+  "peak_gb_so_far": 0.381248512,
+  "device": "NVIDIA GeForce RTX 3060"
+ },
+ {
+  "kind": "cross-check",
+  "design": "metalens_published_raelch",
+  "field": "ex",
+  "oversample": 2,
+  "sampling": "centres",
+  "border": 5.0,
+  "absorption": 4.0,
+  "ramp": 2.0,
+  "below": 0.3,
+  "above": 0.3,
+  "source_width": 0.04,
+  "dtype": "complex128",
+  "method": "cocr",
+  "restart": 10,
+  "tolerance": 1e-07,
+  "grid": [
+   1600,
+   1512
+  ],
+  "wavelengths": [
+   0.45,
+   0.55,
+   0.65
+  ],
+  "enhancement": [
+   20.604299401257098,
+   21.295946202260264,
+   23.307704856184543
+  ],
+  "min": 20.604299401257098,
+  "iterations": [
+   2653,
+   2150,
+   1670
+  ],
+  "residual": 9.665986650999077e-08,
+  "seconds": [
+   62.67932440317236,
+   50.8069036079105,
+   39.47979970718734
+  ],
+  "peak_gb_so_far": 1.099609088,
+  "device": "NVIDIA GeForce RTX 3060"
+ },
+ {
+  "kind": "cross-check",
+  "design": "metalens_published_raelch",
+  "field": "ex",
+  "oversample": 1,
+  "sampling": "centres",
+  "border": 10.0,
+  "absorption": 4.0,
+  "ramp": 2.0,
+  "below": 0.3,
+  "above": 0.3,
+  "source_width": 0.04,
+  "dtype": "complex128",
+  "method": "cocr",
+  "restart": 10,
+  "tolerance": 1e-07,
+  "grid": [
+   800,
+   1260
+  ],
+  "wavelengths": [
+   0.45,
+   0.55,
+   0.65
+  ],
+  "enhancement": [
+   20.454259471936286,
+   21.928176387008996,
+   23.306699937492976
+  ],
+  "min": 20.454259471936286,
+  "iterations": [
+   2859,
+   2313,
+   1846
+  ],
+  "residual": 8.758111540572195e-08,
+  "seconds": [
+   27.273476304020733,
+   22.067255430854857,
+   17.616692637093365
+  ],
+  "peak_gb_so_far": 1.099609088,
+  "device": "NVIDIA GeForce RTX 3060"
+ },
+ {
+  "kind": "cross-check",
+  "design": "metalens_published_raelch",
+  "field": "ex",
+  "oversample": 2,
+  "sampling": "centres",
+  "border": 10.0,
+  "absorption": 4.0,
+  "ramp": 2.0,
+  "below": 0.3,
+  "above": 0.3,
+  "source_width": 0.04,
+  "dtype": "complex128",
+  "method": "cocr",
+  "restart": 10,
+  "tolerance": 1e-07,
+  "grid": [
+   1600,
+   2520
+  ],
+  "wavelengths": [
+   0.45,
+   0.55,
+   0.65
+  ],
+  "enhancement": [
+   20.433425060669727,
+   21.563248934422585,
+   23.221920449027596
+  ],
+  "min": 20.433425060669727,
+  "iterations": [
+   4657,
+   12000,
+   3290
+  ],
+  "residual": 0.0026663034219571607,
+  "seconds": [
+   180.8159127710387,
+   465.7327868111897,
+   127.7653276140336
+  ],
+  "peak_gb_so_far": 1.863716352,
+  "device": "NVIDIA GeForce RTX 3060"
+ },
+ {
+  "kind": "cross-check",
+  "design": "metalens_published_mfschubert",
+  "field": "ex",
+  "oversample": 1,
+  "sampling": "edges",
+  "border": 5.0,
+  "absorption": 4.0,
+  "ramp": 2.0,
+  "below": 0.3,
+  "above": 0.3,
+  "source_width": 0.04,
+  "dtype": "complex128",
+  "method": "cocr",
+  "restart": 10,
+  "tolerance": 1e-07,
+  "grid": [
+   800,
+   750
+  ],
+  "wavelengths": [
+   0.45,
+   0.55,
+   0.65
+  ],
+  "enhancement": [
+   19.948352420502808,
+   19.134694986168668,
+   17.89774481999679
+  ],
+  "min": 17.89774481999679,
+  "iterations": [
+   2558,
+   2025,
+   1647
+  ],
+  "residual": 9.88831891729632e-08,
+  "seconds": [
+   11.952949685044587,
+   9.460997218964621,
+   7.720752415014431
+  ],
+  "peak_gb_so_far": 0.417264128,
+  "device": "NVIDIA GeForce RTX 3060"
+ },
+ {
+  "kind": "cross-check",
+  "design": "metalens_published_mfschubert",
+  "field": "ex",
+  "oversample": 2,
+  "sampling": "edges",
+  "border": 5.0,
+  "absorption": 4.0,
+  "ramp": 2.0,
+  "below": 0.3,
+  "above": 0.3,
+  "source_width": 0.04,
+  "dtype": "complex128",
+  "method": "cocr",
+  "restart": 10,
+  "tolerance": 1e-07,
+  "grid": [
+   1600,
+   1500
+  ],
+  "wavelengths": [
+   0.45,
+   0.55,
+   0.65
+  ],
+  "enhancement": [
+   19.597839801616043,
+   19.12257328345565,
+   17.90197277766557
+  ],
+  "min": 17.90197277766557,
+  "iterations": [
+   2621,
+   2097,
+   1721
+  ],
+  "residual": 9.945433009881774e-08,
+  "seconds": [
+   56.65976244700141,
+   45.474958040053025,
+   37.32780261896551
+  ],
+  "peak_gb_so_far": 1.24731392,
+  "device": "NVIDIA GeForce RTX 3060"
+ },
+ {
+  "kind": "cross-check",
+  "design": "metalens_published_mfschubert",
+  "field": "ex",
+  "oversample": 1,
+  "sampling": "edges",
+  "border": 10.0,
+  "absorption": 4.0,
+  "ramp": 2.0,
+  "below": 0.3,
+  "above": 0.3,
+  "source_width": 0.04,
+  "dtype": "complex128",
+  "method": "cocr",
+  "restart": 10,
+  "tolerance": 1e-07,
+  "grid": [
+   800,
+   1250
+  ],
+  "wavelengths": [
+   0.45,
+   0.55,
+   0.65
+  ],
+  "enhancement": [
+   19.913272057036387,
+   19.091697332617436,
+   18.111084050160265
+  ],
+  "min": 18.111084050160265,
+  "iterations": [
+   2680,
+   2184,
+   1747
+  ],
+  "residual": 9.271662823245273e-08,
+  "seconds": [
+   21.19212159793824,
+   17.267049049027264,
+   13.817475894931704
+  ],
+  "peak_gb_so_far": 1.24731392,
+  "device": "NVIDIA GeForce RTX 3060"
+ },
+ {
+  "kind": "cross-check",
+  "design": "metalens_published_mfschubert",
+  "field": "ex",
+  "oversample": 2,
+  "sampling": "edges",
+  "border": 10.0,
+  "absorption": 4.0,
+  "ramp": 2.0,
+  "below": 0.3,
+  "above": 0.3,
+  "source_width": 0.04,
+  "dtype": "complex128",
+  "method": "cocr",
+  "restart": 10,
+  "tolerance": 1e-07,
+  "grid": [
+   1600,
+   2500
+  ],
+  "wavelengths": [
+   0.45,
+   0.55,
+   0.65
+  ],
+  "enhancement": [
+   19.558747624389788,
+   19.072301105827435,
+   18.10929479762311
+  ],
+  "min": 18.10929479762311,
+  "iterations": [
+   6189,
+   4598,
+   3043
+  ],
+  "residual": 9.231371238946712e-08,
+  "seconds": [
+   212.60271439608186,
+   157.97108305990696,
+   104.57590569392778
+  ],
+  "peak_gb_so_far": 1.932732928,
+  "device": "NVIDIA GeForce RTX 3060"
+ }
+]

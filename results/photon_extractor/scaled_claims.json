@@ -1,0 +1,846 @@
+{
+ "scores_64bit": {
+  "record": 13.93144957387209,
+  "margin": 0.001,
+  "precision": "float64",
+  "device": "Quadro RTX 6000",
+  "versions": {
+   "jax": "0.12.2",
+   "jaxlib": "0.12.2",
+   "fmmax": "1.7.1",
+   "invrs_gym": "1.6.2",
+   "totypes": "0.9.1",
+   "imageruler": "0.3.0",
+   "numpy": "2.5.5"
+  },
+  "reference": {
+   "path": "240118_mfschubert_94f960998a248fbf49015f50850e5d519424e0f9cbe016bdde4c6f31c49414dc.json",
+   "sha256": "fe038afc82832462caa7f7d12138cb1310e57b9dad548a7eadc4840fc3d084d2",
+   "num_terms": 1201,
+   "grid_um": 0.005,
+   "eval_metric": 13.947950273503421,
+   "loss": -12.429614106085532,
+   "binarization_degree": 1.0,
+   "enhancement_flux_per_dipole": [
+    9.962745244465813,
+    9.96487026844325,
+    167.44826631262148
+   ],
+   "enhancement_flux_total": 13.947950273503421,
+   "enhancement_dos_per_dipole": [
+    1.3432009466137962,
+    1.3430321500950182,
+    1.0720362678656485
+   ],
+   "enhancement_dos_total": 1.244668286631821,
+   "collected_power": [
+    12.980408271431013,
+    12.983222352961086,
+    11.325211693864496
+   ],
+   "bare_collected_power": [
+    1.30289472960693,
+    1.3028992855106558,
+    0.06763409346215998
+   ],
+   "minimum_width_px": 10,
+   "minimum_spacing_px": 10,
+   "legal": true
+  },
+  "designs": [
+   {
+    "path": "noise_s0_x0.98.npz",
+    "sha256": "8f17610135d6cc6b9a86a5448fb1e7a0c6d6fa71411f21e40a46c3db2dab348f",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 14.204193701318996,
+    "loss": -12.657963566939191,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     7.991608776991981,
+     7.982580569110243,
+     253.73545124502357
+    ],
+    "enhancement_flux_total": 14.204193701318996,
+    "enhancement_dos_per_dipole": [
+     1.0059429064958831,
+     1.0059923772129293,
+     1.3505562802124818
+    ],
+    "enhancement_dos_total": 1.1311119436395234,
+    "collected_power": [
+     10.412224956623335,
+     10.40049852002498,
+     17.16116722416926
+    ],
+    "bare_collected_power": [
+     1.30289472960693,
+     1.3028992855106558,
+     0.06763409346215998
+    ],
+    "minimum_width_px": 12,
+    "minimum_spacing_px": 12,
+    "legal": true,
+    "beats_record": true
+   },
+   {
+    "path": "noise_s1_x0.98.npz",
+    "sha256": "1d6f4d554f782ce3508305d27f4d0ab2230d60f7cf5a2aab812a4a93c3e31799",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 15.041916458169123,
+    "loss": -13.404494088725873,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     8.634241633893154,
+     8.630025640806778,
+     261.9968598498873
+    ],
+    "enhancement_flux_total": 15.041916458169123,
+    "enhancement_dos_per_dipole": [
+     0.9404447151273747,
+     0.9404044772840319,
+     1.430006540725117
+    ],
+    "enhancement_dos_total": 1.1182261362770791,
+    "collected_power": [
+     11.24950791895212,
+     11.24405424134579,
+     17.71992010587971
+    ],
+    "bare_collected_power": [
+     1.30289472960693,
+     1.3028992855106558,
+     0.06763409346215998
+    ],
+    "minimum_width_px": 12,
+    "minimum_spacing_px": 12,
+    "legal": true,
+    "beats_record": true
+   },
+   {
+    "path": "noise_s2_x0.98.npz",
+    "sha256": "85bad25236844a28bfc7a7c89051c874eae6480e75ed9a3a534513c3a2dc99fc",
+    "num_terms": 1201,
+    "grid_um": 0.005,
+    "eval_metric": 14.046503944591452,
+    "loss": -12.517439490915686,
+    "binarization_degree": 1.0,
+    "enhancement_flux_per_dipole": [
+     7.7616305550028954,
+     7.758776335932107,
+     256.24394292578233
+    ],
+    "enhancement_flux_total": 14.046503944591452,
+    "enhancement_dos_per_dipole": [
+     1.1479056897515771,
+     1.1478890876490586,
+     1.3416641533759839
+    ],
+    "enhancement_dos_total": 1.2182676904638075,
+    "collected_power": [
+     10.112587543269383,
+     10.108904144522926,
+     17.330826784954752
+    ],
+    "bare_collected_power": [
+     1.30289472960693,
+     1.3028992855106558,
+     0.06763409346215998
+    ],
+    "minimum_width_px": 11,
+    "minimum_spacing_px": 11,
+    "legal": true,
+    "beats_record": true
+   }
+  ]
+ },
+ "scan_32bit": {
+  "exact_bare_at_637nm": {
+   "x": 0.17046922421311708,
+   "z": 0.00860757973993935
+  },
+  "rows": [
+   {
+    "design": "noise_s0_f13_x0.97",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.118002144233236,
+    "collected": [
+     1.2637472882562755,
+     1.2634845412507352,
+     1.60329743307464
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 9.5
+   },
+   {
+    "design": "noise_s0_f13_x0.975",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.391440025606943,
+    "collected": [
+     1.3210539915123767,
+     1.3195048789588775,
+     1.9240330676643218
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.1
+   },
+   {
+    "design": "noise_s0_f13_x0.98",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.698638226128535,
+    "collected": [
+     1.3300435883658275,
+     1.3283152969516054,
+     2.01094430320117
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.5
+   },
+   {
+    "design": "noise_s0_f13_x0.985",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 14.32920009855953,
+    "collected": [
+     1.3510867040984487,
+     1.3430166001222574,
+     2.1901325303681047
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.5
+   },
+   {
+    "design": "noise_s0_f13_x0.99",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 14.5150676894459,
+    "collected": [
+     1.3362383355899734,
+     1.337240301832861,
+     2.274111825592664
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.7
+   },
+   {
+    "design": "noise_s0_x0.97",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.184102099272984,
+    "collected": [
+     1.295730410789957,
+     1.2954653525839048,
+     1.9027231907357978
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.8
+   },
+   {
+    "design": "noise_s0_x0.975",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.714256973551356,
+    "collected": [
+     1.3012370284722778,
+     1.3001613470972802,
+     2.073228602506677
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.6
+   },
+   {
+    "design": "noise_s0_x0.985",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 14.25854708903684,
+    "collected": [
+     1.3288486977012792,
+     1.3265183993748257,
+     2.204786028180804
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.6
+   },
+   {
+    "design": "noise_s0_x0.99",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 14.440713230207232,
+    "collected": [
+     1.3569384205098056,
+     1.3546740522190017,
+     2.2106336087596663
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 8.2
+   },
+   {
+    "design": "noise_s1_x0.97",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.62580581500389,
+    "collected": [
+     1.3618904717114508,
+     1.3599452923755257,
+     1.9226418465984114
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 8.2
+   },
+   {
+    "design": "noise_s1_x0.975",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 14.402516424629688,
+    "collected": [
+     1.4077071024447074,
+     1.4046006056727196,
+     2.096918651035854
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.8
+   },
+   {
+    "design": "noise_s1_x0.985",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 15.13369156574318,
+    "collected": [
+     1.4377243664799906,
+     1.4377337329241695,
+     2.28299583707537
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.7
+   },
+   {
+    "design": "noise_s1_x0.99",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 15.36631404798022,
+    "collected": [
+     1.4513397703365405,
+     1.450703946911559,
+     2.335701669965472
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.6
+   },
+   {
+    "design": "noise_s2_x0.97",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.706645419813263,
+    "collected": [
+     1.2453157074597418,
+     1.2442931836965134,
+     1.8415646893637523
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.4
+   },
+   {
+    "design": "noise_s2_x0.975",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.83788510856948,
+    "collected": [
+     1.27882397904688,
+     1.2772391037065158,
+     2.160703649326247
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.7
+   },
+   {
+    "design": "noise_s2_x0.985",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 14.185590130481527,
+    "collected": [
+     1.294228252099485,
+     1.2943602338129163,
+     2.246696608407157
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.6
+   },
+   {
+    "design": "noise_s2_x0.99",
+    "terms": 1200,
+    "formulation": "JONES_DIRECT_FOURIER",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 14.56195854804896,
+    "collected": [
+     1.364444348276878,
+     1.365213369836613,
+     2.233915912861727
+    ],
+    "bare": [
+     0.16613018756010098,
+     0.16610213384336356,
+     0.00862661007867784
+    ],
+    "seconds": 7.7
+   },
+   {
+    "design": "noise_s0_f13_x0.97",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.742986262751586,
+    "collected": [
+     1.2615383887777525,
+     1.2607446738651822,
+     2.2863507270812993
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 15.4
+   },
+   {
+    "design": "noise_s0_f13_x0.975",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.10307278959894,
+    "collected": [
+     1.2409741781195818,
+     1.2412759722495568,
+     2.1024796427512658
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 6.8
+   },
+   {
+    "design": "noise_s0_f13_x0.98",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.004381635166402,
+    "collected": [
+     1.225460548790134,
+     1.2249923482233165,
+     2.0997451276195296
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 6.8
+   },
+   {
+    "design": "noise_s0_f13_x0.985",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.499880644363884,
+    "collected": [
+     1.2113177046483878,
+     1.2114023675723953,
+     1.9509544177931184
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.0
+   },
+   {
+    "design": "noise_s0_f13_x0.99",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.097486826323667,
+    "collected": [
+     1.1643884133319466,
+     1.1649125692795737,
+     1.9035769968616723
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.1
+   },
+   {
+    "design": "noise_s0_x0.97",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.780920197216522,
+    "collected": [
+     1.3604072891936012,
+     1.3603605786148385,
+     2.101138903170216
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "noise_s0_x0.975",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.321667717070502,
+    "collected": [
+     1.3301522147898772,
+     1.3305730965672709,
+     2.0004902567182272
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.2
+   },
+   {
+    "design": "noise_s0_x0.985",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.759384703213282,
+    "collected": [
+     1.2956964726350748,
+     1.2951375270376402,
+     1.8736402599179018
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.5
+   },
+   {
+    "design": "noise_s0_x0.99",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.203101101967173,
+    "collected": [
+     1.2545051623363885,
+     1.25413610010731,
+     1.761190866937443
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.4
+   },
+   {
+    "design": "noise_s1_x0.97",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.598549109139256,
+    "collected": [
+     1.255584614617484,
+     1.2560180255344937,
+     2.246492979477863
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.5
+   },
+   {
+    "design": "noise_s1_x0.975",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.12759886950209,
+    "collected": [
+     1.2209650205106153,
+     1.2205041184717296,
+     2.151842263280129
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.7
+   },
+   {
+    "design": "noise_s1_x0.985",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.642189826452043,
+    "collected": [
+     1.194944187086456,
+     1.1947566149186117,
+     2.0337672866120635
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.3
+   },
+   {
+    "design": "noise_s1_x0.99",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 11.986407477594073,
+    "collected": [
+     1.1472535376646082,
+     1.1467520071535695,
+     1.9000060704289652
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.3
+   },
+   {
+    "design": "noise_s2_x0.97",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.767249518529223,
+    "collected": [
+     1.4354887057323846,
+     1.4354475906917028,
+     1.946187140990277
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.0
+   },
+   {
+    "design": "noise_s2_x0.975",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 13.206950896349827,
+    "collected": [
+     1.3871978740302886,
+     1.3874269261652112,
+     1.8464516620246734
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.4
+   },
+   {
+    "design": "noise_s2_x0.985",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.692668745796853,
+    "collected": [
+     1.3623943134230012,
+     1.362570937798948,
+     1.7161652749898484
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 6.8
+   },
+   {
+    "design": "noise_s2_x0.99",
+    "terms": 1200,
+    "formulation": "FFT",
+    "pml_um": 0.4,
+    "padding_um": 0.25,
+    "wavelength_um": 0.637,
+    "eval_metric": 12.113669630845578,
+    "collected": [
+     1.3103803809808228,
+     1.310508105219627,
+     1.6176518128842725
+    ],
+    "bare": [
+     0.17062843758232743,
+     0.1706344892784041,
+     0.00863437331756767
+    ],
+    "seconds": 7.0
+   }
+  ]
+ }
+}

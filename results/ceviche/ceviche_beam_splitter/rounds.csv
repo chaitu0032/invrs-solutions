@@ -1,0 +1,4 @@
+stage,predicted_metric,simulated_metric,previous_metric,changed,limit,violations,is_best,seconds
+input,nan,0.46074403984943313,nan,0,0,0,True,64.6864752243273
+new pixels,nan,0.4607440398494305,0.46074403984943313,0,0,0,False,1457.1165323317982
+new pixels,nan,0.46074403984940815,0.46074403984943313,0,0,0,False,1060.6156476461329

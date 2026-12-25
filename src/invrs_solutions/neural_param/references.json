@@ -1,0 +1,9 @@
+{
+ "ceviche_lightweight_waveguide_bend": {"our_record": 0.9257, "leaderboard_best_legal": null, "source": "a lightweight design of ours, not included here; the leaderboard has no legal entry"},
+ "ceviche_lightweight_beam_splitter": {"our_record": 0.4607, "leaderboard_best_legal": null, "source": "a lightweight design of ours, not included here; the leaderboard has no legal entry"},
+ "ceviche_lightweight_mode_converter": {"our_record": 0.8724, "leaderboard_best_legal": null, "source": "a lightweight design of ours, not included here; the leaderboard has no legal entry"},
+ "ceviche_waveguide_bend": {"our_record": 0.9767, "leaderboard_best_legal": 0.6548, "source": "results/ceviche/README.md, rough version; the leaderboard entry is archived"},
+ "ceviche_beam_splitter": {"our_record": 0.4724, "leaderboard_best_legal": 0.1031, "source": "results/ceviche/README.md, rough version; the leaderboard entry is archived"},
+ "metagrating": {"our_record": 1.0024, "leaderboard_best_legal": 0.9960, "our_record_600_terms": 0.9985, "leaderboard_best_600_terms": 0.9951, "source": "ours_1063_refined, 64-bit, default settings, design not included here; above 1 because of the limited number of Fourier terms"},
+ "diffractive_splitter": {"our_record": 0.7333, "leaderboard_best_legal": 0.6082, "our_record_1000_terms": 0.7415, "leaderboard_best_1000_terms": 0.5964, "source": "results/diffractive_splitter/summary.json; default 800 terms, and the leaderboard's 1000"}
+}
