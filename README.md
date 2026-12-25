@@ -5,11 +5,18 @@ the code that made them and the checks behind each score. In nine challenges, ou
 every entry that the [invrs-io leaderboard](https://github.com/invrs-io/leaderboard) lists or has ever
 listed (commit `ed27c5c`, checked in December 2026).
 
+The invrs-io leaderboard and gym are archived, that is, read-only, so these entries could not be submitted
+upstream. They are listed alongside the original entries in
+[our fork of the leaderboard](https://github.com/chaitu0032/leaderboard). Where a page here speaks of submitted
+designs, it means these nine.
+
 This is an independent project, not affiliated with invrs.io.
 
 ## Records
 
-Higher is better. Every score comes from the leaderboard's own unmodified `scripts/eval.py`.
+Higher is better. Every score comes from the leaderboard's own unmodified `scripts/eval.py`. The "board" links lead
+to the original leaderboard. "(archived)" after a score marks an entry that was removed there in October 2025, before
+the whole leaderboard was archived.
 
 | Challenge | Our score | Best leaderboard entry | Independent solver: ours | Independent solver: best entry |
 |---|---|---|---|---|
